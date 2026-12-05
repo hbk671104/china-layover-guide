@@ -6,7 +6,10 @@ import HeroImage from '../../components/HeroImage.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import AuthorByline from '../../components/AuthorByline.astro';
 import GuideList from '../../components/GuideList.astro';
+import AffiliateOfferSection from '../../components/AffiliateOfferSection.astro';
+import AffiliateSidebarCard from '../../components/AffiliateSidebarCard.astro';
 import { authorForCategory } from '../../data/authors';
+import { getGuideOffers } from '../../data/guide-offers';
 import { pickRelatedGuides } from '../../lib/related-guides';
 
 export async function getStaticPaths() {
@@ -32,6 +35,10 @@ const categoryLabel = {
 }[guide.data.category];
 
 const sections = headings.filter((heading) => heading.depth === 2 && heading.text.trim().length > 0);
+const guideOffers = getGuideOffers(guide.id);
+const tocSections = guideOffers
+  ? [...sections, { slug: 'booking-options', text: guideOffers.tocLabel }]
+  : sections;
 
 const siteUrl = 'https://chinalayoverguide.com';
 const canonicalPath = `/guides/${guide.id}/`;
@@ -153,6 +160,8 @@ if (guide.data.faqs.length > 0) {
         <Content />
       </div>
 
+      {guideOffers && <AffiliateOfferSection config={guideOffers} />}
+
       <FaqSection faqs={guide.data.faqs} />
 
       {
@@ -175,25 +184,29 @@ if (guide.data.faqs.length > 0) {
     </div>
 
     {
-      sections.length >= 3 && (
+      (tocSections.length >= 3 || guideOffers?.sidebar) && (
         <aside class="lg:sticky lg:top-24 lg:self-start">
-          <nav aria-labelledby="on-this-page" class="hidden lg:block">
-            <h2 id="on-this-page" class="eyebrow text-muted">
-              On this page
-            </h2>
-            <ol class="mt-4 space-y-2.5 border-l border-line pl-4 text-sm">
-              {sections.map((heading) => (
-                <li>
-                  <a
-                    href={`#${heading.slug}`}
-                    class="block text-muted transition-colors duration-200 hover:text-brand"
-                  >
-                    {heading.text}
-                  </a>
-                </li>
-              ))}
-            </ol>
-          </nav>
+          {tocSections.length >= 3 && (
+            <nav aria-labelledby="on-this-page" class="hidden lg:block">
+              <h2 id="on-this-page" class="eyebrow text-muted">
+                On this page
+              </h2>
+              <ol class="mt-4 space-y-2.5 border-l border-line pl-4 text-sm">
+                {tocSections.map((heading) => (
+                  <li>
+                    <a
+                      href={`#${heading.slug}`}
+                      class="block text-muted transition-colors duration-200 hover:text-brand"
+                    >
+                      {heading.text}
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          )}
+
+          {guideOffers?.sidebar && <AffiliateSidebarCard cta={guideOffers.sidebar} />}
 
           <div class="mt-8 rounded-card border border-line bg-surface-2 p-4">
             <p class="text-sm font-semibold text-ink">Going anyway?</p>

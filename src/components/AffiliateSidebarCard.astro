@@ -1,0 +1,46 @@
+---
+import { AFFILIATE_REL, buildAffiliateUrl } from '../lib/affiliates';
+import type { GuideSidebarCta } from '../data/guide-offers';
+
+interface Props {
+  cta: GuideSidebarCta;
+}
+
+const { cta } = Astro.props;
+
+const isDirect = cta.mode === 'direct' && cta.program && cta.targetUrl && cta.subId;
+const href = isDirect
+  ? buildAffiliateUrl({
+      program: cta.program!,
+      targetUrl: cta.targetUrl!,
+      subId: cta.subId!,
+    })
+  : '#booking-options';
+---
+
+<div class="mt-8 rounded-card border border-line bg-surface p-4 shadow-[var(--shadow-hair)]">
+  <p class="eyebrow text-[0.7rem]">Quick pick</p>
+  <p class="mt-1.5 font-display text-base font-semibold text-ink">{cta.heading}</p>
+  <p class="mt-1.5 text-xs leading-relaxed text-muted">{cta.body}</p>
+  {
+    isDirect ? (
+      <>
+        <a
+          href={href}
+          rel={AFFILIATE_REL}
+          target="_blank"
+          class="btn btn-primary mt-3 w-full px-4 py-2.5 text-sm"
+        >
+          <span>{cta.ctaLabel}</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <p class="mt-2 text-[11px] leading-snug text-faint">Partner link · web checkout tracked</p>
+      </>
+    ) : (
+      <a href={href} class="btn btn-secondary mt-3 w-full px-4 py-2.5 text-sm">
+        <span>{cta.ctaLabel}</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+    )
+  }
+</div>

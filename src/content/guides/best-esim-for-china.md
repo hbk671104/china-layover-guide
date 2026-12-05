@@ -21,7 +21,7 @@ faqs:
     answer: "Technically yes, but it is a bad plan. You need working internet to download the profile, and airport Wi-Fi in China requires a login code. A passport works at the main hubs, but you do not want to be solving that on arrival. Install and activate it before departure."
 ---
 
-> Reviewed 2026-10-16. eSIM plans, prices, and fair-use policies change often: check each provider's current terms before buying. Providers listed as examples, not endorsements.
+> Reviewed 2026-10-16. eSIM plans, prices, and fair-use policies change often: check each provider's current terms before buying.
 
 ## The quick recommendation
 
@@ -41,7 +41,7 @@ A layover traveler has exactly one shot to get this right. Airport Wi-Fi in Chin
 | **Plans** | 1–20 GB, 50 GB, or unlimited; 3–30 days | Unlimited, 1–90 days | 1–10+ GB, typically 30 days |
 | **Typical pricing** | ~$4 (1 GB) to ~$49 (50 GB) | ~$11.90 (3 days) to ~$76.50 (30 days) | ~$4–35 |
 | **Network** | China Unicom | Not published | China Unicom + China Telecom |
-| **Firewall bypass** | Yes (routes outside mainland China | Yes) marketed as "VPN included" | Yes, routes outside mainland China |
+| **Firewall bypass** | Yes (routes outside mainland China) | Yes, marketed as "VPN included" | Yes, routes outside mainland China |
 | **Hotspot** | Generally allowed | 1 GB/day, shareable | Varies |
 | **Support** | App chat (can be slow) | 24/7 live chat, fast | In-app |
 
