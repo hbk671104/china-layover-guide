@@ -1,0 +1,96 @@
+---
+import { AFFILIATE_REL, buildAffiliateUrl } from '../lib/affiliates';
+import type { GuideOfferConfig, OfferBadgeTone } from '../data/guide-offers';
+
+interface Props {
+  config: GuideOfferConfig;
+}
+
+const { config } = Astro.props;
+
+const badgeClass: Record<OfferBadgeTone, string> = {
+  neutral: 'bg-surface-2 text-muted',
+  ok: 'bg-ok-bg text-ok',
+  warn: 'bg-warn-bg text-warn',
+};
+
+const resolvedItems = config.items.map((item) => ({
+  ...item,
+  href: buildAffiliateUrl({
+    program: item.program,
+    targetUrl: item.targetUrl,
+    subId: item.subId,
+  }),
+  badgeStyle: badgeClass[item.badgeTone ?? 'neutral'],
+}));
+
+const fallbackHref = config.fallback
+  ? buildAffiliateUrl({
+      program: config.fallback.program,
+      targetUrl: config.fallback.targetUrl,
+      subId: config.fallback.subId,
+    })
+  : null;
+---
+
+<section
+  id="booking-options"
+  aria-labelledby="booking-options-heading"
+  class="mt-14 rounded-card border border-line bg-surface p-6 shadow-[var(--shadow-soft)] sm:p-7"
+>
+  <p class="eyebrow">{config.eyebrow}</p>
+  <h2
+    id="booking-options-heading"
+    class="mt-2 font-display text-2xl font-semibold tracking-[-0.02em] text-ink"
+  >
+    {config.heading}
+  </h2>
+  <p class="mt-2.5 text-sm leading-relaxed text-muted">{config.intro}</p>
+
+  <p class="mt-4 border-b border-line pb-4 text-xs leading-relaxed text-faint">
+    {config.disclosure}{' '}
+    <a href="/about/" class="link">How we verify guides</a>.
+  </p>
+
+  <ul class="divide-y divide-line">
+    {
+      resolvedItems.map((item) => (
+        <li class="flex flex-col gap-4 py-5 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
+          <div class="min-w-0 flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="font-display text-lg font-semibold tracking-[-0.015em] text-ink">
+                {item.name}
+              </h3>
+              <span
+                class={`inline-flex items-center rounded-[6px] px-2 py-0.5 text-xs font-medium ${item.badgeStyle}`}
+              >
+                {item.badge}
+              </span>
+            </div>
+            <p class="mt-1.5 text-sm leading-relaxed text-muted">{item.summary}</p>
+          </div>
+
+          <a
+            href={item.href}
+            rel={AFFILIATE_REL}
+            target="_blank"
+            class={`btn shrink-0 px-4 py-2.5 text-sm ${item.primary ? 'btn-primary' : 'btn-secondary'}`}
+          >
+            <span>{item.ctaLabel}</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  {
+    config.fallback && fallbackHref && (
+      <div class="border-t border-line pt-4 text-sm">
+        <a href={fallbackHref} rel={AFFILIATE_REL} target="_blank" class="link font-medium">
+          {config.fallback.label} <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    )
+  }
+</section>
