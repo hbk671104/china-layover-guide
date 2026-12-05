@@ -29,16 +29,16 @@ Every major Chinese airport connects to its city by **metro or a dedicated expre
 
 | Airport | Best option | Time | Cost |
 |---|---|---|---|
-| Shanghai Pudong (PVG) | Maglev + Metro Line 2 | ~40–55 min | ¥50 + ¥4 (¥40 with boarding pass) |
+| [Shanghai Pudong (PVG)](/airports/pvg/) | Maglev + Metro Line 2 | ~40–55 min | ¥50 + ¥4 (¥40 with boarding pass) |
 | Shanghai Pudong (PVG) | Metro Line 2 direct | 60–90 min | ¥7–9 |
-| Shanghai Hongqiao (SHA) | Metro Lines 2 / 10 | 30–50 min | ¥3–7 |
-| Beijing Capital (PEK) | Airport Express | 25–35 min | ¥25 |
-| Beijing Daxing (PKX) | Daxing Airport Express | 30–40 min | ¥35 |
-| Guangzhou Baiyun (CAN) | Metro Line 3 | ~45–55 min | ~¥8 |
-| Chengdu Tianfu (TFU) | Metro Line 18 | 35–40 min | ¥7–10 |
-| Xi'an Xianyang (XIY) | Metro Line 14 (Airport West) | ~40 min+ | ¥2–9 |
+| [Shanghai Hongqiao (SHA)](/airports/sha/) | Metro Lines 2 / 10 | 30–50 min | ¥3–7 |
+| [Beijing Capital (PEK)](/airports/pek/) | Airport Express | 25–35 min | ¥25 |
+| [Beijing Daxing (PKX)](/airports/pkx/) | Daxing Airport Express | 30–40 min | ¥35 |
+| [Guangzhou Baiyun (CAN)](/airports/can/) | Metro Line 3 (T2) / intercity rail (T3) | ~45–55 min | ~¥8 |
+| [Chengdu Tianfu (TFU)](/airports/tfu/) | Metro Line 18 | 35–40 min | ¥7–10 |
+| [Xi'an Xianyang (XIY)](/airports/xiy/) | Metro Line 14 (Airport West) | ~40 min+ | ¥2–9 |
 | Chongqing Jiangbei (CKG) | Metro Line 10 | 40–50 min | ~¥6 |
-| Shenzhen Bao'an (SZX) | Metro Line 11 | ~30–50 min | ~¥7–10 |
+| [Shenzhen Bao'an (SZX)](/airports/szx/) | Metro Line 11 | ~30–50 min | ~¥7–10 |
 | Hangzhou Xiaoshan (HGH) | Metro Lines 1, 7, 19 | ~45–60 min | Metro under ¥20; ¥20–30 is the coach fare |
 
 Treat fares and journey times as indicative. They change, so check the airport's own transport page or a maps app on arrival.

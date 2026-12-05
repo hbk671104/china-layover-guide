@@ -155,7 +155,7 @@ export const airports: Airport[] = [
   },
   {
     code: 'can',
-    updated: '2026-09-17',
+    updated: '2026-12-05',
     name: 'Guangzhou Baiyun International Airport',
     city: 'Guangzhou',
     citySlug: 'guangzhou',
@@ -166,25 +166,27 @@ export const airports: Airport[] = [
     comfortableHours: 8,
     transfers: [
       {
-        mode: 'Metro Line 3',
+        mode: 'Metro Line 3 (Airport North at T2)',
         time: '~45–55 min',
         cost: '~¥8',
         notes:
-          'Direct from the airport into the Tianhe business district and the city centre. Cheap and traffic-proof.',
+          'Direct from Terminal 2 (B1) into Tianhe and central Guangzhou; runs roughly 06:00–23:30. Airport South (T1) suspended passenger service during T1 renovations. From T3, connect via Baiyun Airport East intercity rail or the shuttle to T2 / Gaozeng.',
         trafficProof: true,
       },
       {
         mode: 'Taxi / DiDi',
         time: '45–60 min',
-        cost: '¥100–130',
-        notes: 'Comfortable with luggage but traffic-dependent, especially in rush hour.',
+        cost: '¥100–150',
+        notes:
+          'Door-to-door and simplest from T3 or with luggage; traffic-dependent in rush hour. Use official taxi queues (T3 Gate 72 / T2 arrivals) or signed Online Car Hailing (网约车) parking pickup zones for DiDi.',
         trafficProof: false,
       },
       {
-        mode: 'Airport bus',
-        time: '60–90 min',
+        mode: 'Airport express bus',
+        time: '50–90 min',
         cost: '¥15–30',
-        notes: 'Routes to major hotels and railway stations. Slower than the metro in most cases.',
+        notes:
+          'Fixed routes to Tianhe/Teemall, Guangzhou Railway Station, and Garden Hotel. Useful after the last metro closes, otherwise slower than Line 3.',
         trafficProof: false,
       },
     ],
@@ -192,7 +194,7 @@ export const airports: Airport[] = [
       {
         label: 'Under 6 hours',
         verdict: 'Stay airside',
-        detail: 'Immigration plus the return buffer leaves too little to justify the trip.',
+        detail: 'Immigration plus the 2.5-hour return buffer leaves too little to justify leaving the terminal.',
       },
       {
         label: '6–8 hours',
@@ -204,7 +206,7 @@ export const airports: Airport[] = [
         label: '8–10 hours',
         verdict: 'The classic Guangzhou stop',
         detail:
-          'Dim sum, Shamian Island, Canton Tower, and a street-food pass along Beijing Road before heading back.',
+          'Dim sum, Shamian Island, Canton Tower, and a street-food pass along Beijing Road (or the free morning transit bus tour from T2 if you land before 07:15).',
       },
       {
         label: '12–24 hours',
@@ -216,12 +218,14 @@ export const airports: Airport[] = [
     luggage: {
       available: true,
       cost: '¥15–30 per bag per day (indicative)',
-      location: 'Left-luggage counters in the terminal; confirm the current location and hours at the airport.',
+      location:
+        'Staffed left-luggage counters (行李寄存) operate in Terminals 2 and 3 (generally ~06:00–22:00); ask at an information desk for the nearest open counter.',
     },
     gotchas: [
-      'Guangzhou is spread out. Do not try to combine Canton Tower and the old town on a very short layover.',
-      'Dim sum is a morning and lunch ritual. Arriving at 3pm means missing the point of the city.',
-   'Immigration can be slow at peak hours, leave a real buffer for your onward flight.',
+      'Terminal 3 opened in October 2025 and Terminal 1 closed for renovation (suspending Airport South Station). Always verify whether your flight uses T2 (China Southern) or T3 (China Eastern, Air China & relocated international airlines) before you head to the airport.',
+      'Inter-terminal transfers between T2 (3F Gate 42) and T3 (Gate 62) use free 24-hour shuttle buses every 5–15 minutes; ignore touts claiming the shuttle has stopped.',
+      'Dim sum is a morning and lunch ritual. Arriving at 3pm means missing the point of the city: flip the plan to roast goose for dinner instead.',
+      'Immigration queues bunch up during overnight and early-morning Australia/Europe arrival banks; leave a 2.5-hour return buffer and note that Metro Line 3 stops running around 22:30–23:00 from central stations.',
     ],
   },
   {
