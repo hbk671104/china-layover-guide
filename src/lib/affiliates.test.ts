@@ -19,7 +19,8 @@ describe('buildAffiliateUrl', () => {
   it('builds a canonical Travelpayouts Klook deep link with marker, trs, and sub_id', () => {
     const url = buildAffiliateUrl({
       program: 'klook',
-      targetUrl: 'https://www.klook.com/en-US/hotels/detail/621320-da-zhong-airport-hotel/',
+      targetUrl:
+        'https://www.klook.com/en-US/hotels/detail/575404-da-zhong-pudong-airport-hotel-shanghai/',
       subId: 'pvg_hotels_card_dazhong',
     });
 
@@ -31,7 +32,7 @@ describe('buildAffiliateUrl', () => {
     expect(parsed.searchParams.get('sub_id')).toBe('pvg_hotels_card_dazhong');
     expect(parsed.searchParams.get('trs')).toBe(TRAVELPAYOUTS_PROJECT_ID);
     expect(parsed.searchParams.get('u')).toBe(
-      'https://www.klook.com/en-US/hotels/detail/621320-da-zhong-airport-hotel/',
+      'https://www.klook.com/en-US/hotels/detail/575404-da-zhong-pudong-airport-hotel-shanghai/',
     );
   });
 

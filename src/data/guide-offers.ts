@@ -57,22 +57,9 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
     tocLabel: 'Booking options',
     heading: 'Check live rates for PVG layover hotels',
     intro:
-      'Every full-service hotel below sits landside, so confirm your 240-hour visa-free transit or visa eligibility before booking. For airside sleep pods without clearing immigration, walk up inside T1 Gate 24 or T2 Gate 67.',
+      'Every full-service hotel below sits landside, so confirm your 240-hour visa-free transit or visa eligibility before booking. For Aerotel Shanghai (Terminal 2) hourly blocks, check Aerotel directly via the official link in Sources below; for airside sleep pods without clearing immigration, walk up inside T1 Gate 24 or T2 Gate 67.',
     disclosure: DEFAULT_HOTEL_DISCLOSURE,
     items: [
-      {
-        name: 'Aerotel Shanghai (Terminal 2)',
-        badge: 'Landside · Inside T2',
-        badgeTone: 'warn',
-        summary:
-          'Modern transit rooms behind T2 Check-in Counter G with flexible hourly blocks and overnight stays. Best fit for daytime arrivals or clean showers without a shuttle.',
-        ctaLabel: 'Check rates on Klook',
-        program: 'klook',
-        targetUrl:
-          'https://www.klook.com/en-US/hotels/detail/1965052-aerotel-shanghai-pudong-airport-hotel/',
-        subId: 'pvg_hotels_card_aerotel',
-        primary: true,
-      },
       {
         name: 'Da Zhong Airport Hotel',
         badge: 'Landside · Between T1 & T2',
@@ -81,8 +68,10 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
           'Five-minute indoor walk from both terminals directly above the Maglev and Metro Line 2 station. Default pick for pre-08:00 flights or midnight landings.',
         ctaLabel: 'Check rates on Klook',
         program: 'klook',
-        targetUrl: 'https://www.klook.com/en-US/hotels/detail/621320-da-zhong-airport-hotel/',
+        targetUrl:
+          'https://www.klook.com/en-US/hotels/detail/575404-da-zhong-pudong-airport-hotel-shanghai/',
         subId: 'pvg_hotels_card_dazhong',
+        primary: true,
       },
       {
         name: 'Ramada Plaza Shanghai Pudong Airport',
@@ -110,14 +99,15 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       },
     ],
     fallback: {
-      label: 'Staying 14+ hours? Browse Shanghai & Puxi hotels on Klook',
+      label: 'Compare all hotels closest to Pudong Airport (PVG) on Klook',
       program: 'klook',
-      targetUrl: 'https://www.klook.com/en-US/destination/c59-shanghai/3-hotel/',
-      subId: 'pvg_hotels_fallback_shanghai',
+      targetUrl:
+        'https://www.klook.com/en-US/hotels/searchresult/?room_num=1&adult_num=2&child_num=0&age=&stype=city&svalue=59&city_id=59&title=Shanghai&override=Shanghai&filter_selected=location%7Cpoi%7C50036491&sort_selected=from_near_to_far',
+      subId: 'pvg_hotels_fallback_pvg_area',
     },
     sidebar: {
       heading: 'Compare PVG airport hotels',
-      body: 'Jump to live booking links for Aerotel T2, Da Zhong, Ramada Plaza, and Holiday Inn Express.',
+      body: 'Jump to live booking links for Da Zhong (between T1 & T2), Ramada Plaza, Holiday Inn Express, and nearby PVG stays.',
       ctaLabel: 'See booking options',
       mode: 'jump',
     },
