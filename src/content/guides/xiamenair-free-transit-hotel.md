@@ -62,10 +62,20 @@ Unlike Air China (which strictly bans walk-up requests), XiamenAir supports **bo
 
 ### Option 1: Book online in the XiamenAir app or WeChat mini program (recommended)
 
-1. **Open the Xiamen Airlines (厦门航空) app** or the official **XiamenAir WeChat mini program** (helpful if you are already installing WeChat for your trip: see [WeChat Pay and TenPayGo for foreigners](/guides/wechat-pay-and-tenpaygo-for-foreigners/)).
-2. **Navigate to:** `Service Center` (or `Service Directory`) → `Travel / Transfer` (`中转服务`) → `Transfer Concierge` (`中转秘书`) → `Transfer Hotel Reservation` (`中转住宿预订`).
-3. **Verify your flight and lock in a room.** Online hotel selection typically opens once your itinerary is ticketed or after you check in for your first flight segment.
-4. **Screenshot your confirmation** before boarding so you do not have to rely on airport Wi-Fi after landing.
+1. **Open the Xiamen Airlines (厦门航空) app** or the official **XiamenAir WeChat mini program** (helpful if you are already installing WeChat for your trip: see [WeChat Pay and TenPayGo for foreigners](/guides/wechat-pay-and-tenpaygo-for-foreigners/)). On the bottom navigation bar, tap **`服务大厅`** (Service Hall; you can also reach it from **`全部服务`** on the home screen).
+2. **Select `出行/中转` (Travel / Transit)** in the left-hand menu, then under **`中转`** tap **`中转秘书`** (Transit Assistant).
+3. **Switch to English and select your hub:** tap the **`中文 | English`** toggle at the top right to display the Transit Zone menu in English, pick your hub city (`Xiamen`, Fuzhou, Hangzhou, or Quanzhou) under **`Please select a transfer city`**, and tap **`Transfer Accommodation`** (`中转住宿`, right beside `Transfer Lounge`) under **`Complimentary Services`**.
+4. **Check eligibility on the lookup screen (`查询`):** note that tapping `Transfer Accommodation` opens a Chinese form even if you switched the previous screen to English. Logged-in bookings appear under **`按我的行程查询`** (My Trips); otherwise enter your details under **`按航班日期查询`** (Search by Flight & Date) or switch to **`按票号查询`** (Search by Ticket Number):
+   - **`航班号`:** Flight number (for example, `MF812`)
+   - **`航班日期`:** Flight date
+   - **`证件号`:** Passport / ID number used on your booking
+   - Tap the gold **`查询`** button to verify your ticket and select a partner hotel. Online hotel selection typically opens once your itinerary is ticketed or after you check in for your first flight segment.
+5. **Screenshot your confirmation** before boarding so you do not have to rely on airport Wi-Fi after landing.
+
+<figure>
+  <img src="/images/guides/xiamenair-transit-hotel-app.jpg" width="1200" height="920" loading="lazy" decoding="async" alt="Three-step walkthrough of the XiamenAir app: Step 1 opens the Service Hall tab (服务大厅), selects Travel / Transit (出行/中转), and taps Transit Assistant (中转秘书); Step 2 switches the Transit Zone screen to English, selects the hub city (Xiamen), and taps Transfer Accommodation under Complimentary Services; Step 3 translates the Chinese eligibility lookup form (Flight No., Flight Date, Passport / ID No., optional ticket number tab, and the gold Search button)." />
+  <figcaption>Finding XiamenAir's free transit hotel in the app: 服务大厅 (Service Hall) → 出行/中转 → 中转秘书 → toggle English → Transfer Accommodation → fill Flight No., Flight Date, and Passport / ID No. to check eligibility. Screenshots verified in-app by China Layover Guide.</figcaption>
+</figure>
 
 ### Option 2: Claim at the airport transfer desk on arrival
 
