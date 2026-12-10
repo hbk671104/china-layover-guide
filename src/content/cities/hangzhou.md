@@ -35,4 +35,4 @@ Hangzhou is compact, so a well-planned 8–10 hours is genuinely rewarding. If y
 
 ## Pairing with Shanghai
 
-A common route is to land in Shanghai, ride the high-speed train to Hangzhou for West Lake, and return. See the [Shanghai layover itinerary](/guides/shanghai-layover-itinerary/) for how to fit the transfer, and [China airport-to-city transfers](/guides/china-airport-to-city-transfers/) for the rail connections.
+A common route is to land in Shanghai, ride the high-speed train to Hangzhou for West Lake, and return. See the [Shanghai layover itinerary](/guides/shanghai-layover-itinerary/) for how to fit the transfer, and [China airport-to-city transfers](/guides/china-airport-to-city-transfers/) for the rail connections. If you are transiting Hangzhou Xiaoshan (HGH) overnight on [XiamenAir](/guides/xiamenair-free-transit-hotel/) or [Air China](/guides/air-china-free-transit-hotel/), check whether your ticket qualifies for a free airline transit hotel before paying for a room.
