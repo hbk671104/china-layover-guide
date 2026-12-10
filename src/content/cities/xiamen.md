@@ -35,6 +35,7 @@ The airport is only 20–30 minutes from the center, which gives you more usable
 
 ## Before you go
 
+- Flying XiamenAir overnight (6–24h cross-day)? Check if you qualify for a free room in our [XiamenAir free transit hotel guide](/guides/xiamenair-free-transit-hotel/).
 - [Set up a payment app](/guides/payments-in-china-for-foreigners/), island vendors are QR-only.
 - [Install an eSIM](/guides/esim-setup-before-you-land/) before you fly.
 - Confirm entry via [240-hour visa-free transit](/guides/240-hour-visa-free-transit/).

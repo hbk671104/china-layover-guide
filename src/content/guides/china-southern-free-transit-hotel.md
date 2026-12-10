@@ -31,7 +31,7 @@ faqs:
 
 **China Southern is the easiest mainland Chinese airline to actually get a free layover hotel from.** Unlike China Eastern, ordinary economy fares usually qualify (including eligible mileage tickets under one booking code), the **English app works properly**, and **Guangzhou Baiyun Airport (CAN)** has a well-oiled transit hotel counter and shuttle system.
 
-For a side-by-side comparison with Air China, China Eastern, and Taiwan's China Airlines, see our [China airline free transit hotel hub](/guides/china-airline-layover-hotel/). Below is the exact step-by-step playbook for China Southern passengers.
+For a side-by-side comparison with Air China, China Eastern, [XiamenAir](/guides/xiamenair-free-transit-hotel/), and Taiwan's China Airlines, see our [China airline free transit hotel hub](/guides/china-airline-layover-hotel/). Below is the exact step-by-step playbook for China Southern passengers.
 
 ## Eligibility rules & room grades
 

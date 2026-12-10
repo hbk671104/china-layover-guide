@@ -117,7 +117,7 @@ China Eastern calls this the **Overnight Transit Hotel Service**, and you will a
 **What you need:**
 
 - A ticket number beginning **781**, China Eastern's own ticket stock, on flights operated by China Eastern (MU) or Shanghai Airlines (FM)
-- A transit through **Shanghai, Beijing, Kunming, Nanjing or Wuxi**
+- A transit through **Shanghai (PVG/SHA), Beijing (PKX), Kunming (KMG) or Xi'an (XIY)** (plus Nanjing and Wuxi on select routes)
 - A transit time of **6–24 hours**, and your onward flight must be the earliest available departure to your destination
 - A fare at or above the minimum for your hub and transfer type, reported around **RMB 1,800** at Shanghai, and lower at Kunming (RMB 400–600)
 - Booking classes **A, O, X** and domestic **H** are excluded
@@ -197,7 +197,7 @@ The three majors are not the only carriers that do this, and on some of the othe
 | Carrier | Where | Transit window | The condition that catches people |
 |---|---|---|---|
 | **Hainan Airlines** (HU) | Haikou (HAK), Chongqing (CKG) | Over 4 and up to 72 hours at Haikou; over 6 and up to 48 hours at Chongqing | The ticket has to be **bought in the Hainan Airlines app**. At Chongqing the free hotel and the free tour are **either/or**. Beijing offers a hotel discount, not a free night. |
-| **Xiamen Airlines** (MF) | Xiamen, Fuzhou, Quanzhou, Hangzhou | 6–24 hours, **and** the two flights must not depart on the same calendar day | Both segments on **one ticket** operated by Xiamen, Hebei or Jiangxi Airlines, and the international leg must be Xiamen-operated. Award and privilege-redemption classes (X, O, E) are excluded. |
+| **[Xiamen Airlines (MF)](/guides/xiamenair-free-transit-hotel/)** | Xiamen, Fuzhou, Quanzhou, Hangzhou | 6–24 hours, **and** the two flights must not depart on the same calendar day | Both segments on **one ticket** operated by Xiamen, Hebei or Jiangxi Airlines, and the international leg must be Xiamen-operated. Award and privilege-redemption classes (X, O, E) are excluded. |
 | **Sichuan Airlines** (3U) | Chengdu Shuangliu (CTU) and Tianfu (TFU) | 6–48 hours domestic; **6–240 hours** if any leg is international | Ticket number starting **876**. Book from 30 days out until 4 hours before the onward flight departs. |
 | **Shenzhen Airlines** (ZH) | [Shenzhen Bao'an (SZX)](/airports/szx/) only | 6–36 hours with an international leg; 6–24 hours domestic | Both segments must be operated by Shenzhen Airlines. |
 
@@ -205,8 +205,8 @@ A few details worth knowing:
 
 - **Sichuan Airlines has the widest window**, up to 240 hours if your itinerary touches an international leg, and it states plainly that the hotel was never bundled into your fare and you pay nothing for it. If you are connecting through Chengdu, see the [TFU layover guide](/airports/tfu/). Chengdu's two airports are both covered, and a dual-airport transit can pick a hotel at either.
 - **Hainan's free night is an airport hotel**: one standard room for two people for one night, with a ¥200 supplement for single occupancy, subject to availability in peak season.
-- **Xiamen's hotel is landside.** International-to-international passengers have to complete temporary entry formalities at the airport before they can reach it, so you cannot stay airside. Xiamen's English-language page still carries a 2023 expiry date; the live rule took effect on 10 January 2025.
-- **A single room usually costs extra.** Xiamen assigns economy passengers two to a standard room, with a supplement of around ¥175–180 for single occupancy. China Southern works the same way.
+- **Xiamen's hotel is landside.** International-to-international passengers have to complete temporary entry formalities at the airport before they can reach it, so you cannot stay airside. Xiamen's English-language page still carries a 2023 expiry date; the live Chinese rule remains active through 2026. For T3 Gate 7 desk details, app steps, and the updated RMB 180 single-room supplement, see our dedicated [XiamenAir free transit hotel guide](/guides/xiamenair-free-transit-hotel/).
+- **A single room usually costs extra.** Xiamen assigns economy passengers two to a standard room, with a supplement of RMB 180 for single occupancy (effective June 2026). China Southern works the same way.
 
 **And the carriers that do not:** Juneyao and Spring Airlines publish no free transit hotel of their own. Spring's page lists free meals and rooms at several airports, but they are **airport** schemes rather than airline products, each with its own booking channel and deadline: useful if you are flying Spring, but not something the airline will arrange for you.
 
