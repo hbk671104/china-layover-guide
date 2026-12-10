@@ -3,7 +3,7 @@
 > Complete text of every guide and city page on chinalayoverguide.com, for AI assistants and search engines. Visa-free transit rules, eSIM setup, payments and apps, airport transfers, and city layover itineraries. Facts are checked against official sources; each page carries a last-updated date.
 
 Canonical index: https://chinalayoverguide.com/llms.txt
-Page count: 44 guides, 3 airport guides, 12 city pages
+Page count: 47 guides, 3 airport guides, 12 city pages
 
 ---
 
@@ -783,15 +783,16 @@ The three majors are not the only carriers that do this, and on some of the othe
 
 | Carrier | Where | Transit window | The condition that catches people |
 |---|---|---|---|
-| **Hainan Airlines** (HU) | Haikou (HAK), Chongqing (CKG) | Over 4 and up to 72 hours at Haikou; over 6 and up to 48 hours at Chongqing | The ticket has to be **bought in the Hainan Airlines app**. At Chongqing the free hotel and the free tour are **either/or**. Beijing offers a hotel discount, not a free night. |
+| **[Hainan Airlines (HU)](/guides/hainan-airlines-free-transit-hotel/)** | Haikou (HAK), Chongqing (CKG) | Over 4 and up to 72 hours at Haikou; over 6 and up to 48 hours at Chongqing | The ticket has to be **bought in the Hainan Airlines app**. At Chongqing the free hotel and the free tour are **either/or**. Beijing offers a hotel discount, not a free night. |
 | **[Xiamen Airlines (MF)](/guides/xiamenair-free-transit-hotel/)** | Xiamen, Fuzhou, Quanzhou, Hangzhou | 6–24 hours, **and** the two flights must not depart on the same calendar day | Both segments on **one ticket** operated by Xiamen, Hebei or Jiangxi Airlines, and the international leg must be Xiamen-operated. Award and privilege-redemption classes (X, O, E) are excluded. |
-| **Sichuan Airlines** (3U) | Chengdu Shuangliu (CTU) and Tianfu (TFU) | 6–48 hours domestic; **6–240 hours** if any leg is international | Ticket number starting **876**. Book from 30 days out until 4 hours before the onward flight departs. |
-| **Shenzhen Airlines** (ZH) | [Shenzhen Bao'an (SZX)](/airports/szx/) only | 6–36 hours with an international leg; 6–24 hours domestic | Both segments must be operated by Shenzhen Airlines. |
+| **[Sichuan Airlines (3U)](/guides/sichuan-airlines-free-transit-hotel/)** | Chengdu Shuangliu (CTU) and Tianfu (TFU) | 6–48 hours domestic; **6–240 hours** if any leg is international | Ticket number starting **876**. Book in advance via email, WeChat mini program, or hotline before quotas fill. |
+| **[Shenzhen Airlines (ZH)](/guides/shenzhen-airlines-free-transit-hotel/)** | [Shenzhen Bao'an (SZX)](/airports/szx/) only | 6–36 hours with an international leg; 6–24 hours domestic | Both segments must be operated by Shenzhen Airlines (`479` stock). |
 
 A few details worth knowing:
 
-- **Sichuan Airlines has the widest window**, up to 240 hours if your itinerary touches an international leg, and it states plainly that the hotel was never bundled into your fare and you pay nothing for it. If you are connecting through Chengdu, see the [TFU layover guide](/airports/tfu/). Chengdu's two airports are both covered, and a dual-airport transit can pick a hotel at either.
-- **Hainan's free night is an airport hotel**: one standard room for two people for one night, with a ¥200 supplement for single occupancy, subject to availability in peak season.
+- **[Sichuan Airlines](/guides/sichuan-airlines-free-transit-hotel/) has the widest window**, up to 240 hours if your itinerary touches an international leg, and it states plainly that the hotel was never bundled into your fare and you pay nothing for it. If you are connecting through Chengdu, see the [TFU layover guide](/airports/tfu/). Chengdu's two airports are both covered, and a dual-airport transit can pick a hotel at either.
+- **[Hainan's free night](/guides/hainan-airlines-free-transit-hotel/) is an airport hotel**: one standard room for two people for one night, with a ¥200 supplement for single occupancy, subject to availability in peak season.
+- **[Shenzhen Airlines](/guides/shenzhen-airlines-free-transit-hotel/) operates a dedicated transfer desk** in SZX Terminal 3 (Level 4, west side of Island E) and covers 6–36 hour international connections on single-carrier `479` tickets.
 - **Xiamen's hotel is landside.** International-to-international passengers have to complete temporary entry formalities at the airport before they can reach it, so you cannot stay airside. Xiamen's English-language page still carries a 2023 expiry date; the live Chinese rule remains active through 2026. For T3 Gate 7 desk details, app steps, and the updated RMB 180 single-room supplement, see our dedicated [XiamenAir free transit hotel guide](/guides/xiamenair-free-transit-hotel/).
 - **A single room usually costs extra.** Xiamen assigns economy passengers two to a standard room, with a supplement of RMB 180 for single occupancy (effective June 2026). China Southern works the same way.
 
@@ -1279,7 +1280,7 @@ Unlike China Eastern, you do not need to wrestle with a Chinese-only menu. China
 
 - **China Southern Pearl Hotel discount:** China Southern's own in-app rules note that non-qualifying passengers can book the **China Southern Airlines Pearl Hotel** at preferential rates (subject to limited daily allocation).
 - **Prefer to stay inside T2 airside or 3 minutes from the terminal?** Compare airside **Aerotel Guangzhou (T2)** and landside **Pullman Guangzhou Baiyun Airport** in our [Guangzhou Baiyun Airport (CAN) layover hotels guide](/guides/guangzhou-baiyun-airport-layover-hotels/).
-- **Connecting through Beijing Daxing (PKX) or Shenzhen (SZX) instead?** Check our [Beijing airport layover hotels guide](/guides/beijing-airport-layover-hotels/) and [Shenzhen (SZX) airport guide](/airports/szx/).
+- **Connecting through Beijing Daxing (PKX) or Shenzhen (SZX) instead?** Check our [Beijing airport layover hotels guide](/guides/beijing-airport-layover-hotels/), [Shenzhen (SZX) airport guide](/airports/szx/), or [Shenzhen Airlines free transit hotel guide](/guides/shenzhen-airlines-free-transit-hotel/) if flying ZH.
 - **Ground essentials:** set up a travel eSIM before flying ([best eSIM for China](/guides/best-esim-for-china/)) and [DiDi ride-hailing](/guides/didi-and-ride-hailing-in-china/) in case you arrive late after Metro Line 3 closes around 22:30–23:00.
 
 **Frequently asked questions**
@@ -1619,6 +1620,119 @@ Neither, if you are on a layover. A pre-booked private car or driver for the day
 
 ---
 
+## Hainan Airlines Free Transit Hotel (2026): HAK, CKG & PEK
+
+Source: https://chinalayoverguide.com/guides/hainan-airlines-free-transit-hotel/
+Last updated: 2026-12-10
+
+> Last reviewed on 2026-12-10. Hainan Airlines' transit perks are managed hub by hub and tied tightly to booking channel, so verify your exact itinerary inside the Hainan Airlines app right after purchase.
+
+## The short answer
+
+**Hainan Airlines (HU) does offer a free transit hotel, but ONLY at specific hubs, and usually ONLY if you bought your ticket directly through the Hainan Airlines app or official website.** Unlike Air China or China Southern, Hainan Airlines does not run one uniform nationwide free-hotel scheme.
+
+Here is the real hub-by-hub split that catches international travelers off guard:
+
+- **Haikou (HAK):** genuinely generous. **4–72 hour** international/regional layovers get **1 free night** at Haikou Meilan International Airport Hotel (or a RMB 100 dining voucher).
+- **Chongqing (CKG):** **6–48 hour** layovers qualify for **1 free night** at a partner hotel with shuttle **OR** a free city tour (strictly either/or).
+- **Beijing (PEK):** **discount coupons, not a blanket free room.** If you are transiting PEK overnight on Hainan Airlines economy, plan to book your own airport hotel.
+- **Shenzhen (SZX) & Xi'an (XIY):** seasonal or route-specific perks only; check the Hainan app after booking.
+
+For a side-by-side comparison with Air China, China Eastern, China Southern, XiamenAir, and Sichuan Airlines, see our [China airline free transit hotel hub](/guides/china-airline-layover-hotel/).
+
+## Hub-by-hub comparison: what Hainan Airlines actually gives you
+
+| Hub | Transit window | What you get | Biggest catch |
+|---|---|---|---|
+| **Haikou (HAK)** | **Over 4h to 72h** (≤4h gets RMB 60 dining voucher) | **1 free night** at Haikou Meilan International Airport Hotel **OR** RMB 100 dining voucher | Must generally be **bought on the Hainan Airlines app/official channel**; standard twin share (**~RMB 200** single-room supplement); peak-season quotas sell out |
+| **Chongqing (CKG)** | **6h to 48h** | **1 free night** at partner business hotel + shuttle **OR** free sightseeing tour **OR** lounge chair | **Hotel and free tour are either/or**; apply via Chongqing Fly portal at least **24 hours before arrival** |
+| **Beijing (PEK)** | Intl/regional transfers | **Hotel discount coupon package** (H Rewards / Steigenberger / Blossom House partners) | **Discount, not a guaranteed free night** for ordinary economy fares |
+| **Shenzhen (SZX) & Xi'an (XIY)** | Varies by season | Select promotional hotel or lounge vouchers on specific routes | Not guaranteed year-round; verify inside the Hainan app after ticketing |
+
+## The #1 rule: book direct in the Hainan Airlines app
+
+Before counting on a free room at Haikou or Chongqing, check **where you bought the ticket**. Hainan Airlines' official Haikou transit terms tie complimentary accommodation and dining vouchers to tickets purchased through the **Hainan Airlines app** (or designated direct channels). If you booked a cheap Europe–Asia or UK–Australia fare via a third-party OTA (Expedia, Trip.com, or an online agency), your booking often will not unlock the in-app transfer benefit banner.
+
+Pure domestic-to-domestic transfers are also generally excluded from the complimentary airport hotel schemes (though Beijing partner discounts may still appear).
+
+## Step-by-step: how to claim at Haikou (HAK) and Chongqing (CKG)
+
+### At Haikou Meilan (HAK)
+
+1. **Purchase your connecting international/regional ticket** via the official **Hainan Airlines app**.
+2. **Open your booking confirmation page** in the app and tap the **Haikou transfer benefits** banner.
+3. **Complete registration in the linked Haikou Meilan Airport WeChat mini program** (uploading your passport/flight details) to receive your **QR code voucher**. If you are setting up WeChat for China payments anyway, see [WeChat Pay and TenPayGo for foreigners](/guides/wechat-pay-and-tenpaygo-for-foreigners/).
+4. **Arrive and redeem:** Clear immigration and customs, follow signs to the airport transit service desk or **Haikou Meilan International Airport Hotel**, and show your passport, boarding passes, and QR code.
+5. **Single room option:** Standard free allocation is **1 twin room shared by 2 passengers**; if you want the room to yourself, ask at check-in to pay the **~RMB 200** single-room supplement (subject to availability). If free hotel quotas are full during peak winter holidays, you can still take the **RMB 100 dining voucher**.
+
+### At Chongqing Jiangbei (CKG)
+
+1. **Decide hotel vs. tour first:** Overnight transit passengers with **6–48 hours** must pick **either** the free partner hotel (with round-trip shuttle) **or** the free sightseeing tour.
+2. **Apply at least 24 hours before landing** through the Hainan app link or the **"Chongqing Fly"** airport transit mini program to lock in your QR voucher.
+3. **Clear immigration and meet the desk/shuttle** using your passport, onward boarding pass, and QR code. For what to see if you explore on your own, browse our [Chongqing layover hub](/cities/chongqing/).
+
+**Need help from abroad?** Call Hainan Airlines' 24-hour hotline at **`+86-898-95339`** (**`95339`** inside China).
+
+## Visa & entry rules (including Hainan's extra 30-day exemption)
+
+All Hainan Airlines partner transit hotels sit **landside**, so you must legally clear border control:
+
+- **240-hour visa-free transit:** Haikou (HAK), Chongqing (CKG), Beijing Capital (PEK), Shenzhen (SZX), and Xi'an (XIY) are all designated **240-hour visa-free transit ports** for **57 nationalities** flying onward to a third country or region (check the [A→B→C third-country rule](/guides/third-country-rule-for-china-transit/) and run our [eligibility checker](/transit-visa/)).
+- **Hainan's separate 30-day visa-free entry:** Even if your itinerary does not fit 240-hour transit, Hainan province maintains its own **30-day regional visa-free scheme** for eligible nationalities (see [China's regional visa-free schemes](/guides/china-regional-visa-free-schemes/)).
+- **30-day unilateral visa-free entry:** Citizens of Australia, New Zealand, France, Germany, Spain, Italy, the Netherlands, and other eligible countries can enter visa-free across mainland China (see [30-day visa-free vs 240-hour transit](/guides/30-day-visa-free-vs-240-hour-transit/)).
+
+Partner hotels automatically file your mandatory [foreigner accommodation registration](/guides/hotel-registration-for-foreigners-in-china/) at check-in.
+
+## Transiting Beijing (PEK), Shenzhen (SZX) or Xi'an (XIY) instead?
+
+Because Hainan Airlines' Beijing hub offers **discount coupons rather than a guaranteed free night**, and OTA bookings are often excluded everywhere:
+
+- **Connecting through Beijing Capital (PEK)?** Compare Hilton Beijing Capital Airport, Cordis Beijing Capital Airport, and airside/landside options in our [Beijing PEK & PKX airport layover hotels guide](/guides/beijing-airport-layover-hotels/) and [Beijing Capital (PEK) airport guide](/airports/pek/). Have 10+ daytime hours? Check whether you can fit the [Great Wall from a Beijing layover](/guides/great-wall-from-beijing-layover/).
+- **Connecting through Shenzhen (SZX) or Xi'an (XIY)?** Plan your ground transfers and timing with our [Shenzhen (SZX) airport guide](/airports/szx/), [Xi'an (XIY) airport guide](/airports/xiy/), and [Xi'an Terracotta Army layover itinerary](/guides/xian-layover-itinerary/).
+- **Arrival basics:** Install a travel eSIM before departure ([best eSIM for China](/guides/best-esim-for-china/)) and set up Alipay and [DiDi ride-hailing](/guides/didi-and-ride-hailing-in-china/) so you are not stuck behind China's firewall on [airport Wi-Fi](/guides/china-airport-wifi/).
+
+## Further reading
+
+- [Free layover hotels: China Eastern, Southern & Air China compared](/guides/china-airline-layover-hotel/)
+- [Beijing airport layover hotels (PEK & PKX): inside & near](/guides/beijing-airport-layover-hotels/)
+- [China's regional visa-free schemes (Hainan & bilateral)](/guides/china-regional-visa-free-schemes/)
+- [Can you leave the airport during a China layover?](/guides/can-you-leave-the-airport-during-a-china-layover/)
+- [Luggage storage at China's airports](/guides/luggage-storage-at-china-airports/)
+
+**Frequently asked questions**
+
+### Does Hainan Airlines provide a free transit hotel in Beijing (PEK)?
+
+Not as a blanket free room for all economy passengers. Unlike Haikou and Chongqing, Hainan Airlines' Beijing (PEK) transit accommodation program primarily offers partner hotel discount coupons (such as H Rewards / Steigenberger / Blossom House vouchers via the Hainan app) rather than a guaranteed 100% free night for standard economy fares.
+
+### Why was my Hainan Airlines ticket rejected for the free transit hotel?
+
+The most common catch is the purchase channel: Hainan Airlines' flagship Haikou free transit hotel and dining benefits generally require tickets to be purchased directly through the official Hainan Airlines app or website. Tickets bought through third-party OTAs (such as Expedia or Trip.com) are frequently excluded.
+
+### How does Hainan Airlines' free transit hotel work at Haikou (HAK)?
+
+Eligible international or regional transfer passengers with a 4–72 hour layover at Haikou Meilan (HAK) can choose either 1 free night at the Haikou Meilan International Airport Hotel (twin-share; ~RMB 200 supplement for a private single room) or a RMB 100 dining voucher. Shorter layovers of 4 hours or less qualify for a RMB 60 dining voucher.
+
+### Can I get both the free hotel and the free tour on a Chongqing (CKG) Hainan Airlines layover?
+
+No. At Chongqing Jiangbei (CKG), qualifying 6–48 hour transit passengers using the Chongqing Fly program must choose either the free 1-night partner business hotel (with airport shuttle) or the free sightseeing tour (or transit lounge). The hotel and tour cannot be combined.
+
+### How do I book Hainan Airlines' free transit hotel?
+
+Open your booking confirmation inside the official Hainan Airlines app and tap the hub transfer benefits banner (which typically redirects you to the airport's partner WeChat mini program, such as Haikou Meilan Airport or Chongqing Fly, to generate a QR code voucher at least 24 hours before arrival). For assistance, call +86-898-95339 (95339 inside China).
+
+### Do I need a visa to stay at Hainan Airlines' transit hotels in Haikou or Chongqing?
+
+You need valid entry permission because the hotels are landside. Both Haikou (HAK) and Chongqing (CKG) are designated 240-hour visa-free transit ports for 57 nationalities flying to a third country or region, and Hainan province also operates its own separate 30-day visa-free entry scheme for dozens of nationalities.
+
+**Sources**
+
+- Hainan Airlines: Haikou Transit Hotel and Dining Services (official): https://www.hnair.com/adnews/HAKlayover
+- Hainan Airlines: Chongqing Transit Hotel and Tour Services (official): https://www.hnair.com/adnews/CKGlayover
+- National Immigration Administration (NIA): 240-Hour Visa-Free Transit Policy: https://en.nia.gov.cn/n147418/n147463/c183412/content.html
+
+---
+
 ## Is a China Layover Worth It? An Honest Look
 
 Source: https://chinalayoverguide.com/guides/is-a-china-layover-worth-it/
@@ -1697,6 +1811,230 @@ Shanghai is the easiest, Hongqiao is close to the center and Pudong is served by
 
 - National Immigration Administration (NIA) — Visa-Free Transit Policies (revised 2026-08-20): https://en.nia.gov.cn/n147418/n147463/c183412/content.html
 - Shanghai Airport — official transport information: https://www.shanghaiairport.com/
+
+---
+
+## Shenzhen Airlines Free Transit Hotel (2026): SZX & Rules
+
+Source: https://chinalayoverguide.com/guides/shenzhen-airlines-free-transit-hotel/
+Last updated: 2026-12-10
+
+> Last reviewed on 2026-12-10. Daily hotel room quotas at Shenzhen Bao'an (SZX) are capped during peak periods, so book through Shenzhen Airlines' Transfer Hotel portal as soon as your flights are confirmed.
+
+## The short answer
+
+**Yes, Shenzhen Airlines (ZH) gives qualifying connecting passengers a free overnight hotel stay and shuttle at Shenzhen Bao'an International Airport (SZX).** It is a straightforward single-hub program with a generous **6–36 hour** window for international connections (and **6–24 hours** for domestic transfers), making Shenzhen an increasingly popular Europe–Asia and Southeast Asia transit point.
+
+Two strict rules determine whether you get the room:
+
+1. **Both segments must be operated by Shenzhen Airlines (ZH)** on qualifying commercial ticket stock (typically starting with **`479`**). Partner or Star Alliance codeshares operated by another airline normally do not qualify.
+2. **The hotels are landside** (outside immigration), so you must be eligible to enter mainland China under [240-hour visa-free transit](/transit-visa/), 30-day visa-free entry, or a Chinese visa.
+
+For a side-by-side comparison with China Southern (which also serves Shenzhen), Air China, China Eastern, and XiamenAir, see our [China airline free transit hotel hub](/guides/china-airline-layover-hotel/).
+
+## Eligibility rules & what is included
+
+| Rule | Shenzhen Airlines requirement | Key catch |
+|---|---|---|
+| **Hub airport** | **Shenzhen Bao'an International Airport (SZX)** only | Does not apply to connections at other cities |
+| **Ticket & carrier** | Ticket prefix **`479`**; **both segments operated by Shenzhen Airlines (ZH)** | Separate tickets and non-ZH operating carriers (including Star Alliance partner metal) usually do not qualify |
+| **Transit window (international/regional)** | **6 to 36 hours (inclusive)** | Measured from arrival of leg 1 to scheduled departure of leg 2 |
+| **Transit window (domestic)** | **6 to 24 hours (inclusive)** | Same operating-carrier rule applies |
+| **What is included** | **1 free night** at a partner hotel near SZX (such as Hanting, Vienna International, or Tianhe), complimentary airport shuttle, and breakfast (per hotel policy) | Daily quotas are limited; solo economy travelers may be twin-shared unless paying a single-room supplement at check-in |
+| **Booking method** | Advance online/WeChat reservation (recommended) or on-site at SZX T3 | Walk-up availability is not guaranteed during busy holiday periods |
+
+## How to book Shenzhen Airlines' free transfer hotel
+
+### Option 1: Reserve online or in WeChat before you fly (recommended)
+
+1. Open Shenzhen Airlines' [official English Transfer Hotel page](https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BookingServices/TransferHotel/TransferHotel_en?language_id=102) or the **Shenzhen Airlines WeChat mini program** (`Service Hall → Transit Services → Transit Accommodation`).
+2. Enter your **passport number**, **13-digit `479` e-ticket number**, flight numbers, and travel dates.
+3. Submit your reservation and **screenshot your confirmation email or message** before departing.
+
+### Option 2: Claim at the SZX Terminal 3 transfer desk on arrival
+
+If you could not pre-book online and rooms remain available:
+
+1. **Clear Chinese immigration and customs** and exit landside inside **Terminal 3**.
+2. Go up to **Terminal 3, Level 4 (Departure Hall)** and walk to the **Shenzhen Airlines transit service counter on the west side of Island E (near Gate E24)**.
+3. Present your **passport** and **boarding passes / `479` e-ticket**. Staff check room availability, assign a partner hotel, and help connect you with the hotel shuttle driver (often using WeChat, so installing WeChat ahead of time saves a lot of friction: see [WeChat Pay and TenPayGo for foreigners](/guides/wechat-pay-and-tenpaygo-for-foreigners/)).
+
+**Need urgent help?** Call Shenzhen Airlines' 24-hour customer service hotline at **`95361`** (**`+86-755-95361`** from abroad).
+
+## Visa rules & the Hong Kong border trap
+
+- **240-hour visa-free transit:** Shenzhen Bao'an (SZX) is a designated **240-hour visa-free transit port** for **57 nationalities** flying onward to a third country or region (confirm the [A→B→C third-country rule](/guides/third-country-rule-for-china-transit/) and test your route in our [eligibility checker](/transit-visa/)). Your permitted travel area covers **all of Guangdong province** (Shenzhen, Guangzhou, Zhuhai, Foshan, Dongguan) plus cross-province permitted areas.
+- **30-day unilateral visa-free entry:** Eligible nationalities (including Australia, New Zealand, Malaysia, Singapore, and much of Europe) can enter visa-free without transit-only restrictions (compare [30-day visa-free vs 240-hour transit](/guides/30-day-visa-free-vs-240-hour-transit/)).
+- **Do not casually cross into Hong Kong mid-layover:** Hong Kong is a separate immigration jurisdiction. Stepping across to Hong Kong counts as **exiting mainland China**, which terminates a single-entry 240-hour transit permit and requires fresh entry eligibility to come back to SZX for your onward flight.
+
+Every partner hotel handles your mandatory [foreigner accommodation registration](/guides/hotel-registration-for-foreigners-in-china/) automatically at check-in.
+
+## Making the most of a Shenzhen (SZX) layover
+
+Once you drop your bags at the transit hotel (or leave carry-ons at SZX left-luggage counters: see [luggage storage at China's airports](/guides/luggage-storage-at-china-airports/)):
+
+- **Metro Line 11 (Airport Express):** runs directly from SZX Terminal 3 into **Futian** and **Chegongmiao** in **30–50 minutes** for **~¥7–10** (traffic-proof and signed in English).
+- **Taxi or DiDi:** **40–60 minutes** and **¥100–150** into Futian or Nanshan. Set up [DiDi ride-hailing](/guides/didi-and-ride-hailing-in-china/) and Alipay ([how to pay in China](/guides/payments-in-china-for-foreigners/)) before flying.
+- **What to do with 7–24 hours:** Ping An Finance Centre skyline, Shenzhen Bay boardwalk, OCT Loft galleries and cafés, or Cantonese seafood and dim sum. See our [Shenzhen layover hub](/cities/shenzhen/) and [Shenzhen Bao'an (SZX) airport guide](/airports/szx/) for exact transfer times and layover windows.
+
+## What if your ticket does not qualify?
+
+If your itinerary uses separate tickets, a codeshare operated by another Star Alliance carrier, or a layover under 6 hours:
+
+- **Book an airport-area hotel near SZX Terminal 3** (several international chain and airport-adjacent hotels sit within 5–10 minutes of T3) or stay directly on **Metro Line 11 in Futian / Qianhai** if you have 14+ hours and want city dining.
+- **Short daytime stop (under 6 hours)?** Stay airside in Terminal 3 rather than clearing immigration.
+- **Connectivity before you land:** Install a roaming travel eSIM before departure ([best eSIM for China](/guides/best-esim-for-china/)) so Google Maps alternatives, WhatsApp, and WeChat shuttle messages work immediately, with [China airport Wi-Fi](/guides/china-airport-wifi/) as backup.
+
+## Further reading
+
+- [Free layover hotels: China Eastern, Southern & Air China compared](/guides/china-airline-layover-hotel/)
+- [China Southern free transit hotel (2026): CAN & SZX guide](/guides/china-southern-free-transit-hotel/)
+- [Shenzhen Bao'an (SZX) airport layover guide](/airports/szx/)
+- [Shenzhen layover city hub](/cities/shenzhen/)
+- [Can you leave the airport during a China layover?](/guides/can-you-leave-the-airport-during-a-china-layover/)
+
+**Frequently asked questions**
+
+### Does Shenzhen Airlines offer a free transit hotel at Shenzhen Airport (SZX)?
+
+Yes. Shenzhen Airlines (ZH) provides one complimentary hotel night, airport shuttle, and breakfast (per hotel policy) at Shenzhen Bao'an International Airport (SZX) for qualifying connecting passengers flying on Shenzhen Airlines-operated flights.
+
+### What layover length qualifies for Shenzhen Airlines' free transfer hotel?
+
+You need a connection time of 6 to 36 hours (inclusive) when an international or regional flight is involved, or 6 to 24 hours for domestic-to-domestic connections, measured between the arrival of your first flight and the scheduled departure of your onward flight.
+
+### Where is the Shenzhen Airlines transit hotel counter at Shenzhen Bao'an Airport (SZX)?
+
+At Shenzhen Bao'an Airport (SZX), the Shenzhen Airlines transit service desk is in Terminal 3, Level 4 (Departure Hall), on the west side of Island E (near Gate E24). Present your passport and boarding passes so staff can confirm your room assignment and coordinate the hotel shuttle.
+
+### Do Air China or Star Alliance codeshare flights qualify for Shenzhen Airlines' free hotel?
+
+Usually no. Shenzhen Airlines requires both connecting segments to be operated by Shenzhen Airlines itself (typically on 479 ticket stock). If one leg is operated by Air China or another Star Alliance partner, confirm directly via the official Transfer Hotel portal or hotline 95361 before counting on a free room.
+
+### Do I have to share a room as a solo economy traveler on Shenzhen Airlines?
+
+Solo economy passengers may be paired in a twin-share room with another same-sex traveler by default. If you prefer a private room, you can usually request a single-room upgrade by paying a supplement directly at the partner hotel front desk, subject to availability.
+
+### Can I cross into Hong Kong during my Shenzhen Airlines layover while using the free hotel?
+
+Be very careful. Crossing the land or ferry border into Hong Kong counts as leaving mainland China. Unless your passport qualifies for multiple entries (such as 30-day visa-free entry or a multi-entry visa), crossing into Hong Kong can void a single-use 240-hour transit entry and complicate re-entering Shenzhen for your onward flight.
+
+**Sources**
+
+- Shenzhen Airlines: Transfer Hotel Service and Connection Windows (official, English): https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BookingServices/TransferHotel/TransferHotel_en?language_id=102
+- National Immigration Administration (NIA): 240-Hour Visa-Free Transit Policy: https://en.nia.gov.cn/n147418/n147463/c183412/content.html
+
+---
+
+## Sichuan Airlines Free Transit Hotel (2026): TFU & Booking
+
+Source: https://chinalayoverguide.com/guides/sichuan-airlines-free-transit-hotel/
+Last updated: 2026-12-10
+
+> Last reviewed on 2026-12-10. Confirm room allocation and current booking cutoffs with Sichuan Airlines directly after ticketing, as partner hotel quotas at Chengdu Tianfu (TFU) fill quickly during holiday peaks.
+
+## The short answer
+
+**Sichuan Airlines (3U) offers one of the most generous free transit hotel windows in mainland China.** If you are connecting through **Chengdu Tianfu (TFU)** or **Chengdu Shuangliu (CTU)** on a qualifying ticket starting with **`876`**, you can claim **one free hotel night, breakfast, and round-trip airport shuttle**, with official international connection windows stretching all the way up to **240 hours** (compared with 24–30 hours on most other carriers).
+
+The catch is booking logistics: **you must reserve before you fly**, and the Chinese app/WeChat flow trips up travelers without a mainland phone number. Below is the exact checklist, including the English-friendly email and phone channels that work from abroad.
+
+For a side-by-side comparison with Air China (which also hubs at Chengdu TFU), China Southern, China Eastern, and XiamenAir, see our [China airline free transit hotel hub](/guides/china-airline-layover-hotel/).
+
+## Eligibility rules & what is included
+
+| Rule | Sichuan Airlines requirement | Key catch |
+|---|---|---|
+| **Ticket stock** | 13-digit ticket number starting **`876`** on one single itinerary | Separate tickets and non-876 partner ticket stock do not qualify |
+| **Operating carrier** | Connecting flights operated by **Sichuan Airlines (3U)** | Confirm codeshares carefully before assuming eligibility |
+| **Eligible airports** | **Chengdu Tianfu (TFU)** and **Chengdu Shuangliu (CTU)** | Dual-airport CTU ↔ TFU transits are covered, and you can pick a hotel near either airport |
+| **Transit window** | **6–48 hours** (domestic) · **6–240 hours** (when an international leg is included) | Covers **1 free night** (not multiple nights on a multi-day stopover) |
+| **What is included** | **1 free night** at a designated partner hotel (such as Joyhub Cheer / Tianfu airport campus hotels), breakfast, and round-trip airport shuttle | Rooms are quota-capped; standard economy may be twin-share unless you pay a single-room upgrade at check-in |
+| **Booking cutoff** | Official WeChat/domestic window opens up to 30 days ahead and closes hours before departure; **email/international requests should be sent at least 48 hours to 7 days before your first flight** | Walk-ups at TFU are frequently turned away when daily quotas fill |
+
+## How to book Sichuan Airlines' free transit hotel
+
+Because Sichuan Airlines' English website does not always expose a live self-service hotel form, international travelers have three practical channels:
+
+### Option 1: Email Sichuan Airlines directly (easiest from abroad)
+
+Many overseas passengers flying from Australia, Europe, or Southeast Asia secure their room by emailing **`e-bookingservice@sichuanair.com`** at least **3–7 days before departure**. Include all details in one clear message so there is no back-and-forth delay:
+
+- Full passenger name(s) exactly as shown on your passport (`SURNAME/GIVENNAME`)
+- Passport number and nationality
+- Your 13-digit **`876`** e-ticket number(s) and booking reference (PNR)
+- Inbound and outbound flight numbers, dates, and arrival/departure times at **TFU** (or **CTU**)
+- Whether you are traveling solo or with a companion (so companions can be paired in the same room)
+
+Save a PDF or screenshot of the confirmation reply (including the assigned hotel name, booking code, and shuttle instructions) before boarding.
+
+### Option 2: Sichuan Airlines WeChat Mini Program / App (fastest if you have WeChat)
+
+If you are already setting up WeChat for payments in China (see [WeChat Pay and TenPayGo for foreigners](/guides/wechat-pay-and-tenpaygo-for-foreigners/)):
+
+1. Open WeChat and search the official **Sichuan Airlines (四川航空)** mini program (or open the Sichuan Airlines app).
+2. Go to **`Service Hall` (`服务大厅`) → `Transit Services` (`中转服务`) → `Transit Hotel` (`中转住宿`)**.
+3. Select your arrival airport (**Tianfu TFU** or **Shuangliu CTU**), verify your `876` ticket, pick an available partner hotel, and screenshot your voucher.
+
+### Option 3: Call the hotline or ask your booking agency
+
+- **Sichuan Airlines 24-hour hotline:** **`+86-28-95378`** or **`+86-28-88888888`** (English support available via the voice menu).
+- **Booked via an OTA or travel agent?** Ask your agency to submit the `876` transit accommodation request on your behalf well ahead of your first flight.
+
+## Arriving at Chengdu Tianfu (TFU): what to expect
+
+1. **Clear immigration first.** Partner hotels are **landside**. Confirm you qualify for [240-hour visa-free transit](/transit-visa/) (TFU and CTU both cover **11 cities in Sichuan** plus cross-province permitted areas under the [65 ports and permitted areas policy](/guides/240-hour-transit-ports-and-permitted-areas/)) or 30-day visa-free entry (compare [30-day visa-free vs 240-hour transit](/guides/30-day-visa-free-vs-240-hour-transit/)).
+2. **Collect bags if required and follow GTC signs.** At Chengdu Tianfu (TFU), partner transit hotel shuttles typically pick up from the **Ground Transportation Center (GTC)** or designated lower-floor shuttle bays listed in your confirmation email.
+3. **Check in with your passport.** The hotel automatically handles your mandatory [foreigner accommodation registration](/guides/hotel-registration-for-foreigners-in-china/).
+
+**Planning to see the pandas during a long Chengdu layover?** Remember two facts about **Chengdu Tianfu (TFU)**: it sits **~50 km southeast of central Chengdu** (35–40 minutes on express Metro Line 18, or 50–70 minutes by [DiDi ride-hailing](/guides/didi-and-ride-hailing-in-china/)), and **giant pandas are most active before 10:00 AM**. Plan your route carefully with our [Chengdu layover hub](/cities/chengdu/), [Chengdu panda layover itinerary](/guides/chengdu-layover-itinerary/), and [Chengdu Tianfu (TFU) airport guide](/airports/tfu/).
+
+## What if your ticket does not qualify (or quotas are full)?
+
+Because **Chengdu Tianfu (TFU)** is far from downtown, getting stranded without a pre-booked room at midnight is miserable. If your ticket is excluded, you booked separate flights, or free rooms are sold out:
+
+- **Stay right on the TFU airport campus:** Hotels inside the Tianfu airport complex (such as Joyhub Cheer / Joyhub Air) sit minutes from the terminals and save you a 100 km round-trip into downtown on a short overnight stop.
+- **Overnight in downtown Chengdu (16+ hours):** Take Metro Line 18 into the city so you are much closer to the Chengdu Research Base of Giant Panda Breeding early the next morning.
+- **Prep your data and payments before landing:** Set up a travel eSIM ([best eSIM for China](/guides/best-esim-for-china/)) and Alipay/WeChat Pay ([how to pay in China](/guides/payments-in-china-for-foreigners/)) before boarding, and keep [China airport Wi-Fi](/guides/china-airport-wifi/) and [airport luggage storage](/guides/luggage-storage-at-china-airports/) in mind if you explore during the day.
+
+## Further reading
+
+- [Free layover hotels: China Eastern, Southern & Air China compared](/guides/china-airline-layover-hotel/)
+- [Air China free transit hotel (2026): PEK, TFU & app guide](/guides/air-china-free-transit-hotel/)
+- [Chengdu Tianfu (TFU) airport layover guide](/airports/tfu/)
+- [Things to do in Chengdu on a layover: pandas & timing](/guides/chengdu-layover-itinerary/)
+- [Can you leave the airport during a China layover?](/guides/can-you-leave-the-airport-during-a-china-layover/)
+
+**Frequently asked questions**
+
+### Does Sichuan Airlines provide a free transit hotel in Chengdu?
+
+Yes. Sichuan Airlines (3U) offers one complimentary night, breakfast, and round-trip airport shuttle at Chengdu Tianfu (TFU) and Chengdu Shuangliu (CTU) for qualifying connecting passengers holding a single ticket starting with 876.
+
+### How long can my layover be for Sichuan Airlines' free transit hotel?
+
+Sichuan Airlines publishes one of the widest transit windows of any Chinese carrier: 6–48 hours for domestic connections, and up to 6–240 hours when at least one segment is international (covering 1 free night). Confirm your exact fare and connection window before relying on it.
+
+### How do foreign travelers book Sichuan Airlines' free transit hotel without a Chinese phone number?
+
+Because the Chinese WeChat mini program can be tricky for overseas travelers, many international passengers book by emailing Sichuan Airlines at e-bookingservice@sichuanair.com with their full name, passport number, 13-digit 876 ticket number, and flight dates, or by calling +86-28-95378 / +86-28-88888888 (or asking their ticketing agency to submit the request).
+
+### Can I get a Sichuan Airlines transit hotel at the airport without booking in advance?
+
+Do not count on walk-ups. Sichuan Airlines states that rooms must be reserved in advance and are subject to strict daily quotas. Walk-up requests at Chengdu Tianfu (TFU) are frequently refused when partner hotels fill up.
+
+### What if I land at Chengdu Tianfu (TFU) and depart from Chengdu Shuangliu (CTU)?
+
+Sichuan Airlines covers both Chengdu Tianfu (TFU) and Chengdu Shuangliu (CTU), and dual-airport transit passengers can typically choose a partner hotel near either airport. Factor in 1–1.5 hours of ground transfer time between the two airports.
+
+### Do I need a Chinese visa to use Sichuan Airlines' free hotel at Chengdu TFU?
+
+You need valid entry permission because the partner hotels are landside outside border control. Chengdu Tianfu (TFU) and Shuangliu (CTU) are both designated 240-hour visa-free transit ports for 57 nationalities flying to a third country or region, and travelers from 30-day visa-free countries (such as Australia, New Zealand, and much of Europe) can enter visa-free as well.
+
+**Sources**
+
+- Sichuan Airlines: Transit Hotel Service Terms (official, Chinese): https://www.sichuanair.com/value-added-services/old-rev-001.html
+- National Immigration Administration (NIA): 240-Hour Visa-Free Transit Policy: https://en.nia.gov.cn/n147418/n147463/c183412/content.html
 
 ---
 
