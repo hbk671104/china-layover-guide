@@ -31,7 +31,7 @@ const UA =
 // Sites that block datacenter/bot traffic. A failure here is NOT proof the
 // link is dead for a real user in a browser, so we report it separately
 // rather than as BROKEN.
-const BOT_BLOCKED = ['airalo.com', 'getnomad.app', 'nomadesim.com', 'klook.com', 'tp.media'];
+const BOT_BLOCKED = ['airalo.com', 'getnomad.app', 'nomadesim.com', 'klook.com', 'tp.media', 'trip.com'];
 
 function walk(dir, out = []) {
   let entries;

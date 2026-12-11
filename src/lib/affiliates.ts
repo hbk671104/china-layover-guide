@@ -3,24 +3,41 @@
  *
  * All commercial links render statically in HTML (immune to Astro ClientRouter
  * transitions) with explicit `rel="sponsored nofollow noopener"` and structured
- * `sub_id` tags so Travelpayouts reporting attributes clicks to exact pages and
- * placements.
+ * sub-ID tags (`sub_id` on Travelpayouts, `trip_sub1` on Trip.com Direct) so
+ * reporting attributes clicks to exact pages and placements.
  */
 
 export const TRAVELPAYOUTS_MARKER = '812569';
 export const TRAVELPAYOUTS_PROJECT_ID = '607436';
+
+export const TRIPCOM_ALLIANCE_ID = '11636080';
+export const TRIPCOM_SITE_ID = '338205337';
+export const TRIPCOM_TOOL_ID = 'D22054090';
+
 export const AFFILIATE_REL = 'sponsored nofollow noopener';
 
-export type AffiliateProgramId = 'klook' | 'airalo';
+export type AffiliateProgramId = 'klook' | 'airalo' | 'tripcom';
 
-export interface AffiliateProgramConfig {
+interface BaseAffiliateProgramConfig {
   id: AffiliateProgramId;
-  network: 'travelpayouts';
   brandName: string;
-  campaignId: string;
-  placementId: string;
   allowedHosts: readonly string[];
 }
+
+export interface TravelpayoutsProgramConfig extends BaseAffiliateProgramConfig {
+  network: 'travelpayouts';
+  campaignId: string;
+  placementId: string;
+}
+
+export interface TripcomProgramConfig extends BaseAffiliateProgramConfig {
+  network: 'tripcom';
+  allianceId: string;
+  siteId: string;
+  toolId: string;
+}
+
+export type AffiliateProgramConfig = TravelpayoutsProgramConfig | TripcomProgramConfig;
 
 export const AFFILIATE_PROGRAMS: Record<AffiliateProgramId, AffiliateProgramConfig> = {
   klook: {
@@ -38,6 +55,15 @@ export const AFFILIATE_PROGRAMS: Record<AffiliateProgramId, AffiliateProgramConf
     campaignId: '541',
     placementId: '8310',
     allowedHosts: ['www.airalo.com', 'airalo.com'],
+  },
+  tripcom: {
+    id: 'tripcom',
+    network: 'tripcom',
+    brandName: 'Trip.com',
+    allianceId: TRIPCOM_ALLIANCE_ID,
+    siteId: TRIPCOM_SITE_ID,
+    toolId: TRIPCOM_TOOL_ID,
+    allowedHosts: ['www.trip.com', 'trip.com'],
   },
 };
 
@@ -98,6 +124,15 @@ export function buildAffiliateUrl({ program, targetUrl, subId }: BuildAffiliateU
     throw new Error(
       `Host "${parsed.hostname}" is not allowed for program "${program}" (expected ${config.allowedHosts.join(', ')})`,
     );
+  }
+
+  if (config.network === 'tripcom') {
+    const url = new URL(parsed.toString());
+    url.searchParams.set('Allianceid', config.allianceId);
+    url.searchParams.set('SID', config.siteId);
+    url.searchParams.set('trip_sub1', subId);
+    url.searchParams.set('trip_sub3', config.toolId);
+    return url.toString();
   }
 
   const params = new URLSearchParams({
