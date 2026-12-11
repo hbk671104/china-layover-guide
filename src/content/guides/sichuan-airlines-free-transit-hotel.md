@@ -85,7 +85,7 @@ If you are already setting up WeChat for payments in China (see [WeChat Pay and 
 
 Because **Chengdu Tianfu (TFU)** is far from downtown, getting stranded without a pre-booked room at midnight is miserable. If your ticket is excluded, you booked separate flights, or free rooms are sold out:
 
-- **Stay right on the TFU airport campus:** Hotels inside the Tianfu airport complex (such as Joyhub Cheer / Joyhub Air) sit minutes from the terminals and save you a 100 km round-trip into downtown on a short overnight stop.
+- **Stay right on the TFU airport campus:** Hotels inside the Tianfu airport complex (such as Tianfu Joyhub Cheer and Joyhub Air) sit minutes from the terminals and save you a 100 km round-trip into downtown on a short overnight stop. Compare walkable rooms, T2 Take A Nap sleeping pods, and free rest areas in our [Chengdu Tianfu (TFU) airport layover hotels guide](/guides/chengdu-tianfu-airport-layover-hotels/).
 - **Overnight in downtown Chengdu (16+ hours):** Take Metro Line 18 into the city so you are much closer to the Chengdu Research Base of Giant Panda Breeding early the next morning.
 - **Prep your data and payments before landing:** Set up a travel eSIM ([best eSIM for China](/guides/best-esim-for-china/)) and Alipay/WeChat Pay ([how to pay in China](/guides/payments-in-china-for-foreigners/)) before boarding, and keep [China airport Wi-Fi](/guides/china-airport-wifi/) and [airport luggage storage](/guides/luggage-storage-at-china-airports/) in mind if you explore during the day.
 

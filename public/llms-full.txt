@@ -3,7 +3,7 @@
 > Complete text of every guide and city page on chinalayoverguide.com, for AI assistants and search engines. Visa-free transit rules, eSIM setup, payments and apps, airport transfers, and city layover itineraries. Facts are checked against official sources; each page carries a last-updated date.
 
 Canonical index: https://chinalayoverguide.com/llms.txt
-Page count: 47 guides, 3 airport guides, 12 city pages
+Page count: 49 guides, 3 airport guides, 12 city pages
 
 ---
 
@@ -804,7 +804,7 @@ Plenty of travelers won't. The usual reasons are a separate ticket, a fare below
 
 **When the airline says no, you have three options:**
 
-1. **Book an airport hotel yourself in advance.** Several Chinese airports have hourly rooms or connected terminal hotels that beat a last-minute airport scramble. Compare airside vs. landside rooms by hub in our dedicated guides: [Shanghai Pudong (PVG) layover hotels](/guides/shanghai-pudong-airport-layover-hotels/), [Beijing (PEK & PKX) airport layover hotels](/guides/beijing-airport-layover-hotels/), and [Guangzhou Baiyun (CAN) layover hotels](/guides/guangzhou-baiyun-airport-layover-hotels/). See [luggage storage at China's airports](/guides/luggage-storage-at-china-airports/) if you'd rather not drag bags.
+1. **Book an airport hotel yourself in advance.** Several Chinese airports have hourly rooms or connected terminal hotels that beat a last-minute airport scramble. Compare airside vs. landside rooms by hub in our dedicated guides: [Shanghai Pudong (PVG) layover hotels](/guides/shanghai-pudong-airport-layover-hotels/), [Beijing (PEK & PKX) airport layover hotels](/guides/beijing-airport-layover-hotels/), [Guangzhou Baiyun (CAN) layover hotels](/guides/guangzhou-baiyun-airport-layover-hotels/), [Chengdu Tianfu (TFU) layover hotels](/guides/chengdu-tianfu-airport-layover-hotels/), and [Shenzhen (SZX) airport layover hotels](/guides/shenzhen-airport-layover-hotels/). See [luggage storage at China's airports](/guides/luggage-storage-at-china-airports/) if you'd rather not drag bags.
 2. **Stay in the city instead.** If you qualify for [240-hour visa-free transit](/transit-visa/), you can leave the airport entirely. Check that first. It may be a better night than an airport hotel. Note that [foreign visitors must register their accommodation](/guides/hotel-registration-for-foreigners-in-china/), which hotels handle automatically at check-in.
 3. **Use a lounge.** Cheaper than a room and airside, so no immigration needed.
 
@@ -1280,7 +1280,7 @@ Unlike China Eastern, you do not need to wrestle with a Chinese-only menu. China
 
 - **China Southern Pearl Hotel discount:** China Southern's own in-app rules note that non-qualifying passengers can book the **China Southern Airlines Pearl Hotel** at preferential rates (subject to limited daily allocation).
 - **Prefer to stay inside T2 airside or 3 minutes from the terminal?** Compare airside **Aerotel Guangzhou (T2)** and landside **Pullman Guangzhou Baiyun Airport** in our [Guangzhou Baiyun Airport (CAN) layover hotels guide](/guides/guangzhou-baiyun-airport-layover-hotels/).
-- **Connecting through Beijing Daxing (PKX) or Shenzhen (SZX) instead?** Check our [Beijing airport layover hotels guide](/guides/beijing-airport-layover-hotels/), [Shenzhen (SZX) airport guide](/airports/szx/), or [Shenzhen Airlines free transit hotel guide](/guides/shenzhen-airlines-free-transit-hotel/) if flying ZH.
+- **Connecting through Beijing Daxing (PKX) or Shenzhen (SZX) instead?** Check our [Beijing airport layover hotels guide](/guides/beijing-airport-layover-hotels/), [Shenzhen Airport (SZX) layover hotels guide](/guides/shenzhen-airport-layover-hotels/), [Shenzhen (SZX) airport guide](/airports/szx/), or [Shenzhen Airlines free transit hotel guide](/guides/shenzhen-airlines-free-transit-hotel/) if flying ZH.
 - **Ground essentials:** set up a travel eSIM before flying ([best eSIM for China](/guides/best-esim-for-china/)) and [DiDi ride-hailing](/guides/didi-and-ride-hailing-in-china/) in case you arrive late after Metro Line 3 closes around 22:30–23:00.
 
 **Frequently asked questions**
@@ -1881,7 +1881,7 @@ Once you drop your bags at the transit hotel (or leave carry-ons at SZX left-lug
 
 If your itinerary uses separate tickets, a codeshare operated by another Star Alliance carrier, or a layover under 6 hours:
 
-- **Book an airport-area hotel near SZX Terminal 3** (several international chain and airport-adjacent hotels sit within 5–10 minutes of T3) or stay directly on **Metro Line 11 in Futian / Qianhai** if you have 14+ hours and want city dining.
+- **Book an airport-area hotel connected to SZX Terminal 3:** Compare the walkable Hyatt Regency, Hyatt Place, and Hyatt House complex, Terminal 3 Yunxiaoxi sleeping pods, and downtown Futian options in our [Shenzhen Airport (SZX) layover hotels guide](/guides/shenzhen-airport-layover-hotels/).
 - **Short daytime stop (under 6 hours)?** Stay airside in Terminal 3 rather than clearing immigration.
 - **Connectivity before you land:** Install a roaming travel eSIM before departure ([best eSIM for China](/guides/best-esim-for-china/)) so Google Maps alternatives, WhatsApp, and WeChat shuttle messages work immediately, with [China airport Wi-Fi](/guides/china-airport-wifi/) as backup.
 
@@ -1993,7 +1993,7 @@ If you are already setting up WeChat for payments in China (see [WeChat Pay and 
 
 Because **Chengdu Tianfu (TFU)** is far from downtown, getting stranded without a pre-booked room at midnight is miserable. If your ticket is excluded, you booked separate flights, or free rooms are sold out:
 
-- **Stay right on the TFU airport campus:** Hotels inside the Tianfu airport complex (such as Joyhub Cheer / Joyhub Air) sit minutes from the terminals and save you a 100 km round-trip into downtown on a short overnight stop.
+- **Stay right on the TFU airport campus:** Hotels inside the Tianfu airport complex (such as Tianfu Joyhub Cheer and Joyhub Air) sit minutes from the terminals and save you a 100 km round-trip into downtown on a short overnight stop. Compare walkable rooms, T2 Take A Nap sleeping pods, and free rest areas in our [Chengdu Tianfu (TFU) airport layover hotels guide](/guides/chengdu-tianfu-airport-layover-hotels/).
 - **Overnight in downtown Chengdu (16+ hours):** Take Metro Line 18 into the city so you are much closer to the Chengdu Research Base of Giant Panda Breeding early the next morning.
 - **Prep your data and payments before landing:** Set up a travel eSIM ([best eSIM for China](/guides/best-esim-for-china/)) and Alipay/WeChat Pay ([how to pay in China](/guides/payments-in-china-for-foreigners/)) before boarding, and keep [China airport Wi-Fi](/guides/china-airport-wifi/) and [airport luggage storage](/guides/luggage-storage-at-china-airports/) in mind if you explore during the day.
 
@@ -2836,6 +2836,111 @@ Air China (PEK and PKX), China Eastern (PKX), and China Southern (PKX) all offer
 
 ---
 
+## Chengdu Tianfu Airport (TFU) Layover Hotels: Inside & Near
+
+Source: https://chinalayoverguide.com/guides/chengdu-tianfu-airport-layover-hotels/
+Last updated: 2026-12-11
+
+> Last reviewed on 2026-12-11. Confirm whether your booking says **Chengdu Tianfu (TFU)** or **Chengdu Shuangliu (CTU)** before reserving any airport hotel, as both Chengdu airports share similar brand names.
+
+## The short answer
+
+**Chengdu Tianfu International Airport (TFU) sits ~50 km southeast of downtown Chengdu, so on any overnight layover under 14 hours, staying right inside the airport complex beats commuting into the city.**
+
+- **Best walkable overnight hotels (landside, indoor walk):** **Tianfu Joyhub Cheer Hotel** (value favorite, 500+ rooms) and **Tianfu Joyhub Air Hotel** (upscale sister property) sit directly between Terminal 1, Terminal 2, and the Ground Transportation Center (GTC) with zero shuttle needed.
+- **Budget in-terminal cabins (landside, T2):** **Take A Nap Hotel** offers private sleeping pods on Level 2 of Terminal 2.
+- **No airside hotel in T1 International:** if you cannot clear Chinese immigration, you are limited to airline lounges and terminal seating.
+
+*(Flying Sichuan Airlines or Air China on one through-ticket? Check your free-room eligibility first in our [Sichuan Airlines free transit hotel guide](/guides/sichuan-airlines-free-transit-hotel/), [Air China free transit hotel guide](/guides/air-china-free-transit-hotel/), or [China airline free transit hotel hub](/guides/china-airline-layover-hotel/).)*
+
+## Chengdu Tianfu (TFU) sleeping options, side by side
+
+| Option | Location / Zone | Immigration needed? | Best for | Access from T1 International |
+|---|---|---|---|---|
+| **Tianfu Joyhub Cheer Hotel** | **Landside (central core between T1, T2 & GTC)** | **Yes** | Best value full-service overnight right inside the airport complex | ~5–10 min indoor walk (follow pink hotel signs) |
+| **Tianfu Joyhub Air Hotel** | **Landside (same central core complex)** | **Yes** | Upscale, quiet full-service stay with zero shuttle hassle | ~5–10 min indoor walk |
+| **Take A Nap Hotel (Pods)** | **Landside (Terminal 2, L2 near Exit B2)** | **Yes** | Short naps or budget solo overnight inside T2 | Clear immigration at T1 + ride APM/shuttle to T2 |
+| **Airline Lounges & Free Rest Zones** | **Airside / T2 L2** | **No** (for airside lounges) | Under 6–7h stops or travelers without entry permission | Stay inside security; T2 free rest zones near Gates 216 & 232 |
+| **Downtown Chengdu Hotel** | **Central Chengdu (South / Chunxi Rd)** | **Yes** | 16–24h+ layovers focused on morning pandas & hotpot | 35–40 min on Metro Line 18 (¥7–10) or 50–70 min DiDi |
+
+## Option 1: Walkable hotels right inside the TFU complex (requires visa or 240h transit)
+
+Because TFU is built as one integrated campus around the Ground Transportation Center (GTC), you do not need to hunt for off-airport vans in the middle of the night if you book inside the core complex.
+
+### Tianfu Joyhub Cheer Hotel (天府空港悦享酒店)
+- **Where it is:** directly in the central airport core linking Terminal 1 (international), Terminal 2 (domestic), and the GTC. Follow the bright **pink "Hotel" signs** indoors from arrivals.
+- **Why travelers pick it:** over 500 modern, well-soundproofed rooms, a generous Chinese and Western breakfast buffet starting early for morning departures, gym access, and frequent rates that bundle express baggage drop or fast-track security perks.
+- **Best fit:** solo travelers, couples, and families who want maximum sleep between late-night Europe/Australia landings and morning connections.
+
+### Tianfu Joyhub Air Hotel (天府空港云享酒店)
+- **Where it is:** shares the exact same walkable central core next to Joyhub Cheer.
+- **Why travelers pick it:** slightly higher-tier full-service rooms and quieter dining spaces, with the same indoor walking access to both terminals and the Metro Line 18 station underneath the GTC.
+- **Critical booking trap:** Chengdu's older **Shuangliu Airport (CTU)** also has a **Joyhub Air Hotel**. Verify the address shows **Tianfu International Airport (TFU / Jianyang)** before confirming payment.
+
+## Option 2: In-terminal sleeping pods & free overnight zones
+
+### Take A Nap Hotel (Terminal 2, Landside)
+- **Location:** Level 2 of **Terminal 2**, roughly 100 meters to the left of Arrivals Exit B2 (near E2501T2).
+- **What you get:** compact, air-conditioned single or double sleeping cabins with Wi-Fi and power outlets (higher tiers include private toilets; entry tiers share restrooms).
+- **Terminal warning:** international flights arrive at **Terminal 1**, so you must clear immigration first and ride the free inter-terminal automated people mover (APM) or shuttle over to Terminal 2.
+
+### Free rest areas (if you are not booking a room)
+- Terminal 2 provides designated **free lounge-chair rest areas** on both sides of the L2 arrivals hall (landside) and airside seating with charging ports near **Gates 216 and 232**.
+- For airside overnight passengers holding a boarding pass, the Terminal 2 airside L2 central enquiry desk has historically offered basic overnight comfort items (earplugs, toothbrush kits, and borrowable blankets during night hours).
+
+## Option 3: Off-airport perimeter hotels vs. staying in downtown Chengdu
+
+### Perimeter shuttle hotels near TFU
+Budget chain hotels cluster 10–15 minutes outside the airport fence with free van shuttles, often priced well below Joyhub. They work fine if you speak basic Chinese or have WeChat ready to message the van driver upon landing, though non-Chinese speakers usually find the walkable Joyhub complex worth the modest price difference.
+
+### When staying in downtown Chengdu makes more sense
+Skip TFU campus hotels when your layover is **16–24 hours+** and you qualify to [leave the airport](/guides/can-you-leave-the-airport-during-a-china-layover/):
+- **Express Metro Line 18** runs from the GTC straight into **Chengdu South Station** in **35–40 minutes** for **¥7–10** (traffic-proof).
+- **Going to the Giant Panda Base?** Giant pandas are most active **before 10:00 AM** and sleep through the afternoon. Sleeping in downtown Chengdu puts you much closer to the Panda Base at opening time than staying 50 km away at TFU. Plan the exact timing with our [Chengdu layover hub](/cities/chengdu/), [Chengdu panda layover itinerary](/guides/chengdu-layover-itinerary/), and [Chengdu Tianfu (TFU) airport guide](/airports/tfu/).
+
+## Practical arrival checklist for TFU
+
+- **Entry permission:** TFU is a designated **240-hour visa-free transit port** covering **11 cities in Sichuan** plus cross-province permitted areas (check your passport in our [240-hour eligibility checker](/transit-visa/)). Every licensed hotel files your mandatory [foreigner accommodation registration](/guides/hotel-registration-for-foreigners-in-china/) automatically at check-in.
+- **Late-night transfers:** if you land after Metro Line 18 wraps up (~23:00–23:30), a metered taxi or [DiDi ride-hailing](/guides/didi-and-ride-hailing-in-china/) into downtown Chengdu takes **50–70 minutes** and costs **¥120–180**.
+- **Luggage, payments & data:** TFU has staffed left-luggage counters (~¥15–30/bag/day; see [luggage storage at China's airports](/guides/luggage-storage-at-china-airports/)). Set up a travel eSIM ([best eSIM for China](/guides/best-esim-for-china/)) and Alipay / [WeChat Pay](/guides/wechat-pay-and-tenpaygo-for-foreigners/) before you fly, with passport-login [China airport Wi-Fi](/guides/china-airport-wifi/) as backup.
+
+## Further reading
+
+- [Sichuan Airlines free transit hotel (2026): TFU & booking](/guides/sichuan-airlines-free-transit-hotel/)
+- [Air China free transit hotel (2026): PEK, TFU & app guide](/guides/air-china-free-transit-hotel/)
+- [Chengdu Tianfu (TFU) airport layover guide](/airports/tfu/)
+- [Things to do in Chengdu on a layover: pandas & timing](/guides/chengdu-layover-itinerary/)
+- [Free layover hotels: China Eastern, Southern & Air China compared](/guides/china-airline-layover-hotel/)
+
+**Frequently asked questions**
+
+### Is there an airside transit hotel inside Chengdu Tianfu Airport (TFU)?
+
+No. Chengdu Tianfu (TFU) does not currently have a full airside hotel inside the Terminal 1 international transit zone. Both the walkable Joyhub hotel complex (between T1, T2, and the GTC) and the Take A Nap capsule pods in Terminal 2 are landside, meaning international transit passengers must clear Chinese immigration to use them.
+
+### Which hotel is closest to Chengdu Tianfu Airport (TFU) terminals?
+
+Tianfu Joyhub Cheer Hotel and Tianfu Joyhub Air Hotel sit directly inside the central core between Terminal 1, Terminal 2, and the Ground Transportation Center (GTC). You can walk indoors from either terminal without taking a shuttle bus by following the pink hotel signs.
+
+### Is Joyhub Air Hotel at Chengdu Tianfu (TFU) or Shuangliu (CTU)?
+
+Both airports have a Joyhub Air property. Always double-check that your hotel booking explicitly says Tianfu (TFU) rather than Shuangliu (CTU), because the two Chengdu airports sit roughly 50–65 km apart.
+
+### Does Chengdu Tianfu Airport (TFU) have sleeping pods or hourly rooms?
+
+Yes. Take A Nap Hotel operates compact single and double sleeping cabins landside on Level 2 of Terminal 2 (roughly 100 meters left of Arrivals Exit B2). International passengers arriving at Terminal 1 must clear immigration and ride the airport people mover (APM) or terminal shuttle to Terminal 2.
+
+### Can I get a free airline transit hotel at Chengdu Tianfu Airport (TFU)?
+
+Yes, if you fly Sichuan Airlines (ticket starting 876, international window up to 240 hours) or Air China (ticket starting 999, Standard booked 24h ahead or Deluxe 50h ahead) on a single qualifying through-ticket. Always check airline eligibility first before paying out of pocket.
+
+**Sources**
+
+- Chengdu Tianfu International Airport: official passenger guide (Joyhub hotels & rest zones): https://www.sctfia.com/
+- National Immigration Administration (NIA): 240-Hour Visa-Free Transit Policy: https://en.nia.gov.cn/n147418/n147463/c183412/content.html
+
+---
+
 ## China Airport to City: Transfers Compared for Every Major Layover Hub
 
 Source: https://chinalayoverguide.com/guides/china-airport-to-city-transfers/
@@ -3535,6 +3640,112 @@ Yes, for qualifying 781-stock through-tickets with a 6–24 hour layover above t
 - Shanghai Airport — official passenger facilities and transport: https://www.shanghaiairport.com/
 - Aerotel Shanghai — Terminal 2 location and room details: https://www.myaerotel.com/en-uk/find/china-east-asia/china/shanghai/aerotel-shanghai
 - National Immigration Administration (NIA) — visa-free transit policies: https://en.nia.gov.cn/n147418/n147463/c183412/content.html
+
+---
+
+## Shenzhen Airport (SZX) Layover Hotels: T3 Hyatt & Pods
+
+Source: https://chinalayoverguide.com/guides/shenzhen-airport-layover-hotels/
+Last updated: 2026-12-11
+
+> Last reviewed on 2026-12-11. All hotels and sleeping pods at Shenzhen Bao'an Airport (SZX) sit **landside**, so confirm your visa-free entry or transit eligibility before booking.
+
+## The short answer
+
+**Shenzhen Bao'an International Airport (SZX) has no airside hotel inside international transit, but it has one of the easiest walkable landside hotel setups in China.** Once you clear immigration in Terminal 3, **three directly connected Hyatt hotels** (Hyatt Regency, Hyatt Place, and Hyatt House) sit a 5-minute indoor walk away with zero shuttle wait.
+
+For shorter stops or tighter budgets, Terminal 3 also offers landside **Yunxiaoxi smart sleeping pods** on the 2nd floor and a **free 22:00–06:00 reclining-chair overnight rest zone** in the Ground Transportation Center (GTC).
+
+*(Flying Shenzhen Airlines or China Southern on one through-ticket? Check your free-hotel eligibility first in our [Shenzhen Airlines free transit hotel guide](/guides/shenzhen-airlines-free-transit-hotel/), [China Southern free transit hotel guide](/guides/china-southern-free-transit-hotel/), or [China airline free transit hotel hub](/guides/china-airline-layover-hotel/).)*
+
+## Shenzhen Airport (SZX) sleeping options, side by side
+
+| Option | Zone / Location | Immigration needed? | Best for | Access from T3 Arrivals |
+|---|---|---|---|---|
+| **Hyatt Regency Shenzhen Airport** | **Landside (West side of T3)** | **Yes** | Flagship 5-star quiet overnight & dining right beside T3 | ~5-min indoor walkway |
+| **Hyatt Place Shenzhen Airport** | **Landside (East side, GTC Gate 14 3F)** | **Yes** | Best value walkable international-standard room + Metro Line 11 access | ~5-min indoor walk via GTC |
+| **Hyatt House Shenzhen Airport** | **Landside (GTC Gate 14 complex)** | **Yes** | Families or 24–48h layovers needing suites & kitchenettes | ~5-min indoor walk via GTC |
+| **Yunxiaoxi Rest Area (Pods)** | **Landside (T3 2F East Reception Hall)** | **Yes** | Private 4–8h nap pod with shared shower (~¥300) | Inside Terminal 3 (2nd floor) |
+| **GTC Free Overnight Rest Area** | **Landside (GTC 1F, near Ride-Hailing Area B)** | **Yes** | Zero-budget overnight (22:00–06:00, ~100 recliners) | Walk to GTC 1st floor (ID + ticket required) |
+| **Futian / Nanshan Downtown Hotel** | **Central Shenzhen** | **Yes** | 14–24h+ layovers exploring Shenzhen skyline & dining | 30–50 min on direct express Metro Line 11 (~¥7–10) |
+
+## Option 1: Walkable Hyatt complex connected to Terminal 3 (requires entry permission)
+
+Because Shenzhen Bao'an operates from one giant Terminal 3 building integrated with the Ground Transportation Center (GTC), staying in the connected Hyatt complex means you never deal with midnight shuttle vans or language barriers.
+
+### Hyatt Regency Shenzhen Airport (West side of T3)
+- **Access:** roughly a **5-minute indoor walk** from the west side of Terminal 3.
+- **Why travelers pick it:** over 330 soundproofed rooms, multiple restaurants serving Cantonese and international dishes, a full gym and indoor pool, and seamless English-speaking front desk service for foreign passports.
+
+### Hyatt Place & Hyatt House Shenzhen Airport (East side, GTC Exit Gate 14)
+- **Access:** connected on the east side near **GTC Exit Gate 14 (3rd floor)**, placing you steps from both Terminal 3 check-in and the **Metro Line 11** express train platform.
+- **How to choose between them:** pick **Hyatt Place** for a clean, well-priced standard overnight room; pick **Hyatt House** if you are traveling with family or staying 24+ hours and want a larger suite with a kitchenette.
+
+## Option 2: Landside sleeping pods & free overnight lounge
+
+### Yunxiaoxi Rest Area (云小息休息区: Smart Sleeping Pods)
+- **Location:** east side of the **2nd floor reception hall** inside Terminal 3 (landside).
+- **What you get:** roughly 45 private smart sleeping pods equipped with adjustable sofa beds, fresh-air ventilation, Wi-Fi, luggage storage, and access to shared shower rooms and light refreshments.
+- **Typical price & booking:** commonly priced around **¥300 RMB**, bookable on Trip.com and major Chinese travel apps by searching `"Yunxiaoxi Rest Area"`.
+
+### Free GTC Overnight Rest Area
+- **Location:** 1st floor of the Ground Transportation Center (GTC), near **Ride-Hailing Area B**.
+- **Hours & rules:** open **22:00–06:00** daily with roughly **100 ergonomic leather recliners**. Bring your passport and onward flight ticket to register at the desk.
+
+### What if you cannot clear immigration?
+Because SZX has **no airside hotel**, travelers who must remain airside overnight rely on airline lounges (if eligible via cabin class or Priority Pass) or standard gate seating. Always check your entry status before booking a long overnight SZX transfer in our [240-hour eligibility checker](/transit-visa/).
+
+## Option 3: Downtown Shenzhen vs. airport hotel (and the Hong Kong warning)
+
+Unlike distant hubs like Beijing Daxing or Chengdu Tianfu, **express Metro Line 11** connects SZX Terminal 3 directly to **Futian** and **Chegongmiao** in **30–50 minutes for ~¥7–10**.
+
+- **Stay at SZX (Hyatt complex)** if your layover is **under 12–14 hours** or you land late after Metro Line 11 closes (~23:00).
+- **Stay downtown in Futian or Nanshan** if you have **14–24 hours+** and want to see the Ping An Finance Centre skyline, Shenzhen Bay, OCT Loft, and Cantonese dim sum. Plan your hours with our [Shenzhen layover hub](/cities/shenzhen/) and [Shenzhen Bao'an (SZX) airport guide](/airports/szx/).
+- **Do not book a hotel in Hong Kong on a single-entry transit permit:** Hong Kong is a separate border jurisdiction. Crossing into Hong Kong counts as **leaving mainland China** and terminates a single-entry 240-hour visa-free transit stay. Only cross to Hong Kong if your passport holds 30-day visa-free entry or a multi-entry Chinese visa.
+
+## Practical arrival checklist for SZX
+
+- **Immigration & hotel registration:** SZX is a designated **240-hour visa-free transit port** covering **all of Guangdong province** plus cross-province permitted areas (see [can you leave the airport during a China layover?](/guides/can-you-leave-the-airport-during-a-china-layover/)). Every licensed hotel automatically files your mandatory [foreigner accommodation registration](/guides/hotel-registration-for-foreigners-in-china/) at check-in.
+- **Late-night transport:** after Metro Line 11 wraps up around 23:00, a metered taxi or [DiDi ride-hailing](/guides/didi-and-ride-hailing-in-china/) into Futian/Nanshan takes **40–60 minutes** and costs **¥100–150**.
+- **Luggage, payments & data:** SZX has staffed left-luggage counters (~¥15–30/bag/day; see [luggage storage at China's airports](/guides/luggage-storage-at-china-airports/)). Install a roaming travel eSIM before departure ([best eSIM for China](/guides/best-esim-for-china/)) and set up Alipay / [WeChat Pay](/guides/wechat-pay-and-tenpaygo-for-foreigners/) before you fly, with passport-login [China airport Wi-Fi](/guides/china-airport-wifi/) as backup.
+
+## Further reading
+
+- [Shenzhen Airlines free transit hotel (2026): SZX & rules](/guides/shenzhen-airlines-free-transit-hotel/)
+- [China Southern free transit hotel (2026): CAN & SZX guide](/guides/china-southern-free-transit-hotel/)
+- [Shenzhen Bao'an (SZX) airport layover guide](/airports/szx/)
+- [Shenzhen layover city hub](/cities/shenzhen/)
+- [Guangzhou Baiyun Airport (CAN) layover hotels: T2 & near](/guides/guangzhou-baiyun-airport-layover-hotels/)
+
+**Frequently asked questions**
+
+### Is there an airside hotel inside Shenzhen Bao'an Airport (SZX)?
+
+No. Shenzhen Bao'an Airport (SZX) has no airside hotel or airside sleeping pods inside the international transit zone. Every connected hotel (the Hyatt complex) and the Yunxiaoxi sleeping pods inside Terminal 3 are landside, so international travelers must clear Chinese immigration to access them.
+
+### Which hotel is directly connected to Shenzhen Airport Terminal 3?
+
+Three Hyatt properties connect directly to Terminal 3 via indoor walkways: Hyatt Regency Shenzhen Airport (west side of T3, ~5-minute walk), Hyatt Place Shenzhen Airport (east side near GTC Exit Gate 14, 3F), and Hyatt House Shenzhen Airport (suites with kitchenettes in the same GTC Gate 14 complex).
+
+### Does Shenzhen Airport (SZX) have sleeping pods or a free overnight rest area?
+
+Yes, both landside. Yunxiaoxi Rest Area on the 2nd floor east reception hall of Terminal 3 offers around 45 private smart sleeping pods with showers and Wi-Fi (typically around ¥300). For a free option, the GTC 1st Floor Overnight Rest Area near ride-hailing Area B opens 22:00–06:00 with roughly 100 reclining chairs (ID and flight proof required).
+
+### Can I get a free airline transit hotel at Shenzhen Airport (SZX)?
+
+Yes, if you fly Shenzhen Airlines (6–36 hours international / 6–24 hours domestic on single-carrier 479 tickets) or China Southern (6–30 hours overnight on qualifying through-tickets). Always check free airline eligibility before booking a paid room.
+
+### Can I stay in Hong Kong during an overnight layover at Shenzhen Airport (SZX)?
+
+Avoid doing that unless you hold a visa or passport that allows multiple entries into mainland China. Crossing into Hong Kong counts as exiting mainland China, which ends a single-entry 240-hour visa-free transit permit and can block you from re-entering Shenzhen for your onward flight.
+
+**Sources**
+
+- Shenzhen Bao'an International Airport: official passenger guide: https://www.szairport.com/
+- Shenzhen Municipal Government: English portal (Shenzhen Airport overnight rest zones & pods): https://www.sz.gov.cn/en_szgov/
+- Hyatt Regency Shenzhen Airport: official property page: https://www.hyatt.com/hyatt-regency/en-US/szxrs-hyatt-regency-shenzhen-airport
+- Hyatt Place Shenzhen Airport: official property page: https://www.hyatt.com/hyatt-place/en-US/szxzs-hyatt-place-shenzhen-airport
+- National Immigration Administration (NIA): 240-Hour Visa-Free Transit Policy: https://en.nia.gov.cn/n147418/n147463/c183412/content.html
 
 ---
 

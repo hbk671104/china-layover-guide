@@ -85,7 +85,7 @@ Once you drop your bags at the transit hotel (or leave carry-ons at SZX left-lug
 
 If your itinerary uses separate tickets, a codeshare operated by another Star Alliance carrier, or a layover under 6 hours:
 
-- **Book an airport-area hotel near SZX Terminal 3** (several international chain and airport-adjacent hotels sit within 5–10 minutes of T3) or stay directly on **Metro Line 11 in Futian / Qianhai** if you have 14+ hours and want city dining.
+- **Book an airport-area hotel connected to SZX Terminal 3:** Compare the walkable Hyatt Regency, Hyatt Place, and Hyatt House complex, Terminal 3 Yunxiaoxi sleeping pods, and downtown Futian options in our [Shenzhen Airport (SZX) layover hotels guide](/guides/shenzhen-airport-layover-hotels/).
 - **Short daytime stop (under 6 hours)?** Stay airside in Terminal 3 rather than clearing immigration.
 - **Connectivity before you land:** Install a roaming travel eSIM before departure ([best eSIM for China](/guides/best-esim-for-china/)) so Google Maps alternatives, WhatsApp, and WeChat shuttle messages work immediately, with [China airport Wi-Fi](/guides/china-airport-wifi/) as backup.
 
