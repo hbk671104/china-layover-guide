@@ -7,6 +7,9 @@ import {
   NON_MONETIZED_GUIDE_SLUGS,
   TRAVELPAYOUTS_MARKER,
   TRAVELPAYOUTS_PROJECT_ID,
+  TRIPCOM_ALLIANCE_ID,
+  TRIPCOM_SITE_ID,
+  TRIPCOM_TOOL_ID,
   buildAffiliateUrl,
   isValidSubId,
 } from './affiliates';
@@ -50,17 +53,33 @@ describe('buildAffiliateUrl', () => {
     expect(parsed.searchParams.get('u')).toBe('https://www.airalo.com/china-esim');
   });
 
+  it('builds a canonical Trip.com direct deep link with Allianceid, SID, trip_sub1, and trip_sub3', () => {
+    const url = buildAffiliateUrl({
+      program: 'tripcom',
+      targetUrl: 'https://www.trip.com/hotels/shanghai-hotel-detail-130032619/aerotel-shanghai/',
+      subId: 'pvg_hotels_card_aerotel_trip',
+    });
+
+    const parsed = new URL(url);
+    expect(parsed.origin + parsed.pathname).toBe(
+      'https://www.trip.com/hotels/shanghai-hotel-detail-130032619/aerotel-shanghai/',
+    );
+    expect(parsed.searchParams.get('Allianceid')).toBe(TRIPCOM_ALLIANCE_ID);
+    expect(parsed.searchParams.get('SID')).toBe(TRIPCOM_SITE_ID);
+    expect(parsed.searchParams.get('trip_sub1')).toBe('pvg_hotels_card_aerotel_trip');
+    expect(parsed.searchParams.get('trip_sub3')).toBe(TRIPCOM_TOOL_ID);
+  });
+
   it('rejects invalid sub_id formats', () => {
-    expect(isValidSubId('pvg_hotels_card_aerotel')).toBe(true);
+    expect(isValidSubId('pvg_hotels_card_aerotel_trip')).toBe(true);
     expect(isValidSubId('PVG-Hotel')).toBe(false);
     expect(isValidSubId('ab')).toBe(false);
-    expect(
-      () =>
-        buildAffiliateUrl({
-          program: 'klook',
-          targetUrl: 'https://www.klook.com/en-US/',
-          subId: 'Bad-Sub-ID',
-        }),
+    expect(() =>
+      buildAffiliateUrl({
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/hotels/',
+        subId: 'Bad-Sub-ID',
+      }),
     ).toThrow(/sub_id/);
   });
 
@@ -69,6 +88,14 @@ describe('buildAffiliateUrl', () => {
       buildAffiliateUrl({
         program: 'airalo',
         targetUrl: 'https://www.klook.com/en-US/',
+        subId: 'valid_sub_id',
+      }),
+    ).toThrow(/not allowed/);
+
+    expect(() =>
+      buildAffiliateUrl({
+        program: 'tripcom',
+        targetUrl: 'https://www.ctrip.com/hotels/',
         subId: 'valid_sub_id',
       }),
     ).toThrow(/not allowed/);
@@ -103,14 +130,17 @@ describe('GUIDE_OFFERS guardrails', () => {
     );
 
     const seenSubIds = new Set<string>();
+    const registerSubId = (subId: string) => {
+      expect(seenSubIds.has(subId), `Duplicate sub_id: ${subId}`).toBe(false);
+      seenSubIds.add(subId);
+    };
 
     for (const [slug, config] of Object.entries(GUIDE_OFFERS)) {
       expect(files.has(slug), `Unknown guide slug in GUIDE_OFFERS: ${slug}`).toBe(true);
       expect(config.items.length).toBeGreaterThan(0);
 
       for (const item of config.items) {
-        expect(seenSubIds.has(item.subId), `Duplicate sub_id: ${item.subId}`).toBe(false);
-        seenSubIds.add(item.subId);
+        registerSubId(item.subId);
         expect(() =>
           buildAffiliateUrl({
             program: item.program,
@@ -118,14 +148,21 @@ describe('GUIDE_OFFERS guardrails', () => {
             subId: item.subId,
           }),
         ).not.toThrow();
+
+        if (item.secondaryCta) {
+          registerSubId(item.secondaryCta.subId);
+          expect(() =>
+            buildAffiliateUrl({
+              program: item.secondaryCta!.program,
+              targetUrl: item.secondaryCta!.targetUrl,
+              subId: item.secondaryCta!.subId,
+            }),
+          ).not.toThrow();
+        }
       }
 
       if (config.fallback) {
-        expect(
-          seenSubIds.has(config.fallback.subId),
-          `Duplicate fallback sub_id: ${config.fallback.subId}`,
-        ).toBe(false);
-        seenSubIds.add(config.fallback.subId);
+        registerSubId(config.fallback.subId);
         expect(() =>
           buildAffiliateUrl({
             program: config.fallback!.program,
@@ -139,11 +176,7 @@ describe('GUIDE_OFFERS guardrails', () => {
         expect(config.sidebar.program).toBeDefined();
         expect(config.sidebar.targetUrl).toBeDefined();
         expect(config.sidebar.subId).toBeDefined();
-        expect(
-          seenSubIds.has(config.sidebar.subId!),
-          `Duplicate sidebar sub_id: ${config.sidebar.subId}`,
-        ).toBe(false);
-        seenSubIds.add(config.sidebar.subId!);
+        registerSubId(config.sidebar.subId!);
         expect(() =>
           buildAffiliateUrl({
             program: config.sidebar!.program!,
@@ -164,7 +197,7 @@ describe('GUIDE_OFFERS guardrails', () => {
     for (const slug of NON_MONETIZED_GUIDE_SLUGS) {
       const content = await readFile(path.join(GUIDES_DIR, `${slug}.md`), 'utf8');
       expect(content, `Affiliate link found in blacklisted guide: ${slug}`).not.toMatch(
-        /tp\.media|klook\.tpx\.lt|airalo\.tpx\.lt/,
+        /tp\.media|klook\.tpx\.lt|airalo\.tpx\.lt|Allianceid=/,
       );
     }
   });

@@ -2,6 +2,13 @@ import { NON_MONETIZED_GUIDE_SLUGS, type AffiliateProgramId } from '../lib/affil
 
 export type OfferBadgeTone = 'neutral' | 'ok' | 'warn';
 
+export interface GuideOfferSecondaryCta {
+  label: string;
+  program: AffiliateProgramId;
+  targetUrl: string;
+  subId: string;
+}
+
 export interface GuideOfferItem {
   name: string;
   badge: string;
@@ -12,6 +19,7 @@ export interface GuideOfferItem {
   targetUrl: string;
   subId: string;
   primary?: boolean;
+  secondaryCta?: GuideOfferSecondaryCta;
 }
 
 export interface GuideOfferFallback {
@@ -45,6 +53,9 @@ export interface GuideOfferConfig {
 const DEFAULT_HOTEL_DISCLOSURE =
   'Booking links below are partner links that may earn a small commission at no extra cost to you. That never changes our airside vs. landside advice.';
 
+const AIRLINE_FALLBACK_DISCLOSURE =
+  'Only use these if your ticket does not qualify for the free airline hotel above. Links below are partner links that help keep this guide free at no extra cost to you.';
+
 const DEFAULT_TOUR_DISCLOSURE =
   'Transfer and tour links below are partner links that may earn a small commission at no extra cost to you. Always verify pickup terminal and layover buffer before booking.';
 
@@ -52,38 +63,46 @@ const DEFAULT_ESIM_DISCLOSURE =
   'This is a partner link that may earn a small commission at no extra cost to you. Complete checkout in your web browser so the referral is tracked.';
 
 export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
+  /* ---- Wave 2 Priority 1: Airport Layover Hotel Guides (Trip.com primary + Klook compare) ---- */
+
   'shanghai-pudong-airport-layover-hotels': {
     eyebrow: 'Bookable PVG options',
     tocLabel: 'Booking options',
     heading: 'Check live rates for PVG layover hotels',
     intro:
-      'Every full-service hotel below sits landside, so confirm your 240-hour visa-free transit or visa eligibility before booking. For Aerotel Shanghai (Terminal 2) hourly blocks, check Aerotel directly via the official link in Sources below; for airside sleep pods without clearing immigration, walk up inside T1 Gate 24 or T2 Gate 67.',
+      'Every full-service hotel below sits landside, so confirm your 240-hour visa-free transit or visa eligibility before booking. For airside sleep pods without clearing immigration, walk up inside T1 Gate 24 or T2 Gate 67.',
     disclosure: DEFAULT_HOTEL_DISCLOSURE,
     items: [
+      {
+        name: 'Aerotel Shanghai (Terminal 2)',
+        badge: 'Landside · Inside T2',
+        badgeTone: 'warn',
+        summary:
+          'Modern transit rooms behind T2 Check-in Counter G with flexible hourly blocks and overnight stays. Best fit for daytime arrivals or clean showers without a shuttle.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/hotels/shanghai-hotel-detail-130032619/aerotel-shanghai/',
+        subId: 'pvg_hotels_card_aerotel_trip',
+        primary: true,
+      },
       {
         name: 'Da Zhong Airport Hotel',
         badge: 'Landside · Between T1 & T2',
         badgeTone: 'warn',
         summary:
           'Five-minute indoor walk from both terminals directly above the Maglev and Metro Line 2 station. Default pick for pre-08:00 flights or midnight landings.',
-        ctaLabel: 'Check rates on Klook',
-        program: 'klook',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
         targetUrl:
-          'https://www.klook.com/en-US/hotels/detail/575404-da-zhong-pudong-airport-hotel-shanghai/',
-        subId: 'pvg_hotels_card_dazhong',
-        primary: true,
-      },
-      {
-        name: 'Ramada Plaza Shanghai Pudong Airport',
-        badge: 'Landside · Airport shuttle',
-        badgeTone: 'neutral',
-        summary:
-          'Quieter 4-star rooms on the airport perimeter with larger floor space than terminal hotels. Confirm late-night shuttle intervals if landing after 23:00.',
-        ctaLabel: 'Check rates on Klook',
-        program: 'klook',
-        targetUrl:
-          'https://www.klook.com/en-US/hotels/detail/618960-ramada-plaza-shanghai-pudong-airport/',
-        subId: 'pvg_hotels_card_ramada',
+          'https://www.trip.com/hotels/shanghai-hotel-detail-432298/da-zhong-airport-hotel/',
+        subId: 'pvg_hotels_card_dazhong_trip',
+        secondaryCta: {
+          label: 'or compare on Klook',
+          program: 'klook',
+          targetUrl:
+            'https://www.klook.com/en-US/hotels/detail/575404-da-zhong-pudong-airport-hotel-shanghai/',
+          subId: 'pvg_hotels_card_dazhong',
+        },
       },
       {
         name: 'Holiday Inn Express Shanghai Pudong Airport',
@@ -91,23 +110,30 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         badgeTone: 'neutral',
         summary:
           'Predictable IHG standard near PVG, often priced below Da Zhong on peak nights when you have time for a short shuttle transfer.',
-        ctaLabel: 'Check rates on Klook',
-        program: 'klook',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
         targetUrl:
-          'https://www.klook.com/en-US/hotels/detail/1236850-holiday-inn-express-shanghai-pudong-airport-by-ihg/',
-        subId: 'pvg_hotels_card_hie_pvg',
+          'https://www.trip.com/hotels/shanghai-hotel-detail-107901525/holiday-inn-express-shanghai-pudong-airport-by-ihg/',
+        subId: 'pvg_hotels_card_hie_trip',
+        secondaryCta: {
+          label: 'or compare on Klook',
+          program: 'klook',
+          targetUrl:
+            'https://www.klook.com/en-US/hotels/detail/1236850-holiday-inn-express-shanghai-pudong-airport-by-ihg/',
+          subId: 'pvg_hotels_card_hie_pvg',
+        },
       },
     ],
     fallback: {
-      label: 'Compare all hotels closest to Pudong Airport (PVG) on Klook',
-      program: 'klook',
+      label: 'Compare all hotels near Shanghai Pudong Airport (PVG) on Trip.com',
+      program: 'tripcom',
       targetUrl:
-        'https://www.klook.com/en-US/hotels/searchresult/?room_num=1&adult_num=2&child_num=0&age=&stype=city&svalue=59&city_id=59&title=Shanghai&override=Shanghai&filter_selected=location%7Cpoi%7C50036491&sort_selected=from_near_to_far',
-      subId: 'pvg_hotels_fallback_pvg_area',
+        'https://www.trip.com/hotels/shanghai-pudong-international-airport/hotels-c2a1274799/',
+      subId: 'pvg_hotels_fallback_trip',
     },
     sidebar: {
       heading: 'Compare PVG airport hotels',
-      body: 'Jump to live booking links for Da Zhong (between T1 & T2), Ramada Plaza, Holiday Inn Express, and nearby PVG stays.',
+      body: 'Jump to live booking links for Aerotel T2, Da Zhong (between T1 & T2), Holiday Inn Express, and nearby PVG stays.',
       ctaLabel: 'See booking options',
       mode: 'jump',
     },
@@ -118,7 +144,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
     tocLabel: 'Booking options',
     heading: 'Check live rates for Beijing airport hotels',
     intro:
-      'Double-check whether your onward flight departs from Capital (PEK) or Daxing (PKX) before reserving: the two airports sit 80 km apart. All three properties below are landside and require clearing immigration.',
+      'Double-check whether your onward flight departs from Capital (PEK) or Daxing (PKX) before reserving: the two airports sit 80 km apart. All four properties below are landside and require clearing immigration.',
     disclosure: DEFAULT_HOTEL_DISCLOSURE,
     items: [
       {
@@ -127,12 +153,19 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         badgeTone: 'warn',
         summary:
           'Full-service overnight beside Terminal 3 with complimentary 24-hour shuttles to T2 and T3, indoor pool, and reliable late-night check-in.',
-        ctaLabel: 'Check rates on Klook',
-        program: 'klook',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
         targetUrl:
-          'https://www.klook.com/en-US/hotels/detail/89588-hilton-beijing-capital-airport/',
-        subId: 'bjs_hotels_card_hilton_pek',
+          'https://www.trip.com/hotels/beijing-hotel-detail-369708/hilton-beijing-capital-airport/',
+        subId: 'bjs_hotels_card_hilton_trip',
         primary: true,
+        secondaryCta: {
+          label: 'or compare on Klook',
+          program: 'klook',
+          targetUrl:
+            'https://www.klook.com/en-US/hotels/detail/89588-hilton-beijing-capital-airport/',
+          subId: 'bjs_hotels_card_hilton_pek',
+        },
       },
       {
         name: 'Cordis, Beijing Capital Airport (PEK)',
@@ -140,11 +173,18 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         badgeTone: 'warn',
         summary:
           'Quiet, well-soundproofed 5-star alternative right next to Terminal 3 with a 24-hour free shuttle and smooth early-morning departure access.',
-        ctaLabel: 'Check rates on Klook',
-        program: 'klook',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
         targetUrl:
-          'https://www.klook.com/en-US/hotels/detail/272620-cordis-beijing-capital-airport-by-langham-hospitality-group/',
-        subId: 'bjs_hotels_card_cordis_pek',
+          'https://www.trip.com/hotels/beijing-hotel-detail-375093/cordis-beijing-capital-airport/',
+        subId: 'bjs_hotels_card_cordis_trip',
+        secondaryCta: {
+          label: 'or compare on Klook',
+          program: 'klook',
+          targetUrl:
+            'https://www.klook.com/en-US/hotels/detail/272620-cordis-beijing-capital-airport-by-langham-hospitality-group/',
+          subId: 'bjs_hotels_card_cordis_pek',
+        },
       },
       {
         name: 'Aerotel Beijing (Daxing / PKX)',
@@ -152,21 +192,32 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         badgeTone: 'warn',
         summary:
           'Located inside the Northeast Pier of Daxing Airport with zero shuttle wait and flexible hourly or overnight stays. International transit passengers must clear immigration first.',
-        ctaLabel: 'Check rates on Klook',
+        ctaLabel: 'Check on Klook',
         program: 'klook',
         targetUrl: 'https://www.klook.com/en-US/hotels/detail/620553-aerotel-beijing/',
         subId: 'bjs_hotels_card_aerotel_pkx',
       },
+      {
+        name: 'MeiChen Hotel (Daxing / PKX)',
+        badge: 'PKX · Landside in terminal',
+        badgeTone: 'neutral',
+        summary:
+          'Full-night stay directly connected to Beijing Daxing Airport terminal for travelers who want a standard hotel room on Trip.com without a shuttle.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/hotels/beijing-hotel-detail-48564523/meichen-hotel/',
+        subId: 'bjs_hotels_card_meichen_trip',
+      },
     ],
     fallback: {
-      label: 'Have 18+ hours? Browse downtown Beijing hotels on Klook',
-      program: 'klook',
-      targetUrl: 'https://www.klook.com/en-US/destination/c57-beijing/3-hotel/',
-      subId: 'bjs_hotels_fallback_beijing',
+      label: 'Compare all hotels near Beijing Capital Airport (PEK) on Trip.com',
+      program: 'tripcom',
+      targetUrl: 'https://www.trip.com/hotels/beijing-hotels-list-1/zone44/',
+      subId: 'bjs_hotels_fallback_pek_trip',
     },
     sidebar: {
       heading: 'Compare PEK & PKX hotels',
-      body: 'Jump to live booking links for Hilton PEK, Cordis PEK, and Aerotel Daxing.',
+      body: 'Jump to live booking links for Hilton PEK, Cordis PEK, Aerotel Daxing, and MeiChen PKX.',
       ctaLabel: 'See booking options',
       mode: 'jump',
     },
@@ -177,7 +228,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
     tocLabel: 'Booking options',
     heading: 'Check live rates for Guangzhou Baiyun hotels',
     intro:
-      'If you fly China Southern, verify free transit-hotel eligibility first. For airside stays inside T2 without clearing immigration, check Aerotel Guangzhou directly on its official site linked above (Klook currently shows no standard overnight inventory for Aerotel CAN).',
+      'If you fly China Southern, verify free transit-hotel eligibility first. For airside stays inside T2 without clearing immigration, check Aerotel Guangzhou directly on its official site linked above (neither Trip.com nor Klook currently carries live Aerotel CAN inventory).',
     disclosure: DEFAULT_HOTEL_DISCLOSURE,
     items: [
       {
@@ -186,27 +237,238 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         badgeTone: 'warn',
         summary:
           'Flagship landside airport hotel right on the Baiyun campus with soundproofed rooms, complimentary scheduled shuttles to Terminal 2 Gate 46, and day-use options.',
-        ctaLabel: 'Check rates on Klook',
-        program: 'klook',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
         targetUrl:
-          'https://www.klook.com/en-US/hotels/detail/618972-pullman-guangzhou-baiyun-airport/',
-        subId: 'can_hotels_card_pullman',
+          'https://www.trip.com/hotels/guangzhou-hotel-detail-419887/pullman-guangzhou-baiyun-airport/',
+        subId: 'can_hotels_card_pullman_trip',
         primary: true,
+        secondaryCta: {
+          label: 'or compare on Klook',
+          program: 'klook',
+          targetUrl:
+            'https://www.klook.com/en-US/hotels/detail/618972-pullman-guangzhou-baiyun-airport/',
+          subId: 'can_hotels_card_pullman',
+        },
+      },
+      {
+        name: 'Hotels near Guangzhou Baiyun Airport (CAN)',
+        badge: 'CAN · Campus & Metro Line 3',
+        badgeTone: 'neutral',
+        summary:
+          'Compare all landside airport-campus stays and Metro Line 3 stops (Airport South / Gaozeng) with foreign-guest check-in filters.',
+        ctaLabel: 'Browse CAN area on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/guangzhou-baiyun-international-airport/hotels-c32a1190592/',
+        subId: 'can_hotels_card_area_trip',
       },
     ],
     fallback: {
-      label: 'Have 14+ hours? Browse Guangzhou & Tianhe hotels on Klook',
-      program: 'klook',
-      targetUrl: 'https://www.klook.com/en-US/destination/c12146-guangzhou/3-hotel/',
-      subId: 'can_hotels_fallback_guangzhou',
+      label: 'Have 14+ hours? Browse central Guangzhou & Tianhe hotels on Trip.com',
+      program: 'tripcom',
+      targetUrl: 'https://www.trip.com/hotels/guangzhou-hotels-list-32/',
+      subId: 'can_hotels_fallback_gz_trip',
     },
     sidebar: {
       heading: 'Book near Baiyun Airport',
-      body: 'Jump to live rates for Pullman Baiyun Airport and central Guangzhou stays.',
+      body: 'Jump to live rates for Pullman Baiyun Airport, CAN terminal stays, and central Guangzhou hotels.',
       ctaLabel: 'See booking options',
       mode: 'jump',
     },
   },
+
+  /* ---- Wave 2 Priority 2: Airline Free Transit Hotel Fallback Cards (no sidebar, fallback-only) ---- */
+
+  'china-southern-free-transit-hotel': {
+    eyebrow: 'If your ticket does not qualify',
+    tocLabel: 'Backup hotel options',
+    heading: 'Backup airport hotels near Guangzhou Baiyun (CAN)',
+    intro:
+      'Excluded codeshare, separate tickets, or prefer a private terminal hotel instead of a shared shuttle? Check live landside rates near CAN below (clear immigration first; for airside rooms inside T2, verify Aerotel Guangzhou directly on its official site).',
+    disclosure: AIRLINE_FALLBACK_DISCLOSURE,
+    items: [
+      {
+        name: 'Pullman Guangzhou Baiyun Airport',
+        badge: 'CAN · ~3 min shuttle to T2',
+        badgeTone: 'warn',
+        summary:
+          'Closest upscale landside hotel right on the Baiyun campus with scheduled 3-minute shuttles to Terminal 2 Gate 46.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/guangzhou-hotel-detail-419887/pullman-guangzhou-baiyun-airport/',
+        subId: 'cz_free_card_pullman_trip',
+        primary: true,
+      },
+      {
+        name: 'All hotels near Guangzhou Baiyun Airport (CAN)',
+        badge: 'CAN · Compare nearby stays',
+        badgeTone: 'neutral',
+        summary:
+          'Filter by distance to Baiyun terminals and Metro Line 3 if Pullman is full or you want a mid-range private room.',
+        ctaLabel: 'Browse CAN hotels on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/guangzhou-baiyun-international-airport/hotels-c32a1190592/',
+        subId: 'cz_free_card_can_trip',
+      },
+    ],
+    fallback: {
+      label: 'Connecting at Beijing Daxing (PKX) instead? Browse PKX airport hotels on Trip.com',
+      program: 'tripcom',
+      targetUrl: 'https://www.trip.com/hotels/beijing-hotels-list-1/zone889/',
+      subId: 'cz_free_fallback_pkx_trip',
+    },
+  },
+
+  'china-eastern-free-transit-hotel': {
+    eyebrow: 'If your ticket does not qualify',
+    tocLabel: 'Backup hotel options',
+    heading: 'Backup airport hotels at Shanghai Pudong (PVG)',
+    intro:
+      'Promotional economy fares and OTA-split tickets frequently fail China Eastern’s 781 ticket verification. Both walkable terminal hotels below sit landside (clear immigration first) with zero shuttle wait.',
+    disclosure: AIRLINE_FALLBACK_DISCLOSURE,
+    items: [
+      {
+        name: 'Aerotel Shanghai (Terminal 2)',
+        badge: 'Landside · Inside T2',
+        badgeTone: 'warn',
+        summary:
+          'Modern transit rooms inside Terminal 2 behind Check-in Counter G (10-minute indoor walkway from T1), ideal for daytime hourly blocks or overnight stays.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/hotels/shanghai-hotel-detail-130032619/aerotel-shanghai/',
+        subId: 'mu_free_card_aerotel_trip',
+        primary: true,
+      },
+      {
+        name: 'Da Zhong Airport Hotel',
+        badge: 'Landside · Between T1 & T2',
+        badgeTone: 'warn',
+        summary:
+          'Five-minute indoor walk directly between China Eastern’s Terminal 1 and Terminal 2 above the Maglev and Metro Line 2 hub.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/shanghai-hotel-detail-432298/da-zhong-airport-hotel/',
+        subId: 'mu_free_card_dazhong_trip',
+      },
+    ],
+    fallback: {
+      label: 'Compare all hotels near Shanghai Pudong Airport (PVG) on Trip.com',
+      program: 'tripcom',
+      targetUrl:
+        'https://www.trip.com/hotels/shanghai-pudong-international-airport/hotels-c2a1274799/',
+      subId: 'mu_free_fallback_pvg_trip',
+    },
+  },
+
+  'air-china-free-transit-hotel': {
+    eyebrow: 'If your ticket does not qualify',
+    tocLabel: 'Backup hotel options',
+    heading: 'Backup airport hotels at Beijing Capital (PEK) & Daxing (PKX)',
+    intro:
+      'Booking classes O, I, X, N, award tickets, and requests inside 24 hours are excluded from Air China’s free hotel scheme. Confirm your airport code (PEK vs. PKX) and clear immigration before checking in below.',
+    disclosure: AIRLINE_FALLBACK_DISCLOSURE,
+    items: [
+      {
+        name: 'Hilton Beijing Capital Airport (PEK)',
+        badge: 'PEK · ~5 min 24h shuttle',
+        badgeTone: 'warn',
+        summary:
+          'Full-service overnight beside Air China’s Terminal 3 hub with complimentary 24-hour airport shuttles to T2 and T3.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/beijing-hotel-detail-369708/hilton-beijing-capital-airport/',
+        subId: 'ca_free_card_hilton_trip',
+        primary: true,
+      },
+      {
+        name: 'Cordis, Beijing Capital Airport (PEK)',
+        badge: 'PEK · ~5 min 24h shuttle',
+        badgeTone: 'warn',
+        summary:
+          'Quiet 5-star alternative beside Terminal 3 with soundproofed rooms and 24-hour free shuttle transfers.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/beijing-hotel-detail-375093/cordis-beijing-capital-airport/',
+        subId: 'ca_free_card_cordis_trip',
+      },
+      {
+        name: 'Aerotel Beijing (Daxing / PKX)',
+        badge: 'PKX · Landside inside terminal',
+        badgeTone: 'warn',
+        summary:
+          'Walkable inside Daxing Airport’s Northeast Pier if your Air China connection uses PKX instead of PEK.',
+        ctaLabel: 'Check on Klook',
+        program: 'klook',
+        targetUrl: 'https://www.klook.com/en-US/hotels/detail/620553-aerotel-beijing/',
+        subId: 'ca_free_card_aerotel_pkx',
+      },
+    ],
+    fallback: {
+      label: 'Compare all hotels near Beijing Capital Airport (PEK) on Trip.com',
+      program: 'tripcom',
+      targetUrl: 'https://www.trip.com/hotels/beijing-hotels-list-1/zone44/',
+      subId: 'ca_free_fallback_pek_trip',
+    },
+  },
+
+  'xiamenair-free-transit-hotel': {
+    eyebrow: 'If your ticket does not qualify',
+    tocLabel: 'Backup hotel options',
+    heading: 'Backup airport hotels at Xiamen (XMN) & Beijing Daxing (PKX)',
+    intro:
+      'Separate tickets, same-day connections, excluded X/O/E fares, or Beijing Daxing (PKX) layovers fall outside XiamenAir’s free hotel policy. All stays below are landside (verify visa-free entry first).',
+    disclosure: AIRLINE_FALLBACK_DISCLOSURE,
+    items: [
+      {
+        name: 'Fliport Garden Hotel (Xiamen Gaoqi / XMN)',
+        badge: 'XMN · Airport hub hotel',
+        badgeTone: 'warn',
+        summary:
+          'Top-rated hotel right beside Xiamen Gaoqi Airport when you want a private room without twin-sharing or single-room upgrade uncertainty.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/hotels/xiamen-hotel-detail-483838/fliport-garden-hotel/',
+        subId: 'mf_free_card_fliport_trip',
+        primary: true,
+      },
+      {
+        name: 'Hotels near Xiamen Gaoqi Airport (XMN)',
+        badge: 'XMN · 20-30 min to downtown',
+        badgeTone: 'neutral',
+        summary:
+          'Browse all hotels around Gaoqi Airport terminals for short overnight transits or early morning departures.',
+        ctaLabel: 'Browse XMN hotels on Trip.com',
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/hotels/xiamen-hotels-list-25/zone11905/',
+        subId: 'mf_free_card_xmn_trip',
+      },
+      {
+        name: 'Aerotel Beijing (Daxing / PKX)',
+        badge: 'PKX · Landside inside terminal',
+        badgeTone: 'warn',
+        summary:
+          'Transiting PKX on XiamenAir? PKX is excluded from the southern-hub free hotel list; Aerotel sits directly inside the PKX terminal.',
+        ctaLabel: 'Check on Klook',
+        program: 'klook',
+        targetUrl: 'https://www.klook.com/en-US/hotels/detail/620553-aerotel-beijing/',
+        subId: 'mf_free_card_aerotel_pkx',
+      },
+    ],
+    fallback: {
+      label: 'Connecting at Beijing Daxing (PKX)? Browse all PKX airport hotels on Trip.com',
+      program: 'tripcom',
+      targetUrl: 'https://www.trip.com/hotels/beijing-hotels-list-1/zone889/',
+      subId: 'mf_free_fallback_pkx_trip',
+    },
+  },
+
+  /* ---- Wave 1: Great Wall Layover Transfers (Klook) & China eSIMs (Airalo) ---- */
 
   'great-wall-from-beijing-layover': {
     eyebrow: 'Pre-book private transport',

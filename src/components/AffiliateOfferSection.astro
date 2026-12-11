@@ -21,6 +21,13 @@ const resolvedItems = config.items.map((item) => ({
     targetUrl: item.targetUrl,
     subId: item.subId,
   }),
+  secondaryHref: item.secondaryCta
+    ? buildAffiliateUrl({
+        program: item.secondaryCta.program,
+        targetUrl: item.secondaryCta.targetUrl,
+        subId: item.secondaryCta.subId,
+      })
+    : null,
   badgeStyle: badgeClass[item.badgeTone ?? 'neutral'],
 }));
 
@@ -70,15 +77,27 @@ const fallbackHref = config.fallback
             <p class="mt-1.5 text-sm leading-relaxed text-muted">{item.summary}</p>
           </div>
 
-          <a
-            href={item.href}
-            rel={AFFILIATE_REL}
-            target="_blank"
-            class={`btn shrink-0 px-4 py-2.5 text-sm ${item.primary ? 'btn-primary' : 'btn-secondary'}`}
-          >
-            <span>{item.ctaLabel}</span>
-            <span aria-hidden="true">↗</span>
-          </a>
+          <div class="flex shrink-0 flex-col gap-1.5 sm:items-end">
+            <a
+              href={item.href}
+              rel={AFFILIATE_REL}
+              target="_blank"
+              class={`btn px-4 py-2.5 text-sm ${item.primary ? 'btn-primary' : 'btn-secondary'}`}
+            >
+              <span>{item.ctaLabel}</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            {item.secondaryCta && item.secondaryHref && (
+              <a
+                href={item.secondaryHref}
+                rel={AFFILIATE_REL}
+                target="_blank"
+                class="text-center text-xs text-faint transition-colors duration-200 hover:text-brand sm:text-right"
+              >
+                {item.secondaryCta.label} <span aria-hidden="true">↗</span>
+              </a>
+            )}
+          </div>
         </li>
       ))
     }
