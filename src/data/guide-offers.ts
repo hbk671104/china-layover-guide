@@ -62,6 +62,9 @@ const DEFAULT_TOUR_DISCLOSURE =
 const DEFAULT_ESIM_DISCLOSURE =
   'This is a partner link that may earn a small commission at no extra cost to you. Complete checkout in your web browser so the referral is tracked.';
 
+const DEFAULT_RAIL_DISCLOSURE =
+  'This is a partner link that may earn a small commission at no extra cost to you. Official 12306 remains the lowest-fee direct option if you complete passport verification before flying.';
+
 export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
   /* ---- Wave 2 Priority 1: Airport Layover Hotel Guides (Trip.com primary + Klook compare) ---- */
 
@@ -465,6 +468,263 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       program: 'tripcom',
       targetUrl: 'https://www.trip.com/hotels/beijing-hotels-list-1/zone889/',
       subId: 'mf_free_fallback_pkx_trip',
+    },
+  },
+
+  /* ---- Wave 3: TFU & SZX Airport Hotel Guides, 3U/HU/ZH Fallbacks, and High-Speed Rail ---- */
+
+  'chengdu-tianfu-airport-layover-hotels': {
+    eyebrow: 'Bookable TFU options',
+    tocLabel: 'Booking options',
+    heading: 'Check live rates for Chengdu Tianfu (TFU) airport hotels',
+    intro:
+      'Both walkable Joyhub hotels below sit landside inside the central airport core between Terminal 1, Terminal 2, and the GTC, so confirm your 240-hour visa-free transit or visa eligibility first. Double-check the address says Tianfu (TFU / Jianyang), not Shuangliu (CTU).',
+    disclosure: DEFAULT_HOTEL_DISCLOSURE,
+    items: [
+      {
+        name: 'Tianfu Joyhub Cheer Hotel',
+        badge: 'Landside · Central core (T1/T2/GTC)',
+        badgeTone: 'warn',
+        summary:
+          'Best-value walkable overnight right inside the TFU airport complex with 500+ soundproofed rooms and early breakfast buffet. Follow the pink hotel signs indoors from arrivals.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/hotels/jianyang-hotel-detail-80785742/joyhub-cheer-hotel/',
+        subId: 'tfu_hotels_card_cheer_trip',
+        primary: true,
+      },
+      {
+        name: 'Tianfu Joyhub Air Hotel',
+        badge: 'Landside · Central core (T1/T2/GTC)',
+        badgeTone: 'warn',
+        summary:
+          'Upscale sister property in the same indoor TFU complex with quieter rooms and zero shuttle wait, directly above Metro Line 18.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/hotels/jianyang-hotel-detail-81447587/joyhub-air-hotel/',
+        subId: 'tfu_hotels_card_air_trip',
+      },
+    ],
+    fallback: {
+      label: 'Compare all hotels near Chengdu Tianfu Airport (TFU) on Trip.com',
+      program: 'tripcom',
+      targetUrl:
+        'https://www.trip.com/hotels/jianyang-tianfu-international-airport/hotels-c7744a13925589/',
+      subId: 'tfu_hotels_fallback_trip',
+    },
+    sidebar: {
+      heading: 'Compare TFU airport hotels',
+      body: 'Jump to verified Tianfu (TFU) booking links for Joyhub Cheer, Joyhub Air, and nearby stays.',
+      ctaLabel: 'See booking options',
+      mode: 'jump',
+    },
+  },
+
+  'shenzhen-airport-layover-hotels': {
+    eyebrow: 'Bookable SZX options',
+    tocLabel: 'Booking options',
+    heading: 'Check live rates for Shenzhen Airport (SZX) hotels',
+    intro:
+      'Shenzhen Bao’an (SZX) has no airside hotel, so every connected Hyatt property below requires clearing Chinese immigration first. Avoid booking a Hong Kong hotel on a single-entry 240-hour transit permit.',
+    disclosure: DEFAULT_HOTEL_DISCLOSURE,
+    items: [
+      {
+        name: 'Hyatt Regency Shenzhen Airport',
+        badge: 'Landside · ~5 min walk to T3',
+        badgeTone: 'warn',
+        summary:
+          'Flagship 5-star hotel linked directly to the west side of Terminal 3 via an indoor walkway, with soundproofed rooms, indoor pool, and English-speaking front desk.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/shenzhen-hotel-detail-17535038/hyatt-regency-shenzhen-airport/',
+        subId: 'szx_hotels_card_regency_trip',
+        primary: true,
+      },
+      {
+        name: 'Hyatt Place Shenzhen Airport',
+        badge: 'Landside · GTC Gate 14 (T3)',
+        badgeTone: 'warn',
+        summary:
+          'Walkable international-standard rooms connected on the east side near GTC Gate 14 and the Metro Line 11 express platform into downtown Shenzhen.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/shenzhen-hotel-detail-4690345/hyatt-place-shenzhen-airport/',
+        subId: 'szx_hotels_card_place_trip',
+      },
+    ],
+    fallback: {
+      label: 'Compare all hotels near Shenzhen Bao’an Airport (SZX) on Trip.com',
+      program: 'tripcom',
+      targetUrl:
+        'https://www.trip.com/hotels/shenzhen-bao-an-international-airport/hotels-c30a1668740/',
+      subId: 'szx_hotels_fallback_trip',
+    },
+    sidebar: {
+      heading: 'Compare SZX airport hotels',
+      body: 'Jump to live booking links for Hyatt Regency T3, Hyatt Place GTC, and nearby SZX stays.',
+      ctaLabel: 'See booking options',
+      mode: 'jump',
+    },
+  },
+
+  'sichuan-airlines-free-transit-hotel': {
+    eyebrow: 'If your ticket does not qualify',
+    tocLabel: 'Backup hotel options',
+    heading: 'Backup airport hotels inside Chengdu Tianfu (TFU)',
+    intro:
+      'Separate tickets, excluded fare classes, or sold-out partner quotas leave you 50 km outside downtown Chengdu. Both walkable Joyhub hotels below sit landside inside the TFU airport complex (clear immigration first).',
+    disclosure: AIRLINE_FALLBACK_DISCLOSURE,
+    items: [
+      {
+        name: 'Tianfu Joyhub Cheer Hotel (TFU)',
+        badge: 'Landside · Walkable at TFU',
+        badgeTone: 'warn',
+        summary:
+          'Directly between T1, T2, and the GTC with zero shuttle wait; verified Tianfu (TFU / Jianyang) location.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/hotels/jianyang-hotel-detail-80785742/joyhub-cheer-hotel/',
+        subId: '3u_free_card_cheer_trip',
+        primary: true,
+      },
+      {
+        name: 'Tianfu Joyhub Air Hotel (TFU)',
+        badge: 'Landside · Walkable at TFU',
+        badgeTone: 'warn',
+        summary:
+          'Upscale sister hotel inside the same indoor TFU complex for quiet overnight rest between long-haul flights.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/hotels/jianyang-hotel-detail-81447587/joyhub-air-hotel/',
+        subId: '3u_free_card_air_trip',
+      },
+    ],
+    fallback: {
+      label: 'Compare all hotels near Chengdu Tianfu Airport (TFU) on Trip.com',
+      program: 'tripcom',
+      targetUrl:
+        'https://www.trip.com/hotels/jianyang-tianfu-international-airport/hotels-c7744a13925589/',
+      subId: '3u_free_fallback_tfu_trip',
+    },
+  },
+
+  'hainan-airlines-free-transit-hotel': {
+    eyebrow: 'If your ticket does not qualify',
+    tocLabel: 'Backup hotel options',
+    heading: 'Backup airport hotels at Haikou (HAK) & Beijing (PEK)',
+    intro:
+      'Third-party OTA bookings often miss Hainan Airlines’ app-only Haikou benefit, and Beijing Capital (PEK) only offers discount coupons rather than a free room. Both options below are landside (verify entry eligibility first).',
+    disclosure: AIRLINE_FALLBACK_DISCLOSURE,
+    items: [
+      {
+        name: 'Haikou Meilan International Airport Hotel (T1/T2)',
+        badge: 'HAK · ~240m walk to terminals',
+        badgeTone: 'warn',
+        summary:
+          'Closest private hotel right beside Haikou Meilan terminals when OTA bookings are excluded or free quotas sell out during winter peak.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/haikou-hotel-detail-6390339/haikou-meilan-airport-hotel/',
+        subId: 'hu_free_card_meilan_trip',
+        primary: true,
+      },
+      {
+        name: 'Hilton Beijing Capital Airport (PEK)',
+        badge: 'PEK · ~5 min 24h shuttle',
+        badgeTone: 'warn',
+        summary:
+          'Connecting through Beijing Capital (PEK) on Hainan Airlines? Full-service overnight beside T3 with 24-hour free shuttles to T2 and T3.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/beijing-hotel-detail-369708/hilton-beijing-capital-airport/',
+        subId: 'hu_free_card_hilton_trip',
+      },
+    ],
+    fallback: {
+      label: 'Compare all hotels near Haikou Meilan Airport (HAK) on Trip.com',
+      program: 'tripcom',
+      targetUrl:
+        'https://www.trip.com/hotels/haikou-meilan-international-airport/hotels-c42a1722020/',
+      subId: 'hu_free_fallback_hak_trip',
+    },
+  },
+
+  'shenzhen-airlines-free-transit-hotel': {
+    eyebrow: 'If your ticket does not qualify',
+    tocLabel: 'Backup hotel options',
+    heading: 'Backup airport hotels connected to Shenzhen Airport (SZX)',
+    intro:
+      'Separate tickets, Star Alliance codeshares, or layovers under 6 hours fall outside Shenzhen Airlines’ free hotel scheme. Both Hyatt properties below connect directly to Terminal 3 indoors (landside; clear immigration first).',
+    disclosure: AIRLINE_FALLBACK_DISCLOSURE,
+    items: [
+      {
+        name: 'Hyatt Regency Shenzhen Airport',
+        badge: 'SZX · ~5 min indoor walk to T3',
+        badgeTone: 'warn',
+        summary:
+          'Flagship quiet overnight directly linked to the west side of Terminal 3 with zero shuttle wait.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/shenzhen-hotel-detail-17535038/hyatt-regency-shenzhen-airport/',
+        subId: 'zh_free_card_regency_trip',
+        primary: true,
+      },
+      {
+        name: 'Hyatt Place Shenzhen Airport',
+        badge: 'SZX · GTC Gate 14 (T3)',
+        badgeTone: 'warn',
+        summary:
+          'Walkable rooms on the east side of Terminal 3 right beside the Metro Line 11 express train into Futian.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/shenzhen-hotel-detail-4690345/hyatt-place-shenzhen-airport/',
+        subId: 'zh_free_card_place_trip',
+      },
+    ],
+    fallback: {
+      label: 'Compare all hotels near Shenzhen Bao’an Airport (SZX) on Trip.com',
+      program: 'tripcom',
+      targetUrl:
+        'https://www.trip.com/hotels/shenzhen-bao-an-international-airport/hotels-c30a1668740/',
+      subId: 'zh_free_fallback_szx_trip',
+    },
+  },
+
+  'china-high-speed-rail-for-tourists': {
+    eyebrow: 'Book with a foreign card',
+    tocLabel: 'Booking options',
+    heading: 'Check China high-speed train schedules on Trip.com',
+    intro:
+      'Trip.com lets you search schedules and book passport-linked e-tickets in English with a foreign Visa or Mastercard, skipping 12306’s multi-day passport verification queue.',
+    disclosure: DEFAULT_RAIL_DISCLOSURE,
+    items: [
+      {
+        name: 'China High-Speed Train Tickets (Trip.com)',
+        badge: 'English checkout · Foreign cards',
+        badgeTone: 'ok',
+        summary:
+          'Instant English booking and straightforward refunds for intercity layover routes such as Shanghai-Hangzhou, Beijing-Xi’an, and Guangzhou-Shenzhen.',
+        ctaLabel: 'Check trains on Trip.com',
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/trains/china/',
+        subId: 'hsr_card_trains_trip',
+        primary: true,
+      },
+    ],
+    sidebar: {
+      heading: 'Booking a layover train?',
+      body: 'Search English schedules and pay with a foreign card on Trip.com without waiting for 12306 verification.',
+      ctaLabel: 'Check train tickets',
+      mode: 'direct',
+      program: 'tripcom',
+      targetUrl: 'https://www.trip.com/trains/china/',
+      subId: 'hsr_sidebar_trains_trip',
     },
   },
 
