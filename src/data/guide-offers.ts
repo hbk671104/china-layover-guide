@@ -7,6 +7,7 @@ export interface GuideOfferSecondaryCta {
   program: AffiliateProgramId;
   targetUrl: string;
   subId: string;
+  toolId?: string;
 }
 
 export interface GuideOfferItem {
@@ -18,6 +19,7 @@ export interface GuideOfferItem {
   program: AffiliateProgramId;
   targetUrl: string;
   subId: string;
+  toolId?: string;
   primary?: boolean;
   secondaryCta?: GuideOfferSecondaryCta;
 }
@@ -27,6 +29,7 @@ export interface GuideOfferFallback {
   program: AffiliateProgramId;
   targetUrl: string;
   subId: string;
+  toolId?: string;
 }
 
 export interface GuideSidebarCta {
@@ -37,6 +40,7 @@ export interface GuideSidebarCta {
   program?: AffiliateProgramId;
   targetUrl?: string;
   subId?: string;
+  toolId?: string;
 }
 
 export interface GuideOfferConfig {
@@ -86,6 +90,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         program: 'tripcom',
         targetUrl: 'https://www.trip.com/hotels/shanghai-hotel-detail-130032619/aerotel-shanghai/',
         subId: 'pvg_hotels_card_aerotel_trip',
+        toolId: 'D22508446',
         primary: true,
       },
       {
@@ -99,6 +104,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/shanghai-hotel-detail-432298/da-zhong-airport-hotel/',
         subId: 'pvg_hotels_card_dazhong_trip',
+        toolId: 'D22508453',
         secondaryCta: {
           label: 'or compare on Klook',
           program: 'klook',
@@ -118,6 +124,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/shanghai-hotel-detail-107901525/holiday-inn-express-shanghai-pudong-airport-by-ihg/',
         subId: 'pvg_hotels_card_hie_trip',
+        toolId: 'D22508467',
         secondaryCta: {
           label: 'or compare on Klook',
           program: 'klook',
@@ -133,6 +140,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       targetUrl:
         'https://www.trip.com/hotels/shanghai-pudong-international-airport/hotels-c2a1274799/',
       subId: 'pvg_hotels_fallback_trip',
+      toolId: 'D22508474',
     },
     sidebar: {
       heading: 'Compare PVG airport hotels',
@@ -161,6 +169,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/beijing-hotel-detail-369708/hilton-beijing-capital-airport/',
         subId: 'bjs_hotels_card_hilton_trip',
+        toolId: 'D22508390',
         primary: true,
         secondaryCta: {
           label: 'or compare on Klook',
@@ -181,6 +190,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/beijing-hotel-detail-375093/cordis-beijing-capital-airport/',
         subId: 'bjs_hotels_card_cordis_trip',
+        toolId: 'D22508488',
         secondaryCta: {
           label: 'or compare on Klook',
           program: 'klook',
@@ -210,6 +220,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         program: 'tripcom',
         targetUrl: 'https://www.trip.com/hotels/beijing-hotel-detail-48564523/meichen-hotel/',
         subId: 'bjs_hotels_card_meichen_trip',
+        toolId: 'D22508516',
       },
     ],
     fallback: {
@@ -217,6 +228,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       program: 'tripcom',
       targetUrl: 'https://www.trip.com/hotels/beijing-hotels-list-1/zone44/',
       subId: 'bjs_hotels_fallback_pek_trip',
+      toolId: 'D22508523',
     },
     sidebar: {
       heading: 'Compare PEK & PKX hotels',
@@ -245,6 +257,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/guangzhou-hotel-detail-419887/pullman-guangzhou-baiyun-airport/',
         subId: 'can_hotels_card_pullman_trip',
+        toolId: 'D22508544',
         primary: true,
         secondaryCta: {
           label: 'or compare on Klook',
@@ -265,6 +278,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/guangzhou-baiyun-international-airport/hotels-c32a1190592/',
         subId: 'can_hotels_card_area_trip',
+        toolId: 'D22508551',
       },
     ],
     fallback: {
@@ -272,6 +286,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       program: 'tripcom',
       targetUrl: 'https://www.trip.com/hotels/guangzhou-hotels-list-32/',
       subId: 'can_hotels_fallback_gz_trip',
+      toolId: 'D22508558',
     },
     sidebar: {
       heading: 'Book near Baiyun Airport',
@@ -302,6 +317,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/guangzhou-hotel-detail-419887/pullman-guangzhou-baiyun-airport/',
         subId: 'cz_free_card_pullman_trip',
+        toolId: 'D22508565',
         primary: true,
       },
       {
@@ -315,6 +331,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/guangzhou-baiyun-international-airport/hotels-c32a1190592/',
         subId: 'cz_free_card_can_trip',
+        toolId: 'D22508572',
       },
     ],
     fallback: {
@@ -322,6 +339,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       program: 'tripcom',
       targetUrl: 'https://www.trip.com/hotels/beijing-hotels-list-1/zone889/',
       subId: 'cz_free_fallback_pkx_trip',
+      toolId: 'D22508579',
     },
   },
 
@@ -343,6 +361,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         program: 'tripcom',
         targetUrl: 'https://www.trip.com/hotels/shanghai-hotel-detail-130032619/aerotel-shanghai/',
         subId: 'mu_free_card_aerotel_trip',
+        toolId: 'D22508593',
         primary: true,
       },
       {
@@ -356,6 +375,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/shanghai-hotel-detail-432298/da-zhong-airport-hotel/',
         subId: 'mu_free_card_dazhong_trip',
+        toolId: 'D22508600',
       },
     ],
     fallback: {
@@ -364,6 +384,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       targetUrl:
         'https://www.trip.com/hotels/shanghai-pudong-international-airport/hotels-c2a1274799/',
       subId: 'mu_free_fallback_pvg_trip',
+      toolId: 'D22508614',
     },
   },
 
@@ -386,6 +407,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/beijing-hotel-detail-369708/hilton-beijing-capital-airport/',
         subId: 'ca_free_card_hilton_trip',
+        toolId: 'D22508635',
         primary: true,
       },
       {
@@ -399,6 +421,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/beijing-hotel-detail-375093/cordis-beijing-capital-airport/',
         subId: 'ca_free_card_cordis_trip',
+        toolId: 'D22508684',
       },
       {
         name: 'Aerotel Beijing (Daxing / PKX)',
@@ -417,6 +440,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       program: 'tripcom',
       targetUrl: 'https://www.trip.com/hotels/beijing-hotels-list-1/zone44/',
       subId: 'ca_free_fallback_pek_trip',
+      toolId: 'D22508726',
     },
   },
 
@@ -438,6 +462,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         program: 'tripcom',
         targetUrl: 'https://www.trip.com/hotels/xiamen-hotel-detail-483838/fliport-garden-hotel/',
         subId: 'mf_free_card_fliport_trip',
+        toolId: 'D22508768',
         primary: true,
       },
       {
@@ -450,6 +475,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         program: 'tripcom',
         targetUrl: 'https://www.trip.com/hotels/xiamen-hotels-list-25/zone11905/',
         subId: 'mf_free_card_xmn_trip',
+        toolId: 'D22508782',
       },
       {
         name: 'Aerotel Beijing (Daxing / PKX)',
@@ -468,6 +494,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       program: 'tripcom',
       targetUrl: 'https://www.trip.com/hotels/beijing-hotels-list-1/zone889/',
       subId: 'mf_free_fallback_pkx_trip',
+      toolId: 'D22508789',
     },
   },
 
@@ -491,6 +518,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         program: 'tripcom',
         targetUrl: 'https://www.trip.com/hotels/jianyang-hotel-detail-80785742/joyhub-cheer-hotel/',
         subId: 'tfu_hotels_card_cheer_trip',
+        toolId: 'D22508796',
         primary: true,
       },
       {
@@ -503,6 +531,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         program: 'tripcom',
         targetUrl: 'https://www.trip.com/hotels/jianyang-hotel-detail-81447587/joyhub-air-hotel/',
         subId: 'tfu_hotels_card_air_trip',
+        toolId: 'D22508810',
       },
     ],
     fallback: {
@@ -511,6 +540,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       targetUrl:
         'https://www.trip.com/hotels/jianyang-tianfu-international-airport/hotels-c7744a13925589/',
       subId: 'tfu_hotels_fallback_trip',
+      toolId: 'D22508824',
     },
     sidebar: {
       heading: 'Compare TFU airport hotels',
@@ -539,6 +569,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/shenzhen-hotel-detail-17535038/hyatt-regency-shenzhen-airport/',
         subId: 'szx_hotels_card_regency_trip',
+        toolId: 'D22508831',
         primary: true,
       },
       {
@@ -552,6 +583,20 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/shenzhen-hotel-detail-4690345/hyatt-place-shenzhen-airport/',
         subId: 'szx_hotels_card_place_trip',
+        toolId: 'D22508838',
+      },
+      {
+        name: 'Hyatt House Shenzhen Airport',
+        badge: 'Landside · Suites & kitchenettes',
+        badgeTone: 'neutral',
+        summary:
+          'Larger suites with kitchenettes in the same GTC Gate 14 complex beside Hyatt Place, ideal for families or 24 to 48 hour stopovers.',
+        ctaLabel: 'Check on Trip.com',
+        program: 'tripcom',
+        targetUrl:
+          'https://www.trip.com/hotels/shenzhen-hotel-detail-4690327/hyatt-house-shenzhen-airport/',
+        subId: 'szx_hotels_card_house_trip',
+        toolId: 'D22508866',
       },
     ],
     fallback: {
@@ -560,10 +605,11 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       targetUrl:
         'https://www.trip.com/hotels/shenzhen-bao-an-international-airport/hotels-c30a1668740/',
       subId: 'szx_hotels_fallback_trip',
+      toolId: 'D22508894',
     },
     sidebar: {
       heading: 'Compare SZX airport hotels',
-      body: 'Jump to live booking links for Hyatt Regency T3, Hyatt Place GTC, and nearby SZX stays.',
+      body: 'Jump to live booking links for Hyatt Regency T3, Hyatt Place, Hyatt House, and nearby SZX stays.',
       ctaLabel: 'See booking options',
       mode: 'jump',
     },
@@ -587,6 +633,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         program: 'tripcom',
         targetUrl: 'https://www.trip.com/hotels/jianyang-hotel-detail-80785742/joyhub-cheer-hotel/',
         subId: '3u_free_card_cheer_trip',
+        toolId: 'D22508901',
         primary: true,
       },
       {
@@ -599,6 +646,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         program: 'tripcom',
         targetUrl: 'https://www.trip.com/hotels/jianyang-hotel-detail-81447587/joyhub-air-hotel/',
         subId: '3u_free_card_air_trip',
+        toolId: 'D22508908',
       },
     ],
     fallback: {
@@ -607,6 +655,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       targetUrl:
         'https://www.trip.com/hotels/jianyang-tianfu-international-airport/hotels-c7744a13925589/',
       subId: '3u_free_fallback_tfu_trip',
+      toolId: 'D22508929',
     },
   },
 
@@ -629,6 +678,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/haikou-hotel-detail-6390339/haikou-meilan-airport-hotel/',
         subId: 'hu_free_card_meilan_trip',
+        toolId: 'D22508957',
         primary: true,
       },
       {
@@ -642,6 +692,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/beijing-hotel-detail-369708/hilton-beijing-capital-airport/',
         subId: 'hu_free_card_hilton_trip',
+        toolId: 'D22509006',
       },
     ],
     fallback: {
@@ -650,6 +701,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       targetUrl:
         'https://www.trip.com/hotels/haikou-meilan-international-airport/hotels-c42a1722020/',
       subId: 'hu_free_fallback_hak_trip',
+      toolId: 'D22509020',
     },
   },
 
@@ -672,6 +724,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/shenzhen-hotel-detail-17535038/hyatt-regency-shenzhen-airport/',
         subId: 'zh_free_card_regency_trip',
+        toolId: 'D22509055',
         primary: true,
       },
       {
@@ -685,6 +738,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         targetUrl:
           'https://www.trip.com/hotels/shenzhen-hotel-detail-4690345/hyatt-place-shenzhen-airport/',
         subId: 'zh_free_card_place_trip',
+        toolId: 'D22509090',
       },
     ],
     fallback: {
@@ -693,6 +747,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       targetUrl:
         'https://www.trip.com/hotels/shenzhen-bao-an-international-airport/hotels-c30a1668740/',
       subId: 'zh_free_fallback_szx_trip',
+      toolId: 'D22509146',
     },
   },
 
@@ -714,6 +769,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
         program: 'tripcom',
         targetUrl: 'https://www.trip.com/trains/china/',
         subId: 'hsr_card_trains_trip',
+        toolId: 'D22509160',
         primary: true,
       },
     ],
@@ -725,6 +781,7 @@ export const GUIDE_OFFERS: Record<string, GuideOfferConfig> = {
       program: 'tripcom',
       targetUrl: 'https://www.trip.com/trains/china/',
       subId: 'hsr_sidebar_trains_trip',
+      toolId: 'D22509230',
     },
   },
 

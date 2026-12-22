@@ -9,9 +9,9 @@ import {
   TRAVELPAYOUTS_PROJECT_ID,
   TRIPCOM_ALLIANCE_ID,
   TRIPCOM_SITE_ID,
-  TRIPCOM_TOOL_ID,
   buildAffiliateUrl,
   isValidSubId,
+  isValidTripcomToolId,
 } from './affiliates';
 import { GUIDE_OFFERS, getGuideOffers } from '../data/guide-offers';
 
@@ -53,11 +53,12 @@ describe('buildAffiliateUrl', () => {
     expect(parsed.searchParams.get('u')).toBe('https://www.airalo.com/china-esim');
   });
 
-  it('builds a canonical Trip.com direct deep link with Allianceid, SID, trip_sub1, and trip_sub3', () => {
+  it('builds a canonical Trip.com direct deep link with registered per-link trip_sub3', () => {
     const url = buildAffiliateUrl({
       program: 'tripcom',
       targetUrl: 'https://www.trip.com/hotels/shanghai-hotel-detail-130032619/aerotel-shanghai/',
       subId: 'pvg_hotels_card_aerotel_trip',
+      toolId: 'D22508446',
     });
 
     const parsed = new URL(url);
@@ -67,7 +68,20 @@ describe('buildAffiliateUrl', () => {
     expect(parsed.searchParams.get('Allianceid')).toBe(TRIPCOM_ALLIANCE_ID);
     expect(parsed.searchParams.get('SID')).toBe(TRIPCOM_SITE_ID);
     expect(parsed.searchParams.get('trip_sub1')).toBe('pvg_hotels_card_aerotel_trip');
-    expect(parsed.searchParams.get('trip_sub3')).toBe(TRIPCOM_TOOL_ID);
+    expect(parsed.searchParams.get('trip_sub3')).toBe('D22508446');
+  });
+
+  it('requires a valid registered Trip.com toolId (trip_sub3)', () => {
+    expect(isValidTripcomToolId('D22508446')).toBe(true);
+    expect(isValidTripcomToolId('bad')).toBe(false);
+
+    expect(() =>
+      buildAffiliateUrl({
+        program: 'tripcom',
+        targetUrl: 'https://www.trip.com/hotels/',
+        subId: 'valid_sub_id',
+      }),
+    ).toThrow(/toolId/);
   });
 
   it('rejects invalid sub_id formats', () => {
@@ -79,6 +93,7 @@ describe('buildAffiliateUrl', () => {
         program: 'tripcom',
         targetUrl: 'https://www.trip.com/hotels/',
         subId: 'Bad-Sub-ID',
+        toolId: 'D22508446',
       }),
     ).toThrow(/sub_id/);
   });
@@ -97,6 +112,7 @@ describe('buildAffiliateUrl', () => {
         program: 'tripcom',
         targetUrl: 'https://www.ctrip.com/hotels/',
         subId: 'valid_sub_id',
+        toolId: 'D22508446',
       }),
     ).toThrow(/not allowed/);
 
@@ -122,7 +138,7 @@ describe('GUIDE_OFFERS guardrails', () => {
     }
   });
 
-  it('maps only to real guide files and generates valid, unique sub_ids', async () => {
+  it('maps only to real guide files with globally unique sub_ids and unique Trip.com toolIds', async () => {
     const files = new Set(
       (await readdir(GUIDES_DIR))
         .filter((file) => /\.mdx?$/.test(file))
@@ -130,9 +146,27 @@ describe('GUIDE_OFFERS guardrails', () => {
     );
 
     const seenSubIds = new Set<string>();
-    const registerSubId = (subId: string) => {
-      expect(seenSubIds.has(subId), `Duplicate sub_id: ${subId}`).toBe(false);
-      seenSubIds.add(subId);
+    const seenTripToolIds = new Set<string>();
+
+    const checkPlacement = (placement: {
+      program: 'klook' | 'airalo' | 'tripcom';
+      targetUrl: string;
+      subId: string;
+      toolId?: string;
+    }) => {
+      expect(seenSubIds.has(placement.subId), `Duplicate sub_id: ${placement.subId}`).toBe(false);
+      seenSubIds.add(placement.subId);
+
+      if (placement.program === 'tripcom') {
+        expect(placement.toolId, `Missing toolId on Trip.com link ${placement.subId}`).toBeDefined();
+        expect(
+          seenTripToolIds.has(placement.toolId!),
+          `Reused Trip.com toolId ${placement.toolId} on ${placement.subId}`,
+        ).toBe(false);
+        seenTripToolIds.add(placement.toolId!);
+      }
+
+      expect(() => buildAffiliateUrl(placement)).not.toThrow();
     };
 
     for (const [slug, config] of Object.entries(GUIDE_OFFERS)) {
@@ -140,52 +174,26 @@ describe('GUIDE_OFFERS guardrails', () => {
       expect(config.items.length).toBeGreaterThan(0);
 
       for (const item of config.items) {
-        registerSubId(item.subId);
-        expect(() =>
-          buildAffiliateUrl({
-            program: item.program,
-            targetUrl: item.targetUrl,
-            subId: item.subId,
-          }),
-        ).not.toThrow();
-
-        if (item.secondaryCta) {
-          registerSubId(item.secondaryCta.subId);
-          expect(() =>
-            buildAffiliateUrl({
-              program: item.secondaryCta!.program,
-              targetUrl: item.secondaryCta!.targetUrl,
-              subId: item.secondaryCta!.subId,
-            }),
-          ).not.toThrow();
-        }
+        checkPlacement(item);
+        if (item.secondaryCta) checkPlacement(item.secondaryCta);
       }
 
-      if (config.fallback) {
-        registerSubId(config.fallback.subId);
-        expect(() =>
-          buildAffiliateUrl({
-            program: config.fallback!.program,
-            targetUrl: config.fallback!.targetUrl,
-            subId: config.fallback!.subId,
-          }),
-        ).not.toThrow();
-      }
+      if (config.fallback) checkPlacement(config.fallback);
 
       if (config.sidebar?.mode === 'direct') {
         expect(config.sidebar.program).toBeDefined();
         expect(config.sidebar.targetUrl).toBeDefined();
         expect(config.sidebar.subId).toBeDefined();
-        registerSubId(config.sidebar.subId!);
-        expect(() =>
-          buildAffiliateUrl({
-            program: config.sidebar!.program!,
-            targetUrl: config.sidebar!.targetUrl!,
-            subId: config.sidebar!.subId!,
-          }),
-        ).not.toThrow();
+        checkPlacement({
+          program: config.sidebar.program!,
+          targetUrl: config.sidebar.targetUrl!,
+          subId: config.sidebar.subId!,
+          toolId: config.sidebar.toolId,
+        });
       }
     }
+
+    expect(seenTripToolIds.size).toBe(41);
   });
 
   it('uses house style (no em dashes) across all commercial offer copy', () => {
