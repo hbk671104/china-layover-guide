@@ -2,7 +2,7 @@
 title: "Hainan Airlines Free Transit Hotel (2026): HAK, CKG & PEK"
 description: "Hainan Airlines free transit hotel rules by hub: Haikou (4–72h), Chongqing (6–48h hotel vs tour), Beijing discounts, the app-booking catch, and hotline."
 category: transit-visa
-updated: 2026-12-10
+updated: 2026-12-22
 sources:
   - label: "Hainan Airlines: Haikou Transit Hotel and Dining Services (official)"
     url: "https://www.hnair.com/adnews/HAKlayover"
@@ -25,7 +25,7 @@ faqs:
     answer: "You need valid entry permission because the hotels are landside. Both Haikou (HAK) and Chongqing (CKG) are designated 240-hour visa-free transit ports for 57 nationalities flying to a third country or region, and Hainan province also operates its own separate 30-day visa-free entry scheme for dozens of nationalities."
 ---
 
-> Last reviewed on 2026-12-10. Hainan Airlines' transit perks are managed hub by hub and tied tightly to booking channel, so verify your exact itinerary inside the Hainan Airlines app right after purchase.
+> Last reviewed on 2026-12-22. Hainan Airlines' transit perks are managed hub by hub and tied tightly to booking channel, so verify your exact itinerary inside the Hainan Airlines app right after purchase.
 
 ## The short answer
 
@@ -57,19 +57,31 @@ Pure domestic-to-domestic transfers are also generally excluded from the complim
 
 ## Step-by-step: how to claim at Haikou (HAK) and Chongqing (CKG)
 
+**Important app quirk:** unlike Air China, China Southern, or XiamenAir, **Hainan Airlines' own WeChat mini program (`服务大厅`) does not list a standalone transit hotel button.** After booking directly in the Hainan Airlines app, you claim your QR voucher inside the **airport's own WeChat mini program** (**`海口美兰机场`** for Haikou, or **`重庆飞`** / **`中转旅客服务通`** for Chongqing).
+
 ### At Haikou Meilan (HAK)
 
-1. **Purchase your connecting international/regional ticket** via the official **Hainan Airlines app**.
-2. **Open your booking confirmation page** in the app and tap the **Haikou transfer benefits** banner.
-3. **Complete registration in the linked Haikou Meilan Airport WeChat mini program** (uploading your passport/flight details) to receive your **QR code voucher**. If you are setting up WeChat for China payments anyway, see [WeChat Pay and TenPayGo for foreigners](/guides/wechat-pay-and-tenpaygo-for-foreigners/).
-4. **Arrive and redeem:** Clear immigration and customs, follow signs to the airport transit service desk or **Haikou Meilan International Airport Hotel**, and show your passport, boarding passes, and QR code.
-5. **Single room option:** Standard free allocation is **1 twin room shared by 2 passengers**; if you want the room to yourself, ask at check-in to pay the **~RMB 200** single-room supplement (subject to availability). If free hotel quotas are full during peak winter holidays, you can still take the **RMB 100 dining voucher**.
+1. **Purchase your connecting international/regional ticket** via the official **Hainan Airlines app** (or follow the transfer-benefits link on your booking confirmation page).
+2. **Open the `海口美兰机场` (Haikou Meilan Airport) WeChat mini program** (if you are setting up WeChat for China payments anyway, see [WeChat Pay and TenPayGo for foreigners](/guides/wechat-pay-and-tenpaygo-for-foreigners/)). Tap the **`国际中转`** (International Transit) banner on the home screen, or tap **`服务`** (Services) at the bottom → **`中转权益`** (Transit Benefits).
+3. **Review the live rules and tap the top green button `申请中转权益` (Apply for Transit Benefit):** do not tap the lower green `申请出境权益` button, which is for departing non-Haikou residents. Note the live check-in cutoff shown on the page: **checking in before 06:00 requires checkout by 12:00 the same day**, while **checking in after 06:00 allows checkout by 12:00 the next day**.
+4. **Upload 3 clear photos on the verification screen:**
+   - Inbound boarding pass or itinerary (`boarding pass`)
+   - The ID used to book (`Passport` is selectable in English)
+   - Outbound boarding pass or itinerary (`boarding pass`)
+5. **Arrive and redeem:** Clear immigration and customs, follow signs to the airport transit service desk or **Haikou Meilan International Airport Hotel**, and show your passport, boarding passes, and QR code.
+6. **Single room option:** Standard free allocation is **1 twin room shared by 2 passengers**; if you want the room to yourself, ask at check-in to pay the **~RMB 200** single-room supplement (subject to availability). If free hotel quotas are full during peak winter holidays, you can still take the **RMB 100 dining voucher** (and stops of 4 hours or less qualify for a **RMB 60 dining voucher**).
 
 ### At Chongqing Jiangbei (CKG)
 
-1. **Decide hotel vs. tour first:** Overnight transit passengers with **6–48 hours** must pick **either** the free partner hotel (with round-trip shuttle) **or** the free sightseeing tour.
-2. **Apply at least 24 hours before landing** through the Hainan app link or the **"Chongqing Fly"** airport transit mini program to lock in your QR voucher.
-3. **Clear immigration and meet the desk/shuttle** using your passport, onward boarding pass, and QR code. For what to see if you explore on your own, browse our [Chongqing layover hub](/cities/chongqing/).
+1. **Decide hotel vs. tour first:** The live rules explicitly state that **all transit benefits are pick-one-only (`所有中转服务产品只能多选一`)**. You must pick **either** the free partner hotel (**`壹宿`**, with round-trip shuttle) **or** the free sightseeing tour (**`怡游`**).
+2. **Open the `重庆飞` (Chongqing Fly) WeChat mini program** at least 24 hours before landing (or tap the link from your Hainan app booking). Under **`渝悦中转` → `空空中转`**, tap **`国际中转`** (or tap **`壹宿`** / **`怡游`** directly), which opens **`中转旅客服务通`**.
+3. **Claim the `壹宿` hotel voucher (`立即领取`):** scroll to the bottom voucher card and tap the orange **`立即领取`** button. Note that the live Chongqing Fly `壹宿` voucher card specifies an **8–48 hour** overnight connection window (even though Hainan's older ad page cites 6–48 hours), so verify your exact connection times in-app.
+4. **Clear immigration and meet the desk/shuttle** using your passport, onward boarding pass, and QR code (note: shuttles require 20-inch+ suitcases to be stowed in the luggage bay). For what to see if you explore on your own, browse our [Chongqing layover hub](/cities/chongqing/).
+
+<figure>
+  <img src="/images/guides/hainan-airlines-transit-hotel-app.jpg" width="1200" height="1830" loading="lazy" decoding="async" alt="Five-step walkthrough of Hainan Airlines' Haikou (HAK) and Chongqing (CKG) transit hotel mini programs plus 2026 cheat sheet: Steps 1 to 3 show the Haikou Meilan Airport WeChat mini program (International Transit banner and Services tab, 4-72h rules and 06:00 check-in cutoff with the Apply for Transit Benefit button, and the 3-photo upload form for inbound pass, passport, and outbound pass); Steps 4 and 5 show the Chongqing Fly mini program (International Transit, Free hotel 壹宿 vs Free city tour 怡游, pick-one-only rule, and the orange Claim hotel voucher button); panel 6 summarizes the 2026 Hainan Airlines rules." />
+  <figcaption>Claiming Hainan Airlines' free transit hotel in the two airport WeChat mini programs: Steps 1 to 3 for Haikou Meilan (海口美兰机场) and Steps 4 to 5 for Chongqing Jiangbei (重庆飞 / 中转旅客服务通), plus a 2026 rules cheat sheet. Screenshots verified in-app by China Layover Guide.</figcaption>
+</figure>
 
 **Need help from abroad?** Call Hainan Airlines' 24-hour hotline at **`+86-898-95339`** (**`95339`** inside China).
 
