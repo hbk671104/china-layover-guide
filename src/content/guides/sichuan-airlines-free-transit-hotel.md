@@ -2,7 +2,7 @@
 title: "Sichuan Airlines Free Transit Hotel (2026): TFU & Booking"
 description: "How to claim Sichuan Airlines' free transit hotel in Chengdu (TFU & CTU): 876 ticket rule, up to 240h international window, email/app booking, and shuttles."
 category: transit-visa
-updated: 2026-12-10
+updated: 2026-12-22
 sources:
   - label: "Sichuan Airlines: Transit Hotel Service Terms (official, Chinese)"
     url: "https://www.sichuanair.com/value-added-services/old-rev-001.html"
@@ -23,7 +23,7 @@ faqs:
     answer: "You need valid entry permission because the partner hotels are landside outside border control. Chengdu Tianfu (TFU) and Shuangliu (CTU) are both designated 240-hour visa-free transit ports for 57 nationalities flying to a third country or region, and travelers from 30-day visa-free countries (such as Australia, New Zealand, and much of Europe) can enter visa-free as well."
 ---
 
-> Last reviewed on 2026-12-10. Confirm room allocation and current booking cutoffs with Sichuan Airlines directly after ticketing, as partner hotel quotas at Chengdu Tianfu (TFU) fill quickly during holiday peaks.
+> Last reviewed on 2026-12-22. Confirm room allocation and current booking cutoffs with Sichuan Airlines directly after ticketing, as partner hotel quotas at Chengdu Tianfu (TFU) fill quickly during holiday peaks.
 
 ## The short answer
 
@@ -64,9 +64,15 @@ Save a PDF or screenshot of the confirmation reply (including the assigned hotel
 
 If you are already setting up WeChat for payments in China (see [WeChat Pay and TenPayGo for foreigners](/guides/wechat-pay-and-tenpaygo-for-foreigners/)):
 
-1. Open WeChat and search the official **Sichuan Airlines (四川航空)** mini program (or open the Sichuan Airlines app).
-2. Go to **`Service Hall` (`服务大厅`) → `Transit Services` (`中转服务`) → `Transit Hotel` (`中转住宿`)**.
-3. Select your arrival airport (**Tianfu TFU** or **Shuangliu CTU**), verify your `876` ticket, pick an available partner hotel, and screenshot your voucher.
+1. Open WeChat and search the official **Sichuan Airlines (`四川航空`)** mini program (it is Chinese-only with no built-in English switch, though you can tap WeChat's top-right **`···`** menu → **Translate** on any page).
+2. Tap **`服务大厅`** (Service Hall) on the bottom navigation bar.
+3. Select **`出行/中转`** (Travel / Transit) in the left-hand menu, then scroll down to **`中转服务`** (Transit Services) and tap **`中转酒店`** (Transit Hotel).
+4. Select your arrival airport (**Tianfu TFU** or **Shuangliu CTU**), verify your `876` ticket, pick an available partner hotel, and screenshot your voucher.
+
+<figure>
+  <img src="/images/guides/sichuan-airlines-transit-hotel-app.jpg" width="1200" height="920" loading="lazy" decoding="async" alt="Three-step walkthrough of the Sichuan Airlines Chinese WeChat mini program: Step 1 highlights the bottom Service Hall tab (服务大厅) and WeChat's top-right translate menu; Step 2 taps Travel / Transit (出行/中转) in the left sidebar; Step 3 scrolls to Transit Services (中转服务) and taps Transit Hotel (中转酒店)." />
+  <figcaption>Finding Sichuan Airlines' free transit hotel in the Chinese WeChat mini program: 服务大厅 (Service Hall) → 出行/中转 (Travel / Transit) → 中转服务 → 中转酒店 (Transit Hotel). Screenshots verified in-app by China Layover Guide.</figcaption>
+</figure>
 
 ### Option 3: Call the hotline or ask your booking agency
 

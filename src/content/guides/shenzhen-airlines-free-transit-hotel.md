@@ -2,7 +2,7 @@
 title: "Shenzhen Airlines Free Transit Hotel (2026): SZX & Rules"
 description: "How to claim Shenzhen Airlines' free transfer hotel at Shenzhen Bao'an (SZX): 479 ticket rule, 6–36h intl window, T3 Island E desk, 95361 hotline, and tips."
 category: transit-visa
-updated: 2026-12-10
+updated: 2026-12-22
 sources:
   - label: "Shenzhen Airlines: Transfer Hotel Service and Connection Windows (official, English)"
     url: "https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BookingServices/TransferHotel/TransferHotel_en?language_id=102"
@@ -23,7 +23,7 @@ faqs:
     answer: "Be very careful. Crossing the land or ferry border into Hong Kong counts as leaving mainland China. Unless your passport qualifies for multiple entries (such as 30-day visa-free entry or a multi-entry visa), crossing into Hong Kong can void a single-use 240-hour transit entry and complicate re-entering Shenzhen for your onward flight."
 ---
 
-> Last reviewed on 2026-12-10. Daily hotel room quotas at Shenzhen Bao'an (SZX) are capped during peak periods, so book through Shenzhen Airlines' Transfer Hotel portal as soon as your flights are confirmed.
+> Last reviewed on 2026-12-22. Daily hotel room quotas at Shenzhen Bao'an (SZX) are capped during peak periods, so book through Shenzhen Airlines' Transfer Hotel portal as soon as your flights are confirmed.
 
 ## The short answer
 
@@ -51,9 +51,14 @@ For a side-by-side comparison with China Southern (which also serves Shenzhen), 
 
 ### Option 1: Reserve online or in WeChat before you fly (recommended)
 
-1. Open Shenzhen Airlines' [official English Transfer Hotel page](https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BookingServices/TransferHotel/TransferHotel_en?language_id=102) or the **Shenzhen Airlines WeChat mini program** (`Service Hall → Transit Services → Transit Accommodation`).
+1. Open Shenzhen Airlines' [official English Transfer Hotel page](https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BookingServices/TransferHotel/TransferHotel_en?language_id=102), OR open the **Shenzhen Airlines (`深圳航空`) WeChat mini program** (Chinese UI): tap **`全部服务`** (All Services, bottom right of the icon grid, or use the top search bar) → select **`中转服务`** (Transit Services) on the left sidebar → tap **`中转住宿`** (Transit Hotel, right beside **`中转餐饮券`** meal voucher and **`中转打卡游`** transit tour).
 2. Enter your **passport number**, **13-digit `479` e-ticket number**, flight numbers, and travel dates.
 3. Submit your reservation and **screenshot your confirmation email or message** before departing.
+
+<figure>
+  <img src="/images/guides/shenzhen-airlines-transit-hotel-app.jpg" width="1200" height="920" loading="lazy" decoding="async" alt="Three-step walkthrough of the Shenzhen Airlines Chinese WeChat mini program: Step 1 highlights All Services (全部服务) and the top search bar on the home screen; Step 2 taps Transit Services (中转服务) in the left sidebar; Step 3 taps Transit Hotel (中转住宿) next to Meal Voucher (中转餐饮券)." />
+  <figcaption>Finding Shenzhen Airlines' free transit hotel in the WeChat mini program: Home → 全部服务 (All Services) → 中转服务 (Transit Services) → 中转住宿 (Transit Hotel). Screenshots verified in-app by China Layover Guide.</figcaption>
+</figure>
 
 ### Option 2: Claim at the SZX Terminal 3 transfer desk on arrival
 
