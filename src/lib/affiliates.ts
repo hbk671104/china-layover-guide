@@ -3,8 +3,8 @@
  *
  * All commercial links render statically in HTML (immune to Astro ClientRouter
  * transitions) with explicit `rel="sponsored nofollow noopener"` and structured
- * sub-ID tags (`sub_id` on Travelpayouts, `trip_sub1` on Trip.com Direct) so
- * reporting attributes clicks to exact pages and placements.
+ * sub-ID tags (`sub_id` on Travelpayouts, `trip_sub1` + registered per-link
+ * `trip_sub3` Ad ID on Trip.com Direct).
  */
 
 export const TRAVELPAYOUTS_MARKER = '812569';
@@ -12,7 +12,6 @@ export const TRAVELPAYOUTS_PROJECT_ID = '607436';
 
 export const TRIPCOM_ALLIANCE_ID = '11636080';
 export const TRIPCOM_SITE_ID = '338205337';
-export const TRIPCOM_TOOL_ID = 'D22054090';
 
 export const AFFILIATE_REL = 'sponsored nofollow noopener';
 
@@ -34,7 +33,6 @@ export interface TripcomProgramConfig extends BaseAffiliateProgramConfig {
   network: 'tripcom';
   allianceId: string;
   siteId: string;
-  toolId: string;
 }
 
 export type AffiliateProgramConfig = TravelpayoutsProgramConfig | TripcomProgramConfig;
@@ -62,7 +60,6 @@ export const AFFILIATE_PROGRAMS: Record<AffiliateProgramId, AffiliateProgramConf
     brandName: 'Trip.com',
     allianceId: TRIPCOM_ALLIANCE_ID,
     siteId: TRIPCOM_SITE_ID,
-    toolId: TRIPCOM_TOOL_ID,
     allowedHosts: ['www.trip.com', 'trip.com'],
   },
 };
@@ -86,18 +83,30 @@ export const NON_MONETIZED_GUIDE_SLUGS = new Set<string>([
 ]);
 
 const SUB_ID_PATTERN = /^[a-z0-9_]{3,40}$/;
+const TRIPCOM_TOOL_ID_PATTERN = /^D[0-9]{6,12}$/;
 
 export interface BuildAffiliateUrlInput {
   program: AffiliateProgramId;
   targetUrl: string;
   subId: string;
+  /** Required for Trip.com Direct: exact Ad ID (`trip_sub3`) registered via Trip.com Deep Link Generator. */
+  toolId?: string;
 }
 
 export function isValidSubId(subId: string): boolean {
   return SUB_ID_PATTERN.test(subId);
 }
 
-export function buildAffiliateUrl({ program, targetUrl, subId }: BuildAffiliateUrlInput): string {
+export function isValidTripcomToolId(toolId: string): boolean {
+  return TRIPCOM_TOOL_ID_PATTERN.test(toolId);
+}
+
+export function buildAffiliateUrl({
+  program,
+  targetUrl,
+  subId,
+  toolId,
+}: BuildAffiliateUrlInput): string {
   const config = AFFILIATE_PROGRAMS[program];
   if (!config) {
     throw new Error(`Unknown affiliate program: ${String(program)}`);
@@ -127,11 +136,17 @@ export function buildAffiliateUrl({ program, targetUrl, subId }: BuildAffiliateU
   }
 
   if (config.network === 'tripcom') {
+    if (!toolId || !isValidTripcomToolId(toolId)) {
+      throw new Error(
+        `Trip.com link "${subId}" requires a registered toolId (trip_sub3 like "D22508446"), got "${String(toolId)}".`,
+      );
+    }
+
     const url = new URL(parsed.toString());
     url.searchParams.set('Allianceid', config.allianceId);
     url.searchParams.set('SID', config.siteId);
     url.searchParams.set('trip_sub1', subId);
-    url.searchParams.set('trip_sub3', config.toolId);
+    url.searchParams.set('trip_sub3', toolId);
     return url.toString();
   }
 

@@ -20,12 +20,14 @@ const resolvedItems = config.items.map((item) => ({
     program: item.program,
     targetUrl: item.targetUrl,
     subId: item.subId,
+    toolId: item.toolId,
   }),
   secondaryHref: item.secondaryCta
     ? buildAffiliateUrl({
         program: item.secondaryCta.program,
         targetUrl: item.secondaryCta.targetUrl,
         subId: item.secondaryCta.subId,
+        toolId: item.secondaryCta.toolId,
       })
     : null,
   badgeStyle: badgeClass[item.badgeTone ?? 'neutral'],
@@ -36,6 +38,7 @@ const fallbackHref = config.fallback
       program: config.fallback.program,
       targetUrl: config.fallback.targetUrl,
       subId: config.fallback.subId,
+      toolId: config.fallback.toolId,
     })
   : null;
 ---
