@@ -191,9 +191,21 @@ describe('GUIDE_OFFERS guardrails', () => {
           toolId: config.sidebar.toolId,
         });
       }
+
+      if (config.topBar?.mode === 'direct') {
+        expect(config.topBar.program).toBeDefined();
+        expect(config.topBar.targetUrl).toBeDefined();
+        expect(config.topBar.subId).toBeDefined();
+        checkPlacement({
+          program: config.topBar.program!,
+          targetUrl: config.topBar.targetUrl!,
+          subId: config.topBar.subId!,
+          toolId: config.topBar.toolId,
+        });
+      }
     }
 
-    expect(seenTripToolIds.size).toBe(41);
+    expect(seenTripToolIds.size).toBe(58);
   });
 
   it('uses house style (no em dashes) across all commercial offer copy', () => {
