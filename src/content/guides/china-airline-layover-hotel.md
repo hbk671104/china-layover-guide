@@ -2,7 +2,7 @@
 title: "Free Layover Hotels: China Eastern, Southern & Air China"
 description: "China Eastern, China Southern & Air China give free transit hotels on qualifying tickets. See eligibility, how to apply, and the Taiwan China Airlines rule."
 category: transit-visa
-updated: 2026-11-27
+updated: 2026-12-28
 sources:
   - label: "China Airlines — Taiwan Free Half-Day Tour (official terms and eligibility)"
     url: "https://flights.china-airlines.com/en-tw/twn_halfday_tour"
@@ -68,6 +68,11 @@ Two other things catch people out:
 
 1. **You must book before you fly.** None of the mainland three accept walk-up bookings at the airport counter on the day.
 2. **You need entry permission.** Their hotels are landside, so you must clear immigration to reach them, which means using the [240-hour visa-free transit](/transit-visa/) or holding a visa.
+
+<figure>
+  <img src="/images/guides/china-airlines-hotel-comparison.webp" width="1200" height="800" loading="lazy" decoding="async" alt="2026 side-by-side comparison chart of all 7 mainland China airlines offering free transit hotels: China Southern (CZ), China Eastern (MU), Air China (CA), XiamenAir (MF), Sichuan Airlines (3U), Shenzhen Airlines (ZH), and Hainan Airlines (HU), comparing eligible hubs, transit windows, ticket stock prefixes, advance vs walk-up rules, and single-room fees." />
+  <figcaption>All 7 mainland China airlines offering free transit hotels at a glance: hubs, transit windows, ticket prefixes, walk-up rules, and key catches. Compiled and verified by China Layover Guide (2026).</figcaption>
+</figure>
 
 ## First, which "China Airlines" do you mean?
 
