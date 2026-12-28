@@ -1,0 +1,80 @@
+---
+import { AFFILIATE_REL, buildAffiliateUrl } from '../lib/affiliates';
+import type { GuideTopBar } from '../data/guide-offers';
+
+interface Props {
+  bar: GuideTopBar;
+  showAllAnchor?: boolean;
+}
+
+const { bar, showAllAnchor = true } = Astro.props;
+
+const isDirect = bar.mode === 'direct' && bar.program && bar.targetUrl && bar.subId;
+const href = isDirect
+  ? buildAffiliateUrl({
+      program: bar.program!,
+      targetUrl: bar.targetUrl!,
+      subId: bar.subId!,
+      toolId: bar.toolId,
+    })
+  : '#booking-options';
+---
+
+{
+  isDirect ? (
+    <aside
+      aria-label="Quick booking pick"
+      class="mb-8 rounded-card border border-line bg-surface p-4 shadow-[var(--shadow-hair)] sm:p-5"
+    >
+      <div class="flex flex-col gap-3.5 sm:flex-row sm:items-center sm:justify-between sm:gap-5">
+        <div class="min-w-0 flex-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="eyebrow text-[0.7rem]">{bar.eyebrow}</span>
+            <span class="text-[11px] text-faint">· Partner link</span>
+          </div>
+          <p class="mt-1 font-display text-base font-semibold tracking-[-0.015em] text-ink">
+            {bar.title}
+          </p>
+          <p class="mt-0.5 text-xs leading-relaxed text-muted">{bar.note}</p>
+        </div>
+
+        <div class="flex shrink-0 flex-wrap items-center gap-2.5 sm:flex-col sm:items-end sm:gap-1.5">
+          <a
+            href={href}
+            rel={AFFILIATE_REL}
+            target="_blank"
+            class="btn btn-primary px-4 py-2 text-sm"
+          >
+            <span>{bar.ctaLabel}</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          {showAllAnchor && (
+            <a
+              href="#booking-options"
+              class="text-xs font-medium text-muted transition-colors duration-200 hover:text-brand"
+            >
+              Compare all options <span aria-hidden="true">↓</span>
+            </a>
+          )}
+        </div>
+      </div>
+    </aside>
+  ) : (
+    <aside
+      aria-label="Backup booking options shortcut"
+      class="mb-8 flex flex-col gap-2.5 rounded-card border border-line bg-surface-2 px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4"
+    >
+      <p class="text-sm leading-snug text-body">
+        <strong class="font-semibold text-ink">{bar.title}</strong>{' '}
+        <span class="text-muted">{bar.note}</span>
+      </p>
+      <a
+        href={href}
+        class="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-brand transition-colors duration-200 hover:text-brand-dark"
+      >
+        <span>{bar.ctaLabel}</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+    </aside>
+  )
+}

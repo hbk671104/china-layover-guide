@@ -7,6 +7,7 @@ import FaqSection from '../../components/FaqSection.astro';
 import AuthorByline from '../../components/AuthorByline.astro';
 import GuideList from '../../components/GuideList.astro';
 import AffiliateOfferSection from '../../components/AffiliateOfferSection.astro';
+import AffiliateQuickBar from '../../components/AffiliateQuickBar.astro';
 import AffiliateSidebarCard from '../../components/AffiliateSidebarCard.astro';
 import { authorForCategory } from '../../data/authors';
 import { getGuideOffers } from '../../data/guide-offers';
@@ -156,6 +157,15 @@ if (guide.data.faqs.length > 0) {
     class="mx-auto grid max-w-6xl gap-x-16 gap-y-12 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,44rem)_1fr] lg:py-16"
   >
     <div class="min-w-0">
+      {
+        guideOffers?.topBar && (
+          <AffiliateQuickBar
+            bar={guideOffers.topBar}
+            showAllAnchor={guideOffers.items.length > 1 || Boolean(guideOffers.fallback)}
+          />
+        )
+      }
+
       <div class="prose max-w-none">
         <Content />
       </div>
