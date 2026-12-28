@@ -9,8 +9,9 @@ Before making plans or edits, read the relevant local state files so all special
 1. **Always check first**: `docs/ops/status.md` (local-only master snapshot of site metrics, recent PRs, and current priorities).
 2. **Product & voice context**: `.agents/product-marketing.md` and `docs/content-strategy.md`.
 3. **Track-specific local trackers** (all gitignored under `docs/ops/`):
-   - SEO / Content / GSC experiments → `docs/ops/seo-experiments.md`
-   - Photos & App screenshots → `docs/ops/photo-checklist.md`
+   - SEO / Content / GSC experiments → `docs/ops/seo-experiments.md` and `docs/ops/content-roadmap.md`
+   - Monetization & Affiliates → `docs/ops/monetization.md`
+   - Photos & Visual Assets → `docs/ops/photo-checklist.md`
    - Link building / Outreach / Reddit → `docs/ops/outreach-tracker.md`
 
 After completing meaningful changes, update the matching `docs/ops/*.md` file and `docs/ops/status.md` so the next chat sees your latest progress.
@@ -33,9 +34,11 @@ After completing meaningful changes, update the matching `docs/ops/*.md` file an
 - **House style**: crisp, matter-of-fact, Beijing-local voice. **Never use em dashes (`—`)** in frontmatter or prose (use colons or periods instead); use straight apostrophes in YAML frontmatter (normalized by `src/content.config.ts`). Avoid generic AI phrasing ("ultimate", "game-changer", "it's not X, it's Y").
 - **Accuracy**: verify immigration, airline, and payment claims against official sources (NIA, airlines, airports) and cite them in `sources[]`. Keep frontmatter `updated` aligned with any in-body review date.
 - **Headings**: never add `## Related guides` inside guide Markdown (the template `src/pages/guides/[slug].astro` auto-renders `<h2 id="related-guides">Related guides</h2>`; use `## Further reading` for manual link lists).
-- **Images**:
-  - Multi-step mobile app walkthroughs: 1200×920 horizontal 3-step strips on `#faf7f2` paper with `#b3251b` callouts (see `public/images/guides/china-eastern-transit-hotel-app.jpg` and `air-china-transit-hotel-app.jpg`). Visually inspect every generated image before committing.
-  - Real-world photos: horizontal preferred, 1000–1200px wide, compressed JPG (~100–220 KB), embedded with `<figure><img src="..." width="..." height="..." loading="lazy" decoding="async" alt="..." /><figcaption>...</figcaption></figure>`.
+- **Images (4-Tier Hybrid System — always self-hosted under `public/images/`, zero external hotlinking, no AI-generated plastic photos)**:
+  1. **Tier 1 — App & Booking UI Walkthroughs**: multi-step mobile app strips (`1200×920` 3-step or `1200×1830` 5-step) on `#faf7f2` paper with `#b3251b` callouts, plus clean annotated Trip.com / Klook / Airalo booking screenshots (`public/images/guides/<slug>-app.jpg` or `.webp`). Visually inspect every generated image before committing.
+  2. **Tier 2 — Editorial Brand Infographics**: crisp horizontal comparison/flow graphics (`1200×675` or `1200×800`, `#faf7f2` paper, `#191311` ink, `#b3251b` accent) for rules, timelines, and carrier comparisons (linkable & shareable assets).
+  3. **Tier 3 — Curated Royalty-Free China Landmark Photos**: when first-hand photos are not yet available, source authentic **China-specific** city/landmark photos from **Unsplash, Pexels, or Wikimedia Commons (CC0 / CC-BY)** (never generic unrelated stock portraits). Re-encode locally (`1000–1200px` wide `.webp` or `.jpg`, ~100–220 KB, strip EXIF) and **always provide transparent attribution** via frontmatter `heroImage` / `heroAlt` / `heroCredit` / `heroCreditUrl` (for heroes) or `<figcaption>Photo: [Author] / [Source] (illustrative).</figcaption>` (for inline figures).
+  4. **Tier 4 — First-Hand Real-World Photos**: horizontal preferred (`1000–1200px` wide, ~100–220 KB, EXIF stripped), gradually replacing Tier 3 photos over time. Embed inline images with `<figure><img src="..." width="..." height="..." loading="lazy" decoding="async" alt="..." /><figcaption>...</figcaption></figure>`.
 
 ## Monetization & Outreach Guardrails
 
