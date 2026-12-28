@@ -194,9 +194,9 @@ The permitted area depends on your port of entry. Many ports cover a whole provi
 ## China's 240-Hour Visa-Free Transit: The Complete Guide
 
 Source: https://chinalayoverguide.com/guides/240-hour-visa-free-transit/
-Last updated: 2026-10-16
+Last updated: 2026-12-28
 
-> This page was last reviewed on 2026-10-16. Immigration rules change: always confirm with the official National Immigration Administration (NIA) or the 12367 hotline before you book.
+> This page was last reviewed on 2026-12-28. Immigration rules change: always confirm with the official National Immigration Administration (NIA) or the 12367 hotline before you book.
 
 ## What the 240-hour visa-free transit policy is
 
@@ -235,6 +235,11 @@ Check the specific permitted area for your port of entry with the NIA before you
 3. **One booked, confirmed onward ticket is easiest.** You need proof of the onward journey. A separate ticket is fine, but the airline and immigration officer will want to see it, and airlines can deny boarding if your documents don't check out.
 4. **Your passport must be valid.** The NIA requires at least 3 months' validity; your airline may require 6 months. Carry a buffer.
 5. **Visa-free transit is for transit.** If you already hold a valid Chinese visa, you can just use that; the policy matters when you don't have one.
+
+<figure>
+  <img src="/images/guides/third-country-rule-diagram.webp" width="1200" height="760" loading="lazy" decoding="async" alt="Visual flowchart explaining China's A to B to C third-country rule for 240-hour visa-free transit: shows valid routes (London to Shanghai to Tokyo, London to Shanghai to Hong Kong, Tokyo to Shanghai to Taipei, Paris to Beijing and Shanghai to Seoul) alongside invalid routes that get denied boarding (London to Shanghai to London, New York to Beijing to Chicago, Hong Kong to Shanghai to Hong Kong, Taipei to Beijing to Taipei)." />
+  <figcaption>The A → B → C third-country rule explained visually: valid transit routes vs. round-trip itineraries that get denied boarding. Graphic: China Layover Guide.</figcaption>
+</figure>
 
 ## How to use it on arrival
 
@@ -640,7 +645,7 @@ You are responsible for it, and the airline is not obliged to rebook you for fre
 ## Free Layover Hotels: China Eastern, Southern & Air China
 
 Source: https://chinalayoverguide.com/guides/china-airline-layover-hotel/
-Last updated: 2026-11-27
+Last updated: 2026-12-28
 
 ## The short answer
 
@@ -655,6 +660,11 @@ Two other things catch people out:
 
 1. **You must book before you fly.** None of the mainland three accept walk-up bookings at the airport counter on the day.
 2. **You need entry permission.** Their hotels are landside, so you must clear immigration to reach them, which means using the [240-hour visa-free transit](/transit-visa/) or holding a visa.
+
+<figure>
+  <img src="/images/guides/china-airlines-hotel-comparison.webp" width="1200" height="800" loading="lazy" decoding="async" alt="2026 side-by-side comparison chart of all 7 mainland China airlines offering free transit hotels: China Southern (CZ), China Eastern (MU), Air China (CA), XiamenAir (MF), Sichuan Airlines (3U), Shenzhen Airlines (ZH), and Hainan Airlines (HU), comparing eligible hubs, transit windows, ticket stock prefixes, advance vs walk-up rules, and single-room fees." />
+  <figcaption>All 7 mainland China airlines offering free transit hotels at a glance: hubs, transit windows, ticket prefixes, walk-up rules, and key catches. Compiled and verified by China Layover Guide (2026).</figcaption>
+</figure>
 
 ## First, which "China Airlines" do you mean?
 
@@ -2064,11 +2074,16 @@ You need valid entry permission because the partner hotels are landside outside 
 ## The Third-Country Rule for China Transit: A→B→C Explained
 
 Source: https://chinalayoverguide.com/guides/third-country-rule-for-china-transit/
-Last updated: 2026-11-06
+Last updated: 2026-12-28
 
 ## The short answer
 
 China's visa-free transit is for **passing through**, not for a round trip. Your journey must be **A → China → C**, where **C is different from A**, and you must hold a **confirmed onward ticket** to that third country or region. If you plan to fly home the way you came, the rule does not apply.
+
+<figure>
+  <img src="/images/guides/third-country-rule-diagram.webp" width="1200" height="760" loading="lazy" decoding="async" alt="Visual flowchart explaining China's A to B to C third-country rule for 240-hour visa-free transit: shows valid routes (London to Shanghai to Tokyo, London to Shanghai to Hong Kong, Tokyo to Shanghai to Taipei, Paris to Beijing and Shanghai to Seoul) alongside invalid routes that get denied boarding (London to Shanghai to London, New York to Beijing to Chicago, Hong Kong to Shanghai to Hong Kong, Taipei to Beijing to Taipei)." />
+  <figcaption>The A → B → C third-country transit rule at a glance: your exit destination (C) must differ from your arrival origin (A), with Hong Kong, Macau, and Taiwan counting as separate regions. Graphic: China Layover Guide.</figcaption>
+</figure>
 
 ## The A→B→C rule
 

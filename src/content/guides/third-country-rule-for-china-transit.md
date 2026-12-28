@@ -2,7 +2,7 @@
 title: "The Third-Country Rule for China Transit: A→B→C Explained"
 description: "China's 240-hour visa-free transit requires an onward ticket to a third country or region. See the A→B→C rule, Hong Kong/Macau/Taiwan rules, and traps."
 category: transit-visa
-updated: 2026-11-06
+updated: 2026-12-28
 sources:
   - label: "National Immigration Administration (NIA) — Visa-Free Transit Policies (revised 2026-08-20)"
     url: "https://en.nia.gov.cn/n147418/n147463/c183412/content.html"
@@ -26,6 +26,11 @@ faqs:
 ## The short answer
 
 China's visa-free transit is for **passing through**, not for a round trip. Your journey must be **A → China → C**, where **C is different from A**, and you must hold a **confirmed onward ticket** to that third country or region. If you plan to fly home the way you came, the rule does not apply.
+
+<figure>
+  <img src="/images/guides/third-country-rule-diagram.webp" width="1200" height="760" loading="lazy" decoding="async" alt="Visual flowchart explaining China's A to B to C third-country rule for 240-hour visa-free transit: shows valid routes (London to Shanghai to Tokyo, London to Shanghai to Hong Kong, Tokyo to Shanghai to Taipei, Paris to Beijing and Shanghai to Seoul) alongside invalid routes that get denied boarding (London to Shanghai to London, New York to Beijing to Chicago, Hong Kong to Shanghai to Hong Kong, Taipei to Beijing to Taipei)." />
+  <figcaption>The A → B → C third-country transit rule at a glance: your exit destination (C) must differ from your arrival origin (A), with Hong Kong, Macau, and Taiwan counting as separate regions. Graphic: China Layover Guide.</figcaption>
+</figure>
 
 ## The A→B→C rule
 
