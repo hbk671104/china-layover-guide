@@ -2,7 +2,7 @@
 title: "eSIM China: Best Plans Compared (Airalo, Holafly & Nomad)"
 description: "Compare Airalo, Holafly & Nomad eSIMs for China on data, price, and firewall bypass, plus how much data you actually need for a short China layover."
 category: esim
-updated: 2026-10-16
+updated: 2026-12-30
 sources:
   - label: "Airalo — China eSIM plans (example provider, not an endorsement)"
     url: "https://www.airalo.com/china-esim"
@@ -21,7 +21,7 @@ faqs:
     answer: "Technically yes, but it is a bad plan. You need working internet to download the profile, and airport Wi-Fi in China requires a login code. A passport works at the main hubs, but you do not want to be solving that on arrival. Install and activate it before departure."
 ---
 
-> Reviewed 2026-10-16. eSIM plans, prices, and fair-use policies change often: check each provider's current terms before buying.
+> Reviewed 2026-12-30. eSIM plans, prices, and fair-use policies change often: check each provider's current terms before buying.
 
 ## The quick recommendation
 
@@ -32,6 +32,11 @@ The single most important fact first: **China's network blocks Google, WhatsApp,
 ## Why the stakes are higher for layovers
 
 A layover traveler has exactly one shot to get this right. Airport Wi-Fi in China needs a login code; a passport covers you at the main hubs, but if your eSIM isn't installed before you land you are still one queue away from a map, with no translation and no way to reach anyone. Buy it at home, install it on home Wi-Fi, test it before you take off. That one habit matters more than *which* provider you pick.
+
+<figure>
+  <img src="/images/guides/esim-vs-vpn-comparison.webp" width="1200" height="760" loading="lazy" decoding="async" alt="Side-by-side comparison of Travel eSIM, Local SIM plus VPN, and Home Roaming in China across Google and WhatsApp access, typical cost, reliability, setup effort, and best use case, highlighting Travel eSIM as best for layovers because it routes data outside mainland China without needing a separate VPN." />
+  <figcaption>Why a travel eSIM beats a local SIM + VPN or expensive daily roaming for a short China layover. Graphic: China Layover Guide (2026).</figcaption>
+</figure>
 
 ## The three providers, compared
 

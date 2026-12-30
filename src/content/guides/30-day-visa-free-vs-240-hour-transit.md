@@ -2,7 +2,7 @@
 title: "30-Day Visa-Free Entry vs 240-Hour Transit: Which One Applies to You?"
 description: "China has two different visa-free schemes for short stays. Here's how the 30-day visa-free entry and the 240-hour transit policy differ, and which one to use for your trip."
 category: transit-visa
-updated: 2026-10-16
+updated: 2026-12-30
 sources:
   - label: "National Immigration Administration (NIA) — official English portal and 12367 hotline information"
     url: "https://en.nia.gov.cn/"
@@ -21,18 +21,23 @@ faqs:
     answer: "No. Both are visa-free entry routes. The transit policy is a form of visa-free entry, not a visa, so you do not need a separate visa as long as you meet its conditions."
 ---
 
-> This page was last reviewed on 2026-10-16. Both policies change often: countries are regularly added and expiry dates shift. Always confirm the current list for your nationality with the National Immigration Administration (NIA) or the 12367 hotline before booking.
+> This page was last reviewed on 2026-12-30. Both policies change often: countries are regularly added and expiry dates shift. Always confirm the current list for your nationality with the National Immigration Administration (NIA) or the 12367 hotline before booking.
 
 ## The short version
 
 China runs **two overlapping visa-free schemes**, and travelers routinely confuse them:
+
+<figure>
+  <img src="/images/guides/30-day-vs-240-hour-chart.webp" width="1200" height="800" loading="lazy" decoding="async" alt="2026 China entry decision tree comparing 30-day visa-free entry (50 countries, round trips allowed, travel anywhere in mainland China) versus 240-hour visa-free transit (57 countries including the United States, requires A to China to C onward ticket to a third country or region, 65 ports across 24 provinces), showing when a Chinese tourist visa is needed." />
+  <figcaption>Two-step decision tree and rule comparison for China's 30-day visa-free entry vs. 240-hour visa-free transit. Graphic: China Layover Guide (2026).</figcaption>
+</figure>
 
 | | 30-day visa-free entry | 240-hour visa-free transit |
 |---|---|---|
 | **What it is** | A standalone visa waiver for short visits | A transit rule for people passing through to somewhere else |
 | **Who** | Passport holders from 50 eligible countries | Passport holders from 57 eligible countries |
 | **How long** | Up to **30 days** | Up to **240 hours (10 days)** |
-| **Do I need an onward ticket?** | No (round trips are fine | **Yes**) onward to a third country/region |
+| **Do I need an onward ticket?** | No (round trips are fine) | **Yes** (onward to a third country/region) |
 | **Where can I go?** | Anywhere in mainland China | Only within the permitted areas (65 ports across 24 provinces) |
 | **Can I return to my origin country?** | Yes | No (round trip does not qualify) |
 | **Passport validity** | Usually 6 months | At least 3 months |

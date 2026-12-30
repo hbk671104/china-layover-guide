@@ -2,7 +2,7 @@
 title: "China eSIM vs VPN vs Roaming: Do You Even Need a VPN?"
 description: "Skip the VPN headache on a China layover: compare travel eSIMs, VPNs, and roaming on blocked apps (Google, WhatsApp), cost, and setup before you land."
 category: esim
-updated: 2026-10-16
+updated: 2026-12-30
 sources:
   - label: "Airalo — China eSIM plans (example provider, not an endorsement)"
     url: "https://www.airalo.com/china-esim"
@@ -23,13 +23,18 @@ faqs:
 
 **For a layover, a travel eSIM wins.** It is cheaper than roaming, needs no VPN, and keeps your usual apps working. Roaming is the easiest if money is no object. A VPN is only essential if you plan to use a local Chinese SIM.
 
+<figure>
+  <img src="/images/guides/esim-vs-vpn-comparison.webp" width="1200" height="760" loading="lazy" decoding="async" alt="Side-by-side comparison of Travel eSIM, Local SIM plus VPN, and Home Roaming in China across Google and WhatsApp access, typical cost, reliability, setup effort, and best use case, highlighting Travel eSIM as best for layovers because it routes data outside mainland China without needing a separate VPN." />
+  <figcaption>China eSIM vs. Local SIM + VPN vs. Home Roaming compared on firewall bypass, cost, and reliability. Graphic: China Layover Guide (2026).</figcaption>
+</figure>
+
 ## Side by side
 
 | | Travel eSIM | VPN | Home-carrier roaming |
 |---|---|---|---|
 | **Setup** | Install before you fly | Install and test before you fly | Nothing to do |
 | **Keeps Google/WhatsApp working** | Usually yes (routes outside China) | Yes, if it works | Often yes |
-| **Cost** | Low (a few dollars per GB | Subscription on top of data | Highest) often per-day fees |
+| **Cost** | Low (a few dollars per GB) | Subscription on top of data | Highest (often per-day fees) |
 | **Reliability in China** | High | Variable; can be throttled or blocked | High |
 | **Needs a VPN too?** | No | It *is* the VPN | No |
 | **Best for** | Most travelers | Local-SIM users, longer stays | Very short trips, one-app users |
