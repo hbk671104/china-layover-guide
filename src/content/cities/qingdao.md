@@ -14,7 +14,11 @@ transportTips: "Qingdao Jiaodong Airport (TAO) connects to the city by Metro Lin
 eSimTip: "Set up your eSIM before departure so maps and translation work the moment you land."
 paymentTip: "Beer halls, seafood stalls and small shops are QR-only. Have Alipay or WeChat Pay ready with a foreign card linked."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Qingdao"
-updated: 2026-09-16
+updated: 2026-12-30
+heroImage: "/images/cities/qingdao-hero.webp"
+heroAlt: "The crimson May Wind sculpture at May Fourth Square framed against Qingdao coastal skyscrapers and blue sky."
+heroCredit: "xiquinhosilva / Wikimedia Commons (CC BY 2.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:51367-Qingdao_(xiquinhosilva)_-_Flickr.jpg"
 ---
 
 ## Why Qingdao works for a layover

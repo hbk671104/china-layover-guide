@@ -14,7 +14,11 @@ transportTips: "Nanjing Lukou Airport (NKG) connects via Metro S1 to Nanjing Sou
 eSimTip: "Install your eSIM before landing; airport Wi-Fi requires SMS verification."
 paymentTip: "Nanjing's food streets and small restaurants are QR-only. Set up Alipay or WeChat Pay before you travel."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Nanjing"
-updated: 2026-09-16
+updated: 2026-12-30
+heroImage: "/images/cities/nanjing-hero.webp"
+heroAlt: "Night skyline of Nanjing including Zifeng Tower reflected across Xuanwu Lake."
+heroCredit: "Dong Chenxing / Wikimedia Commons (CC BY-SA 4.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E7%AB%99%E5%8D%97%E5%B9%BF%E5%9C%BA%E7%8E%84%E6%AD%A6%E6%B9%96%E8%BE%B9%E8%A5%BF%E5%8D%97%E5%90%91%E5%A4%9C%E6%99%AF.jpg"
 ---
 
 ## Why Nanjing works for a layover
