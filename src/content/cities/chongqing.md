@@ -14,7 +14,11 @@ transportTips: "Chongqing Jiangbei Airport (CKG) connects to the center on Metro
 eSimTip: "Install and activate your eSIM before landing so maps and translation work immediately. Chongqing's street levels are hard to navigate without them."
 paymentTip: "Hotpot restaurants and night-market stalls are QR-only; set up Alipay or WeChat Pay with a foreign card before you fly."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Chongqing"
-updated: 2026-09-16
+updated: 2026-12-30
+heroImage: "/images/cities/chongqing-hero.webp"
+heroAlt: "Illuminated wooden stilt-house tiers of Hongyadong glowing against Chongqing skyscrapers at night."
+heroCredit: "Yumeto / Wikimedia Commons (CC BY-SA 4.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:20250521_Hongyadong_(223429).jpg"
 ---
 
 ## Why Chongqing works for a layover

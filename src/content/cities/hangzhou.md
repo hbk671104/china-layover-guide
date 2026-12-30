@@ -14,7 +14,11 @@ transportTips: "Hangzhou Xiaoshan Airport (HGH) links to the city by metro and a
 eSimTip: "Set up your eSIM before departure; Hangzhou's airport Wi-Fi needs SMS verification like the rest of China."
 paymentTip: "Tea houses and street vendors are QR-only. Have Alipay or WeChat Pay ready with a foreign card linked."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Hangzhou"
-updated: 2026-09-16
+updated: 2026-12-30
+heroImage: "/images/cities/hangzhou-hero.webp"
+heroAlt: "Leifeng Pagoda rising above wooded hills beside a classical rockery pond at West Lake in Hangzhou."
+heroCredit: "Dingding / Wikimedia Commons (CC BY-SA 4.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_1.jpg"
 ---
 
 ## Why Hangzhou works for a layover

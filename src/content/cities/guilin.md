@@ -14,7 +14,11 @@ transportTips: "Guilin Liangjiang Airport (KWL) is roughly 30–45 minutes from 
 eSimTip: "Activate your eSIM before landing. Maps and translation matter more here, where signage is less English-friendly."
 paymentTip: "Scenic-area vendors and small restaurants are QR-only; set up Alipay or WeChat Pay with a foreign card before you fly."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Guilin"
-updated: 2026-09-16
+updated: 2026-12-30
+heroImage: "/images/cities/guilin-hero.webp"
+heroAlt: "Sweeping bend of the Li River winding past dramatic limestone karst peaks near Guilin and Yangshuo."
+heroCredit: "chensiyuan / Wikimedia Commons (CC BY-SA 4.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:1_li_jiang_guilin_yangshuo_2011.jpg"
 ---
 
 ## Why Guilin works for a layover

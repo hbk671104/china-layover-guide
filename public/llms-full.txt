@@ -5276,7 +5276,7 @@ Try **dan dan noodles**, **mapo tofu**, **zhong dumplings**, and **Sichuan hotpo
 ## Chongqing
 
 Source: https://chinalayoverguide.com/cities/chongqing/
-Last updated: 2026-09-16
+Last updated: 2026-12-30
 
 ## Why Chongqing works for a layover
 
@@ -5350,7 +5350,7 @@ Prioritize **dim sum** (*har gow*, *siu mai*, *char siu bao*, *cheung fun*), **C
 ## Guilin
 
 Source: https://chinalayoverguide.com/cities/guilin/
-Last updated: 2026-09-16
+Last updated: 2026-12-30
 
 ## Why Guilin works for a layover
 
@@ -5379,7 +5379,7 @@ The Li River cruise is a half-day commitment with a morning departure, so it doe
 ## Hangzhou
 
 Source: https://chinalayoverguide.com/cities/hangzhou/
-Last updated: 2026-09-16
+Last updated: 2026-12-30
 
 ## Why Hangzhou works for a layover
 
@@ -5406,7 +5406,7 @@ A common route is to land in Shanghai, ride the high-speed train to Hangzhou for
 ## Nanjing
 
 Source: https://chinalayoverguide.com/cities/nanjing/
-Last updated: 2026-09-16
+Last updated: 2026-12-30
 
 ## Why Nanjing works for a layover
 
@@ -5433,7 +5433,7 @@ Nanjing is roughly an hour from Shanghai by high-speed rail, so a 24-hour Shangh
 ## Qingdao
 
 Source: https://chinalayoverguide.com/cities/qingdao/
-Last updated: 2026-09-16
+Last updated: 2026-12-30
 
 ## Why Qingdao works for a layover
 
@@ -5560,7 +5560,7 @@ Because Shenzhen sits in Guangdong and draws workers from across China, you can 
 ## Xiamen
 
 Source: https://chinalayoverguide.com/cities/xiamen/
-Last updated: 2026-09-16
+Last updated: 2026-12-30
 
 ## Why Xiamen works for a layover
 

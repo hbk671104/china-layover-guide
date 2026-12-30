@@ -14,7 +14,11 @@ transportTips: "Xiamen Gaoqi Airport (XMN) is close to the city: about 20–30 m
 eSimTip: "Install and activate your eSIM before landing. Airport Wi-Fi needs an SMS code and roaming SMS is unreliable."
 paymentTip: "Seafood stalls and island shops are QR-only: set up Alipay or WeChat Pay with a foreign card before you fly."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Xiamen"
-updated: 2026-09-16
+updated: 2026-12-30
+heroImage: "/images/cities/xiamen-hero.webp"
+heroAlt: "Red-roofed historic buildings along the seafront promenade of Gulangyu Island with the Xiamen skyline in the distance."
+heroCredit: "H2v5o68z / Wikimedia Commons (CC0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:Gulangyu_15.jpg"
 ---
 
 ## Why Xiamen works for a layover
