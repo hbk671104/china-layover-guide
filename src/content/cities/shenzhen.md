@@ -14,7 +14,11 @@ transportTips: "Shenzhen Bao'an Airport (SZX) connects directly to Futian and Ch
 eSimTip: "Activate a travel eSIM before landing so Google Maps, WhatsApp, and Instagram keep working seamlessly on arrival."
 paymentTip: "Shenzhen is China's most cashless tech city: link your foreign card to Alipay and WeChat Pay before you fly."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Shenzhen"
-updated: 2026-11-27
+updated: 2026-12-30
+heroImage: "/images/cities/shenzhen-hero.webp"
+heroAlt: "Futian CBD skyline and Ping An Finance Centre in Shenzhen viewed from Lianhuashan Park."
+heroCredit: "Pathfinbird / Wikimedia Commons (CC BY-SA 4.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:Civic_Centre_and_Futian_CBD,_Shenzhen_-_20251227,_views_from_Lianhuashan_Park.jpg"
 ---
 
 ## Why Shenzhen works for a layover

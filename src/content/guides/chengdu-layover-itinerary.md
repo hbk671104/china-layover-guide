@@ -2,7 +2,7 @@
 title: "Things to Do in Chengdu on a Layover: Pandas in 6, 8, 12, and 24 Hours"
 description: "The best things to do in Chengdu on a layover, from the giant pandas to what the Tianfu Airport transfer costs you, with realistic plans for each window."
 category: cities
-updated: 2026-09-16
+updated: 2026-12-30
 sources:
   - label: "National Immigration Administration (NIA) — visa-free transit policies"
     url: "https://en.nia.gov.cn/n147418/n147463/c183412/content.html"
@@ -17,6 +17,10 @@ faqs:
     answer: "Realistically no. Pandas sleep through the afternoon. If you land late, swap the panda base for People's Park, Jinli Street, or Kuanzhai Alley and Sichuan food."
   - question: "What food is Chengdu known for?"
     answer: "Sichuan cuisine: hotpot with numbing Sichuan peppercorn, mapo tofu, dan dan noodles, and cold dishes in chilli oil. Chengdu is a UNESCO City of Gastronomy."
+heroImage: "/images/cities/chengdu-hero.webp"
+heroAlt: "Giant panda resting amid bamboo greenery at the Chengdu Research Base of Giant Panda Breeding."
+heroCredit: "Zairon / Wikimedia Commons (CC BY-SA 4.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:Chengdu_Chengdu_Panda_Reserve_Base_Gro%C3%9Fe_Pandas_23.jpg"
 ---
 
 ## The short answer

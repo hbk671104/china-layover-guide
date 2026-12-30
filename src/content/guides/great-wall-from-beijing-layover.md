@@ -2,7 +2,7 @@
 title: "Great Wall on a Beijing Layover: PEK/PKX Timing & Mutianyu"
 description: "Need 10+ hours? Compare PEK vs PKX drive times to Mutianyu, private transfer timing, visa-free exit steps, and when the Great Wall isn't worth it."
 category: transit-visa
-updated: 2026-10-16
+updated: 2026-12-30
 sources:
   - label: "National Immigration Administration (NIA) — Visa-Free Transit Policies (revised 2026-08-20)"
     url: "https://en.nia.gov.cn/n147418/n147463/c183412/content.html"
@@ -17,9 +17,13 @@ faqs:
     answer: "Mutianyu is the closest practical section and the usual choice on a layover. It is restored, less crowded than Badaling, and has a cable car, which matters when you are short on time. The scenic hiking sections like Jinshanling and Simatai are too far for a layover."
   - question: "Should I take a taxi or a tour to the Great Wall?"
     answer: "Neither, if you are on a layover. A pre-booked private car or driver for the day is the only realistic option, because you need someone waiting at the wall for the return leg rather than you hunting for a ride."
+heroImage: "/images/guides/great-wall-mutianyu.webp"
+heroAlt: "The Great Wall of China winding across green mountain ridges north of Beijing."
+heroCredit: "Velatrix / Wikimedia Commons (CC0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG"
 ---
 
-> This page was last reviewed on 2026-10-16. Driving times vary with traffic and road conditions; confirm the current Great Wall ticketing rules with the official site or your tour operator before you book.
+> This page was last reviewed on 2026-12-30. Driving times vary with traffic and road conditions; confirm the current Great Wall ticketing rules with the official site or your tour operator before you book.
 
 ## The honest answer
 

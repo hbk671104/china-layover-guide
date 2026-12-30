@@ -13,7 +13,11 @@ transportTips: "Tianfu Airport (TFU) connects to the city on express Metro Line 
 eSimTip: "Activate a travel eSIM before landing so maps, translation, and ride-hailing apps work immediately without fighting airport Wi-Fi."
 paymentTip: "Teahouses, snack alleys, and Panda Base vendors are QR-code only. Set up Alipay and WeChat Pay with a foreign card before you fly."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Chengdu+China"
-updated: 2026-11-27
+updated: 2026-12-30
+heroImage: "/images/cities/chengdu-hero.webp"
+heroAlt: "Giant panda resting amid bamboo greenery at the Chengdu Research Base of Giant Panda Breeding."
+heroCredit: "Zairon / Wikimedia Commons (CC BY-SA 4.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:Chengdu_Chengdu_Panda_Reserve_Base_Gro%C3%9Fe_Pandas_23.jpg"
 ---
 
 ## Why Chengdu works for a layover

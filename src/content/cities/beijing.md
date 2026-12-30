@@ -14,7 +14,11 @@ transportTips: "PEK connects to Dongzhimen in 25–35 min on the Airport Express
 eSimTip: "Activate a travel eSIM before landing so Google Maps and WhatsApp keep working. Both PEK and PKX also offer free airport Wi-Fi with passport login and no Chinese SIM required."
 paymentTip: "Book Forbidden City tickets online in advance with your passport; link a foreign card to Alipay and WeChat Pay before you fly."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Beijing+China"
-updated: 2026-11-27
+updated: 2026-12-30
+heroImage: "/images/cities/beijing-hero.webp"
+heroAlt: "Golden-hour panorama of the Forbidden City rooftops in Beijing viewed from Jingshan Park."
+heroCredit: "Han Zheng / Wikimedia Commons (CC BY-SA 2.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E5%B1%B1%E5%85%AC%E5%9B%AD_(19687188164).jpg"
 ---
 
 ## Why Beijing works for a layover

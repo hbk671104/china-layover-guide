@@ -2,7 +2,7 @@
 title: "Shanghai Layover Guide (PVG/SHA): 6, 8, 12 & 24-Hour Plans"
 description: "Real city time from Pudong (PVG) or Hongqiao (SHA): Maglev timings, realistic 6, 8, 12 & 24-hour Shanghai layover plans, and when a tour is worth it."
 category: cities
-updated: 2026-10-16
+updated: 2026-12-30
 sources:
   - label: "Shanghai Airport — official transport information"
     url: "https://www.shanghaiairport.com/"
@@ -21,6 +21,10 @@ faqs:
     answer: "Worth it if you have 8+ hours and would rather not plan, especially with family or heavy bags. Not worth it under 6 hours, and unnecessary if you are happy taking the Maglev and following a route yourself."
   - question: "How much does a Shanghai layover tour cost?"
     answer: "Private layover tours with airport pickup generally run from roughly US$100 to US$220 per person, depending on group size, duration, and whether tickets and meals are included. Shared and group options cost less."
+heroImage: "/images/cities/shanghai-hero.webp"
+heroAlt: "Illuminated Pudong Lujiazui skyline across the Huangpu River viewed from The Bund in Shanghai at night."
+heroCredit: "Hermann Luyken / Wikimedia Commons (CC0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:2014.11.15.190758_View_Night_Pudong_Bund_Shanghai.jpg"
 ---
 
 ## The short answer
