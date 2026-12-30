@@ -2,7 +2,7 @@
 title: "Things to Do in Guangzhou on a Layover: 6, 8, 10, 12 or 24 Hours"
 description: "Realistic 6, 8, 10 & 12-hour Guangzhou layover plans from Baiyun Airport (CAN): transfer times, why to eat dim sum first, and when a tour is worth it."
 category: cities
-updated: 2026-10-16
+updated: 2026-12-30
 sources:
   - label: "Guangzhou Baiyun International Airport — official site"
     url: "https://www.gbiac.net/"
@@ -21,6 +21,10 @@ faqs:
     answer: "They are worth it if you have 8+ hours and want the transfer, route, and dim sum timing handled for you. They are poor value under 6 hours, and unnecessary if you are happy taking Metro Line 3 and eating on your own schedule."
   - question: "What if I am denied entry and cannot join a booked tour?"
     answer: "Many Guangzhou operators state clearly that if immigration refuses your transit entry there is no refund, because the guide and driver were already committed. Your eligibility is your responsibility, so confirm it before you pay."
+heroImage: "/images/cities/guangzhou-hero.webp"
+heroAlt: "Night skyline of Zhujiang New Town reflected in the Pearl River in Guangzhou."
+heroCredit: "Shujianyang / Wikimedia Commons (CC0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:Zhujiang_New_Town_of_Guangzhou_at_night_02.jpg"
 ---
 
 ## The short answer

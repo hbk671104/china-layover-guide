@@ -13,7 +13,11 @@ transportTips: "Xi'an Xianyang Airport (XIY) sits ~40 km northwest of town (40â€
 eSimTip: "Activate a travel eSIM before landing so navigation, translation, and ride-hailing work immediately outside XIY."
 paymentTip: "Book Terracotta Army tickets online in advance with your passport; Muslim Quarter food stalls are Alipay and WeChat Pay only."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Xian+China"
-updated: 2026-11-27
+updated: 2026-12-30
+heroImage: "/images/cities/xian-hero.webp"
+heroAlt: "Rows of ancient Terracotta Warriors standing inside Pit 1 at the Terracotta Army Museum in Xi'an."
+heroCredit: "CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:Xian_China_Terracotta-Army-Museum-02.jpg"
 ---
 
 ## Why Xi'an works for a layover

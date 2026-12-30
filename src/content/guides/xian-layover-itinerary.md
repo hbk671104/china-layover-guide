@@ -2,7 +2,7 @@
 title: "Xi'an Layover: Terracotta Army in 6, 8, 12, and 24 Hours"
 description: "Can you see the Terracotta Army on a layover? The honest timing math for Xi'an, plus what to do with each layover window and how to book tickets."
 category: cities
-updated: 2026-09-16
+updated: 2026-12-30
 sources:
   - label: "National Immigration Administration (NIA) — visa-free transit policies"
     url: "https://en.nia.gov.cn/n147418/n147463/c183412/content.html"
@@ -17,6 +17,10 @@ faqs:
     answer: "With under 10 hours, stay in the city: cycle or walk the Xi'an City Wall at the South Gate and eat your way through the Muslim Quarter. Both are close to the center and need no long transfer."
   - question: "What food is Xi'an known for?"
     answer: "Roujiamo (a Chinese-style meat sandwich), yangrou paomo (lamb soup with crumbled bread), biangbiang noodles, and lamb skewers in the Muslim Quarter."
+heroImage: "/images/cities/xian-hero.webp"
+heroAlt: "Rows of ancient Terracotta Warriors standing inside Pit 1 at the Terracotta Army Museum in Xi'an."
+heroCredit: "CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:Xian_China_Terracotta-Army-Museum-02.jpg"
 ---
 
 ## The short answer

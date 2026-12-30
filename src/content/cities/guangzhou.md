@@ -13,7 +13,11 @@ transportTips: "Baiyun Airport (CAN) connects directly to Tianhe and central Gua
 eSimTip: "Install your travel eSIM before arrival so maps and messaging work immediately. Guangzhou Baiyun (CAN) also offers free passport-login Wi-Fi with no Chinese phone number required."
 paymentTip: "Dim sum halls, tea shops, and street stalls are QR-code only. Set up Alipay and WeChat Pay with a foreign card before you fly."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Guangzhou+China"
-updated: 2026-11-27
+updated: 2026-12-30
+heroImage: "/images/cities/guangzhou-hero.webp"
+heroAlt: "Night skyline of Zhujiang New Town reflected in the Pearl River in Guangzhou."
+heroCredit: "Shujianyang / Wikimedia Commons (CC0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:Zhujiang_New_Town_of_Guangzhou_at_night_02.jpg"
 ---
 
 ## Why Guangzhou works for a layover

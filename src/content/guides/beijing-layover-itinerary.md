@@ -2,7 +2,7 @@
 title: "Things to Do in Beijing on a Layover: 6, 8, 12, and 24-Hour Plans"
 description: "The best things to do in Beijing on a layover at PEK or PKX, transfer times, what fits in each window, whether the Great Wall is possible, and the mistakes that eat your day."
 category: cities
-updated: 2026-09-16
+updated: 2026-12-30
 sources:
   - label: "Beijing Capital International Airport — official site"
     url: "https://www.bcia.com.cn/"
@@ -19,6 +19,10 @@ faqs:
     answer: "Yes. Tickets are passport-linked, sold online in advance, and frequently sell out. Book before you fly, walk-up entry is not reliable."
   - question: "PEK or PKX, which is better for a layover?"
     answer: "PEK is better for the classic sights (Forbidden City, hutongs, Temple of Heaven). PKX is farther south and adds transfer time. Never plan sightseeing if you arrive at one airport and depart from the other, that cross-city transfer can take 1.5–2 hours."
+heroImage: "/images/cities/beijing-hero.webp"
+heroAlt: "Golden-hour panorama of the Forbidden City rooftops in Beijing viewed from Jingshan Park."
+heroCredit: "Han Zheng / Wikimedia Commons (CC BY-SA 2.0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E5%B1%B1%E5%85%AC%E5%9B%AD_(19687188164).jpg"
 ---
 
 ## The short answer

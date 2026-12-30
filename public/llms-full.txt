@@ -1540,9 +1540,9 @@ No. The unilateral 30-day scheme is temporary and renewed in waves, most countri
 ## Great Wall on a Beijing Layover: PEK/PKX Timing & Mutianyu
 
 Source: https://chinalayoverguide.com/guides/great-wall-from-beijing-layover/
-Last updated: 2026-10-16
+Last updated: 2026-12-30
 
-> This page was last reviewed on 2026-10-16. Driving times vary with traffic and road conditions; confirm the current Great Wall ticketing rules with the official site or your tour operator before you book.
+> This page was last reviewed on 2026-12-30. Driving times vary with traffic and road conditions; confirm the current Great Wall ticketing rules with the official site or your tour operator before you book.
 
 ## The honest answer
 
@@ -3797,7 +3797,7 @@ Avoid doing that unless you hold a visa or passport that allows multiple entries
 ## Things to Do in Beijing on a Layover: 6, 8, 12, and 24-Hour Plans
 
 Source: https://chinalayoverguide.com/guides/beijing-layover-itinerary/
-Last updated: 2026-09-16
+Last updated: 2026-12-30
 
 ## The short answer
 
@@ -3882,7 +3882,7 @@ PEK is better for the classic sights (Forbidden City, hutongs, Temple of Heaven)
 ## Things to Do in Chengdu on a Layover: Pandas in 6, 8, 12, and 24 Hours
 
 Source: https://chinalayoverguide.com/guides/chengdu-layover-itinerary/
-Last updated: 2026-09-16
+Last updated: 2026-12-30
 
 ## The short answer
 
@@ -3962,7 +3962,7 @@ Sichuan cuisine: hotpot with numbing Sichuan peppercorn, mapo tofu, dan dan nood
 ## Things to Do in Guangzhou on a Layover: 6, 8, 10, 12 or 24 Hours
 
 Source: https://chinalayoverguide.com/guides/guangzhou-layover-itinerary/
-Last updated: 2026-10-16
+Last updated: 2026-12-30
 
 ## The short answer
 
@@ -4137,7 +4137,7 @@ Many Guangzhou operators state clearly that if immigration refuses your transit 
 ## Shanghai Layover Guide (PVG/SHA): 6, 8, 12 & 24-Hour Plans
 
 Source: https://chinalayoverguide.com/guides/shanghai-layover-itinerary/
-Last updated: 2026-10-16
+Last updated: 2026-12-30
 
 ## The short answer
 
@@ -4277,7 +4277,7 @@ Private layover tours with airport pickup generally run from roughly US$100 to U
 ## Xi'an Layover: Terracotta Army in 6, 8, 12, and 24 Hours
 
 Source: https://chinalayoverguide.com/guides/xian-layover-itinerary/
-Last updated: 2026-09-16
+Last updated: 2026-12-30
 
 ## The short answer
 
@@ -5181,7 +5181,7 @@ Packaged snacks are usually fine, but many countries restrict meat, dairy, fruit
 ## Beijing
 
 Source: https://chinalayoverguide.com/cities/beijing/
-Last updated: 2026-11-27
+Last updated: 2026-12-30
 
 ## Why Beijing works for a layover
 
@@ -5229,7 +5229,7 @@ If you have time for one proper meal, go for **Peking duck** or a fast bowl of *
 ## Chengdu
 
 Source: https://chinalayoverguide.com/cities/chengdu/
-Last updated: 2026-11-27
+Last updated: 2026-12-30
 
 ## Why Chengdu works for a layover
 
@@ -5303,7 +5303,7 @@ Chongqing and Chengdu are about 1.5 hours apart by high-speed rail, so longer tr
 ## Guangzhou
 
 Source: https://chinalayoverguide.com/cities/guangzhou/
-Last updated: 2026-11-27
+Last updated: 2026-12-30
 
 ## Why Guangzhou works for a layover
 
@@ -5462,7 +5462,7 @@ Qingdao Jiaodong Airport is about 50–60 minutes from the center by Metro Line 
 ## Shanghai
 
 Source: https://chinalayoverguide.com/cities/shanghai/
-Last updated: 2026-11-27
+Last updated: 2026-12-30
 
 ## Why Shanghai works for a layover
 
@@ -5507,7 +5507,7 @@ Prioritize **soup dumplings (*xiaolongbao*)**, **scallion oil noodles**, and pan
 ## Shenzhen
 
 Source: https://chinalayoverguide.com/cities/shenzhen/
-Last updated: 2026-11-27
+Last updated: 2026-12-30
 
 ## Why Shenzhen works for a layover
 
@@ -5590,7 +5590,7 @@ The airport is only 20–30 minutes from the center, which gives you more usable
 ## Xi'an
 
 Source: https://chinalayoverguide.com/cities/xian/
-Last updated: 2026-11-27
+Last updated: 2026-12-30
 
 ## Why Xi'an works for a layover
 

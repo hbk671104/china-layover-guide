@@ -14,7 +14,11 @@ transportTips: "From Pudong (PVG), Maglev + Metro Line 2 takes ~40–55 min (¥5
 eSimTip: "Install and activate your travel eSIM before landing so Google Maps and WhatsApp work immediately. Pudong (PVG) also supports free airport Wi-Fi login with your foreign passport."
 paymentTip: "Set up Alipay and WeChat Pay with a foreign card before you fly; street stalls and small shops rarely accept foreign Visa or Mastercard directly."
 mapLink: "https://www.google.com/maps/search/?api=1&query=Shanghai+China"
-updated: 2026-11-27
+updated: 2026-12-30
+heroImage: "/images/cities/shanghai-hero.webp"
+heroAlt: "Illuminated Pudong Lujiazui skyline across the Huangpu River viewed from The Bund in Shanghai at night."
+heroCredit: "Hermann Luyken / Wikimedia Commons (CC0)"
+heroCreditUrl: "https://commons.wikimedia.org/wiki/File:2014.11.15.190758_View_Night_Pudong_Bund_Shanghai.jpg"
 ---
 
 ## Why Shanghai works for a layover
