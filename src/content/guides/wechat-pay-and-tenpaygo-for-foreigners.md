@@ -2,7 +2,7 @@
 title: "WeChat Pay in China for Foreigners (and Where TenPayGo Fits In)"
 description: "How to set up WeChat Pay with an international card, why you need WeChat even if you use Alipay, and what TenPayGo is for foreign travelers."
 category: payments
-updated: 2026-10-16
+updated: 2026-12-31
 sources:
   - label: "WeChat — official site"
     url: "https://www.wechat.com/en/"
@@ -38,10 +38,22 @@ Alipay is the better wallet for foreign cards. WeChat does things Alipay does no
 ## Set up WeChat Pay
 
 1. **Download WeChat** and register with your own phone number.
-2. **Complete real-name verification** with your passport (*Me → Services → Wallet → Real-Name Verification*).
-3. **Add a card** (*Me → Services → Wallet → Bank Cards → Add a Card*) and confirm the SMS code from your bank.
+2. **Complete real-name verification** with your passport (*Me → Pay and Services → Wallet → ID Info*).
+3. **Add a foreign card** (*Me → Pay and Services → Wallet → Bank Cards → + Add a Bank Card*) and confirm the SMS code from your bank.
 4. **Match your details exactly**: the name on the card must match your passport. Virtual and prepaid cards are generally refused.
-5. **Test a small payment** at a convenience store.
+5. **Pay at checkout**: tap **Money** (next to **Wallet** on *Pay and Services*) to show your payment QR code, or tap **+** on the Chats screen to scan a merchant's QR code. Test a small payment at a convenience store first.
+
+<figure>
+  <img
+    src="/images/guides/wechat-pay-setup-app.jpg"
+    width="1200"
+    height="920"
+    loading="lazy"
+    decoding="async"
+    alt="Three-step English WeChat Pay setup walkthrough: Pay and Services showing Money and Wallet, Wallet showing ID Info and Bank Cards, and My Bank Cards showing a linked foreign Visa card and the Add a Bank Card button."
+  />
+  <figcaption>WeChat Pay setup in the English WeChat app: open <strong>Me → Pay and Services → Wallet</strong>, verify your passport under <strong>ID Info</strong>, then tap <strong>Bank Cards → + Add a Bank Card</strong> to link an international Visa, Mastercard, American Express, JCB, or Discover card.</figcaption>
+</figure>
 
 ## Fees and limits
 
