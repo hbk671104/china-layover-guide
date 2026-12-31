@@ -2613,9 +2613,9 @@ No. Personal QR codes cannot accept foreign-linked cards, only merchant or aggre
 ## How to Pay in China: Alipay, WeChat Pay & TenPayGo for Foreigners
 
 Source: https://chinalayoverguide.com/guides/payments-in-china-for-foreigners/
-Last updated: 2026-10-16
+Last updated: 2026-12-31
 
-> Reviewed 2026-10-16. Payment provider terms and fees change: check the apps before you travel.
+> Reviewed 2026-12-31. Payment provider terms and fees change: check the apps before you travel.
 
 ## The situation on the ground
 
@@ -2638,7 +2638,19 @@ Alipay is accepted almost everywhere and is the most foreigner-friendly of the a
 
 ## Add WeChat Pay as backup
 
-WeChat Pay is the other half of the duopoly, and some vendors only take WeChat. The setup is similar: sign up, add your foreign card, verify with your passport. Keep both apps.
+WeChat Pay is the other half of the duopoly, and some vendors only take WeChat. Open **Me → Pay and Services → Wallet**, verify your passport under **ID Info**, and link your foreign card under **Bank Cards → + Add a Bank Card**. Keep both Alipay and WeChat installed.
+
+<figure>
+  <img
+    src="/images/guides/wechat-pay-setup-app.jpg"
+    width="1200"
+    height="920"
+    loading="lazy"
+    decoding="async"
+    alt="Three-step English WeChat Pay setup walkthrough: Pay and Services showing Money and Wallet, Wallet showing ID Info and Bank Cards, and My Bank Cards showing a linked foreign Visa card and the Add a Bank Card button."
+  />
+  <figcaption>Linking an international card in the English WeChat app: <strong>Pay and Services → Wallet → ID Info</strong> (verify passport) and <strong>Bank Cards → + Add a Bank Card</strong>. Tap <strong>Money</strong> at checkout to show your payment QR code.</figcaption>
+</figure>
 
 ## TenPayGo: built for foreign travelers
 
@@ -2700,7 +2712,7 @@ Alipay. It has the simpler foreign-card flow and broader acceptance at small mer
 ## WeChat Pay in China for Foreigners (and Where TenPayGo Fits In)
 
 Source: https://chinalayoverguide.com/guides/wechat-pay-and-tenpaygo-for-foreigners/
-Last updated: 2026-10-16
+Last updated: 2026-12-31
 
 ## The short answer
 
@@ -2717,10 +2729,22 @@ Alipay is the better wallet for foreign cards. WeChat does things Alipay does no
 ## Set up WeChat Pay
 
 1. **Download WeChat** and register with your own phone number.
-2. **Complete real-name verification** with your passport (*Me → Services → Wallet → Real-Name Verification*).
-3. **Add a card** (*Me → Services → Wallet → Bank Cards → Add a Card*) and confirm the SMS code from your bank.
+2. **Complete real-name verification** with your passport (*Me → Pay and Services → Wallet → ID Info*).
+3. **Add a foreign card** (*Me → Pay and Services → Wallet → Bank Cards → + Add a Bank Card*) and confirm the SMS code from your bank.
 4. **Match your details exactly**: the name on the card must match your passport. Virtual and prepaid cards are generally refused.
-5. **Test a small payment** at a convenience store.
+5. **Pay at checkout**: tap **Money** (next to **Wallet** on *Pay and Services*) to show your payment QR code, or tap **+** on the Chats screen to scan a merchant's QR code. Test a small payment at a convenience store first.
+
+<figure>
+  <img
+    src="/images/guides/wechat-pay-setup-app.jpg"
+    width="1200"
+    height="920"
+    loading="lazy"
+    decoding="async"
+    alt="Three-step English WeChat Pay setup walkthrough: Pay and Services showing Money and Wallet, Wallet showing ID Info and Bank Cards, and My Bank Cards showing a linked foreign Visa card and the Add a Bank Card button."
+  />
+  <figcaption>WeChat Pay setup in the English WeChat app: open <strong>Me → Pay and Services → Wallet</strong>, verify your passport under <strong>ID Info</strong>, then tap <strong>Bank Cards → + Add a Bank Card</strong> to link an international Visa, Mastercard, American Express, JCB, or Discover card.</figcaption>
+</figure>
 
 ## Fees and limits
 

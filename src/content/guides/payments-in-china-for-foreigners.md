@@ -2,7 +2,7 @@
 title: "How to Pay in China: Alipay, WeChat Pay & TenPayGo for Foreigners"
 description: "Visa and Mastercard acceptance is limited in China. Here's how to link your foreign card to Alipay, WeChat Pay, and TenPayGo so you can pay like a local."
 category: payments
-updated: 2026-10-16
+updated: 2026-12-31
 sources:
   - label: "Alipay — international travelers"
     url: "https://www.alipay.com/"
@@ -23,7 +23,7 @@ faqs:
     answer: "Alipay. It has the simpler foreign-card flow and broader acceptance at small merchants. Add WeChat Pay afterwards as a second option in case one has an issue with your card."
 ---
 
-> Reviewed 2026-10-16. Payment provider terms and fees change: check the apps before you travel.
+> Reviewed 2026-12-31. Payment provider terms and fees change: check the apps before you travel.
 
 ## The situation on the ground
 
@@ -46,7 +46,19 @@ Alipay is accepted almost everywhere and is the most foreigner-friendly of the a
 
 ## Add WeChat Pay as backup
 
-WeChat Pay is the other half of the duopoly, and some vendors only take WeChat. The setup is similar: sign up, add your foreign card, verify with your passport. Keep both apps.
+WeChat Pay is the other half of the duopoly, and some vendors only take WeChat. Open **Me → Pay and Services → Wallet**, verify your passport under **ID Info**, and link your foreign card under **Bank Cards → + Add a Bank Card**. Keep both Alipay and WeChat installed.
+
+<figure>
+  <img
+    src="/images/guides/wechat-pay-setup-app.jpg"
+    width="1200"
+    height="920"
+    loading="lazy"
+    decoding="async"
+    alt="Three-step English WeChat Pay setup walkthrough: Pay and Services showing Money and Wallet, Wallet showing ID Info and Bank Cards, and My Bank Cards showing a linked foreign Visa card and the Add a Bank Card button."
+  />
+  <figcaption>Linking an international card in the English WeChat app: <strong>Pay and Services → Wallet → ID Info</strong> (verify passport) and <strong>Bank Cards → + Add a Bank Card</strong>. Tap <strong>Money</strong> at checkout to show your payment QR code.</figcaption>
+</figure>
 
 ## TenPayGo: built for foreign travelers
 
