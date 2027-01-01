@@ -27,7 +27,7 @@ faqs:
 
 **China Eastern gives a free transit hotel (1 night, breakfast, and airport shuttle) on qualifying 6–24 hour layovers, but it is the trickiest mainland carrier to claim.** Two hurdles trip up almost every foreign traveler: the **English app hides the booking button**, and discounted economy fares or non-781 tickets are routinely rejected.
 
-If you are comparing multiple mainland carriers or Taiwan's China Airlines (CI), start with our [China airline free transit hotel comparison](/guides/china-airline-layover-hotel/). If you already hold a China Eastern ticket, follow the exact checklist and Chinese-app walkthrough below.
+If you are comparing multiple mainland carriers or Taiwan's China Airlines (CI), start with our [China airline free transit hotel comparison](/guides/china-airline-layover-hotel/) or run your itinerary through our [free transit hotel eligibility checker](/transit-hotel-checker/). If you already hold a China Eastern ticket, follow the exact checklist and Chinese-app walkthrough below.
 
 ## Eligibility rules: what actually qualifies
 

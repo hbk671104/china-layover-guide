@@ -29,7 +29,7 @@ faqs:
 
 **Air China offers a free transit hotel (1 night, breakfast, and shuttle where available) under its Transit Accommodation programme across six hubs: Beijing (PEK/PKX), Chengdu (TFU), Shanghai (PVG), Hangzhou, Tianjin, and Wenzhou.** Two rules catch travelers out more than anything else: **on-site airport bookings are never accepted**, and the **Transit Hotel** button is hidden inside **`All Services → Transfer Service`** rather than on the home screen.
 
-If you are comparing multiple mainland carriers or Taiwan's China Airlines (CI), start with our [China airline free transit hotel hub](/guides/china-airline-layover-hotel/). If you hold a `999` Air China ticket, follow the rules and exact English-app steps below.
+If you are comparing multiple mainland carriers or Taiwan's China Airlines (CI), start with our [China airline free transit hotel hub](/guides/china-airline-layover-hotel/) or test your connection in our [free transit hotel eligibility checker](/transit-hotel-checker/). If you hold a `999` Air China ticket, follow the rules and exact English-app steps below.
 
 ## Eligibility rules: Standard vs. Deluxe tiers
 
