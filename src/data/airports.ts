@@ -230,7 +230,7 @@ export const airports: Airport[] = [
   },
   {
     code: 'pek',
-    updated: '2026-09-17',
+    updated: '2027-01-01',
     name: 'Beijing Capital International Airport',
     city: 'Beijing',
     citySlug: 'beijing',
@@ -241,18 +241,25 @@ export const airports: Airport[] = [
     comfortableHours: 10,
     transfers: [
       {
-        mode: 'Airport Express',
-        time: '25–35 min to Dongzhimen / Sanyuanqiao',
+        mode: 'Capital Airport Express',
+        time: '25–35 min to Dongzhimen / Beixinqiao',
         cost: '¥25',
         notes:
-          'Runs roughly 06:00–23:00 every ~10 minutes, then metro onward. The most predictable option.',
+          'Runs 06:22–22:52 from T3 (06:36–23:10 from T2) every 8–10 minutes; last train from Dongzhimen back to PEK is 22:30. Accepts Alipay/WeChat QR or contactless Visa/Mastercard tap-in.',
         trafficProof: true,
       },
       {
         mode: 'Taxi / DiDi',
         time: '40–70 min',
         cost: '¥100–200',
-        notes: 'Best for late arrivals or heavy bags. Traffic-dependent.',
+        notes: 'Best for late-night arrivals after 22:50, groups, or heavy bags. Traffic-dependent; DiDi picks up in the designated parking garage zones.',
+        trafficProof: false,
+      },
+      {
+        mode: 'Free T2 ↔ T3 Terminal Shuttle',
+        time: '15–20 min',
+        cost: 'Free',
+        notes: 'Runs 24 hours every 10–15 minutes outside 1F arrivals. Do not use the Airport Express from T2 to T3 (it loops one-way T3 → T2 → city).',
         trafficProof: false,
       },
     ],
@@ -260,36 +267,37 @@ export const airports: Airport[] = [
       {
         label: 'Under 6 hours',
         verdict: 'Stay airside',
-        detail: 'Immigration and the transfer consume almost everything.',
+        detail: 'T3-E immigration, the APM train to T3-C, and the return buffer consume almost everything.',
       },
       {
         label: '6–8 hours',
         verdict: 'One sight, done properly',
         detail:
-     'About 2.5–3 hours on the ground. Pick Tiananmen Square plus a hutong walk, or the Temple of Heaven, not both.',
+          'About 2.5–3 hours on the ground. Pick Tiananmen Square plus a hutong walk, or the Temple of Heaven, not both.',
       },
       {
         label: '10–12 hours',
-        verdict: 'A real Beijing day',
+        verdict: 'A real Beijing day (or Wall run)',
         detail:
-          'The Forbidden City (pre-booked) plus Jingshan Park for the view, and a Peking duck lunch. The sweet spot for a first visit.',
+          'Pre-booked Forbidden City + Jingshan Park + Peking duck lunch, or a morning private transfer straight from PEK to Mutianyu Great Wall (~1.5h each way).',
       },
       {
         label: '24 hours+',
-        verdict: 'Add the Great Wall',
+        verdict: 'City + Great Wall overnight',
         detail:
-          'Mutianyu is roughly 1.5–2 hours each way by pre-booked car. Overnight in the city and go early.',
+          'Stay near Dongzhimen or Wangfujing for the city sights, then use the morning for Mutianyu Great Wall by pre-booked private car.',
       },
     ],
     luggage: {
       available: true,
-      cost: '¥15–30 per bag per day (indicative)',
-      location: 'Left-luggage counters in Terminals 2 and 3; confirm the current location and hours at the airport.',
+      cost: '¥30–40 per rolling suitcase per 24h',
+      location: '24-hour left-luggage counters in T3 (2F Public Arrival Area, west side of T3-C) and T2 (1F Gate 7 / 2F Gates 8–10); passport required.',
     },
     gotchas: [
-      'PEK and Daxing (PKX) are on opposite sides of the city, roughly 80 km apart. A cross-airport transfer is 1.5–2 hours.',
-      'Forbidden City tickets are passport-linked and sell out. Book before you fly.',
-      'The Airport Express stops just after 23:00, so late arrivals need a taxi or DiDi.',
+      'PEK and Daxing (PKX) sit ~80 km apart on opposite sides of Beijing (1.5–2 hours between them). Never combine a two-airport transfer with sightseeing.',
+      'The Forbidden City is closed every Monday (except statutory holidays) and sells passport-linked tickets 7 days ahead at 20:00 Beijing time (no walk-up sales).',
+      'The Capital Airport Express stops around 22:52 from T3 (22:30 outbound from Dongzhimen); late arrivals need a metered taxi or DiDi.',
+      'Air China free transit hotels at PEK must be booked at least 24 hours ahead in the app (no walk-ups at the T3-C Exit B counter).',
     ],
   },
   {
