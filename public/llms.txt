@@ -5,6 +5,8 @@
 ## Start here
 
 - [Home](https://chinalayoverguide.com/): turn your China layover into a real trip
+- [Interactive 240-hour visa-free eligibility checker](https://chinalayoverguide.com/transit-visa/): 57 countries, 65 ports, third-country rule
+- [Interactive airline free transit hotel checker (2027)](https://chinalayoverguide.com/transit-hotel-checker/): 7 mainland Chinese airlines (CA, CZ, MU, MF, 3U, HU, ZH) + Taiwan CI
 - [All guides](https://chinalayoverguide.com/guides/): every article, grouped by topic
 - [Airport layover guides](https://chinalayoverguide.com/airports/): PVG, CAN, PEK, PKX, SHA, SZX, TFU, XIY
 - [About & accuracy policy](https://chinalayoverguide.com/about/)

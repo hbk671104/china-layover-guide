@@ -444,7 +444,7 @@ Last updated: 2027-01-01
 
 **Air China offers a free transit hotel (1 night, breakfast, and shuttle where available) under its Transit Accommodation programme across six hubs: Beijing (PEK/PKX), Chengdu (TFU), Shanghai (PVG), Hangzhou, Tianjin, and Wenzhou.** Two rules catch travelers out more than anything else: **on-site airport bookings are never accepted**, and the **Transit Hotel** button is hidden inside **`All Services → Transfer Service`** rather than on the home screen.
 
-If you are comparing multiple mainland carriers or Taiwan's China Airlines (CI), start with our [China airline free transit hotel hub](/guides/china-airline-layover-hotel/). If you hold a `999` Air China ticket, follow the rules and exact English-app steps below.
+If you are comparing multiple mainland carriers or Taiwan's China Airlines (CI), start with our [China airline free transit hotel hub](/guides/china-airline-layover-hotel/) or test your connection in our [free transit hotel eligibility checker](/transit-hotel-checker/). If you hold a `999` Air China ticket, follow the rules and exact English-app steps below.
 
 ## Eligibility rules: Standard vs. Deluxe tiers
 
@@ -660,6 +660,8 @@ Two different airlines sit behind this question, and they give different answers
 - **Air China, China Eastern and China Southern**, the three mainland carriers, all run **free transit hotel** schemes for qualifying connections. They are genuinely free rather than discounted, but stricter than most travelers expect.
 
 For the mainland three, the single most common reason people get refused is that their connection does not sit on **one through-ticket**. Separate tickets, even on the same airline, disqualify you.
+
+**Want an instant verdict for your exact ticket?** Run your airline, hub, layover length, and booking setup through our [30-second China airline free transit hotel eligibility checker](/transit-hotel-checker/).
 
 Two other things catch people out:
 
@@ -911,7 +913,7 @@ Last updated: 2027-01-01
 
 **China Eastern gives a free transit hotel (1 night, breakfast, and airport shuttle) on qualifying 6–24 hour layovers, but it is the trickiest mainland carrier to claim.** Two hurdles trip up almost every foreign traveler: the **English app hides the booking button**, and discounted economy fares or non-781 tickets are routinely rejected.
 
-If you are comparing multiple mainland carriers or Taiwan's China Airlines (CI), start with our [China airline free transit hotel comparison](/guides/china-airline-layover-hotel/). If you already hold a China Eastern ticket, follow the exact checklist and Chinese-app walkthrough below.
+If you are comparing multiple mainland carriers or Taiwan's China Airlines (CI), start with our [China airline free transit hotel comparison](/guides/china-airline-layover-hotel/) or run your itinerary through our [free transit hotel eligibility checker](/transit-hotel-checker/). If you already hold a China Eastern ticket, follow the exact checklist and Chinese-app walkthrough below.
 
 ## Eligibility rules: what actually qualifies
 
@@ -1253,7 +1255,7 @@ Last updated: 2027-01-01
 
 **China Southern is the easiest mainland Chinese airline to actually get a free layover hotel from.** Unlike China Eastern, ordinary economy fares usually qualify (including eligible mileage tickets under one booking code), the **English app works properly**, and **Guangzhou Baiyun Airport (CAN)** has a well-oiled transit hotel counter and shuttle system.
 
-For a side-by-side comparison with Air China, China Eastern, [XiamenAir](/guides/xiamenair-free-transit-hotel/), and Taiwan's China Airlines, see our [China airline free transit hotel hub](/guides/china-airline-layover-hotel/). Below is the exact step-by-step playbook for China Southern passengers.
+For a side-by-side comparison with Air China, China Eastern, [XiamenAir](/guides/xiamenair-free-transit-hotel/), and Taiwan's China Airlines, see our [China airline free transit hotel hub](/guides/china-airline-layover-hotel/) or test your exact ticket in our [free transit hotel eligibility checker](/transit-hotel-checker/). Below is the exact step-by-step playbook for China Southern passengers.
 
 ## Eligibility rules & room grades
 

@@ -64,6 +64,8 @@ Two different airlines sit behind this question, and they give different answers
 
 For the mainland three, the single most common reason people get refused is that their connection does not sit on **one through-ticket**. Separate tickets, even on the same airline, disqualify you.
 
+**Want an instant verdict for your exact ticket?** Run your airline, hub, layover length, and booking setup through our [30-second China airline free transit hotel eligibility checker](/transit-hotel-checker/).
+
 Two other things catch people out:
 
 1. **You must book before you fly.** None of the mainland three accept walk-up bookings at the airport counter on the day.

@@ -1,0 +1,224 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HubHeader from '../../components/HubHeader.astro';
+import TransitHotelChecker from '../../components/TransitHotelChecker';
+import FaqSection from '../../components/FaqSection.astro';
+import GuideList from '../../components/GuideList.astro';
+import { AIRLINE_HOTEL_RULES } from '../../data/transit-hotel-rules';
+
+const AIRLINE_HOTEL_SLUGS = new Set([
+  'china-airline-layover-hotel',
+  'china-southern-free-transit-hotel',
+  'air-china-free-transit-hotel',
+  'china-eastern-free-transit-hotel',
+  'xiamenair-free-transit-hotel',
+  'sichuan-airlines-free-transit-hotel',
+  'hainan-airlines-free-transit-hotel',
+  'shenzhen-airlines-free-transit-hotel',
+]);
+
+const PAID_AIRPORT_HOTEL_SLUGS = new Set([
+  'shanghai-pudong-airport-layover-hotels',
+  'beijing-airport-layover-hotels',
+  'guangzhou-baiyun-airport-layover-hotels',
+  'chengdu-tianfu-airport-layover-hotels',
+  'shenzhen-airport-layover-hotels',
+]);
+
+const allGuides = await getCollection('guides');
+const airlineGuides = allGuides
+  .filter((guide) => AIRLINE_HOTEL_SLUGS.has(guide.id))
+  .sort((a, b) => a.data.title.localeCompare(b.data.title));
+const paidHotelGuides = allGuides
+  .filter((guide) => PAID_AIRPORT_HOTEL_SLUGS.has(guide.id))
+  .sort((a, b) => a.data.title.localeCompare(b.data.title));
+
+const mainlandCarriers = AIRLINE_HOTEL_RULES.filter((carrier) => !carrier.isTaiwanCarrier);
+
+const faqs = [
+  {
+    question: 'Which Chinese airlines offer a free transit hotel in 2027?',
+    answer:
+      'Seven mainland Chinese carriers publish active free transit hotel programs for qualifying connecting tickets: Air China (CA), China Southern (CZ), China Eastern (MU), XiamenAir (MF), Sichuan Airlines (3U), Hainan Airlines (HU at Haikou and Chongqing), and Shenzhen Airlines (ZH). Taiwan’s China Airlines (CI) is a different carrier based in Taipei and does not grant a free hotel for ordinary long layovers.',
+  },
+  {
+    question: 'What is the #1 reason passengers get rejected for a free Chinese airline transit hotel?',
+    answer:
+      'Separate tickets or partner-operated codeshares. Nearly every Chinese airline requires both connecting flights to sit on one single through-ticket (matching the carrier’s 3-digit ticket stock like 999, 784, 781, 731, 876, 880, or 479) and to be operated by the carrier itself.',
+  },
+  {
+    question: 'Can I book a free transit hotel at the airport counter when I land?',
+    answer:
+      'It depends strictly on the airline. Air China (24h+ cutoff), China Eastern (12h+ cutoff), Hainan Airlines (24h+ via airport WeChat mini program), and Sichuan Airlines require advance booking and routinely refuse walk-ups. China Southern (CAN Gate 50), XiamenAir (XMN T3 Gate 7), and Shenzhen Airlines (SZX T3 Island E) allow on-arrival claims if daily room quotas have not sold out, though pre-booking is still safer.',
+  },
+  {
+    question: 'Do I need a Chinese visa to use an airline’s free transit hotel?',
+    answer:
+      'You need valid entry permission because every airline partner hotel sits landside outside border control. Most travelers from 57 countries can enter using China’s 240-hour visa-free transit (or 30-day visa-free entry where eligible). If you cannot clear immigration, stay airside in a terminal hourly lounge or sleep pod instead.',
+  },
+  {
+    question: 'Will I have to share a room if I am flying solo in economy?',
+    answer:
+      'Usually yes by default. Standard economy free transit rooms on China Southern, China Eastern, XiamenAir, Sichuan Airlines, Hainan Airlines, and Shenzhen Airlines are commonly assigned on a same-sex twin-share basis. Most partner hotels let solo travelers pay a single-room supplement at check-in (for example, RMB 180 on XiamenAir or ~RMB 200 at Haikou Meilan), subject to availability.',
+  },
+];
+
+const siteUrl = 'https://chinalayoverguide.com';
+const canonicalPath = '/transit-hotel-checker/';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'China Airline Free Transit Hotel Eligibility Checker',
+    description:
+      'Interactive 2027 checker covering all 7 mainland Chinese airlines (Air China, China Southern, China Eastern, XiamenAir, Sichuan, Hainan, Shenzhen) plus Taiwan China Airlines.',
+    url: `${siteUrl}${canonicalPath}`,
+    applicationCategory: 'TravelApplication',
+    operatingSystem: 'All',
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'China Layover Guide',
+      url: `${siteUrl}/about/`,
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Airline Free Transit Hotel Checker',
+        item: `${siteUrl}${canonicalPath}`,
+      },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title="China Airline Free Transit Hotel Checker (2027): 7 Carriers"
+  description="Check in 30 seconds whether your Air China, China Southern, China Eastern, XiamenAir, Sichuan, Hainan, or Shenzhen Airlines ticket qualifies for a free layover hotel."
+  canonicalPath={canonicalPath}
+  jsonLd={jsonLd}
+>
+  <HubHeader
+    eyebrow="Interactive tool · 7 mainland Chinese airlines + Taiwan CI"
+    title="Do you qualify for a free airline transit hotel?"
+    lead="Seven mainland Chinese airlines offer a free layover hotel, breakfast, and shuttle, but every carrier enforces different ticket prefixes, hour cutoffs, and hidden app rules. Check your exact connection below."
+  />
+
+  <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6" aria-labelledby="hotel-checker">
+    <h2 id="hotel-checker" class="eyebrow text-muted">Eligibility checker</h2>
+    <p class="mt-3 max-w-[46rem] text-lg leading-relaxed text-body">
+      Select your carrier, hub, and ticket setup. If your fare qualifies, we send you straight to
+      our annotated app walkthrough; if not, we match you to the right airside or shuttle airport
+      hotel guide.
+    </p>
+    <div class="mt-8 max-w-[56rem]">
+      <TransitHotelChecker client:load />
+    </div>
+  </section>
+
+  <section class="border-t border-line" aria-labelledby="carrier-matrix">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <h2
+        id="carrier-matrix"
+        class="font-display text-2xl font-semibold tracking-[-0.02em] text-ink sm:text-3xl"
+      >
+        All 7 mainland Chinese airlines, side by side (2027)
+      </h2>
+      <p class="mt-3 max-w-[46rem] text-sm leading-relaxed text-muted">
+        Last reviewed on 2027-01-01. Flying Taiwan’s <strong>China Airlines (CI)</strong> through
+        Taipei (TPE)? That carrier does not give an automatic free hotel for long layovers (it
+        offers a free 7–24h Taipei tour instead).
+      </p>
+
+      <div class="mt-6 overflow-x-auto rounded-card border border-line bg-surface shadow-soft">
+        <table class="w-full min-w-[46rem] border-collapse text-left text-sm">
+          <thead>
+            <tr class="border-b border-line bg-surface-2 text-xs font-semibold tracking-[0.04em] text-muted uppercase">
+              <th class="px-4 py-3">Airline</th>
+              <th class="px-4 py-3">Ticket</th>
+              <th class="px-4 py-3">Window</th>
+              <th class="px-4 py-3">Booking deadline</th>
+              <th class="px-4 py-3">Guide</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line">
+            {
+              mainlandCarriers.map((carrier) => (
+                <tr class="align-top transition-colors hover:bg-surface-2/50">
+                  <td class="px-4 py-3.5 font-semibold text-ink">
+                    {carrier.name} <span class="font-normal text-muted">({carrier.iata})</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-xs text-body">{carrier.ticketPrefix}</td>
+                  <td class="px-4 py-3.5 text-body">{carrier.windowSummary}</td>
+                  <td class="px-4 py-3.5 text-body">{carrier.advanceCutoffLabel}</td>
+                  <td class="px-4 py-3.5">
+                    <a
+                      href={carrier.guideUrl}
+                      class="font-semibold text-brand underline-offset-4 hover:underline"
+                    >
+                      App steps →
+                    </a>
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-line" aria-labelledby="checker-faq">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <div class="max-w-[52rem]">
+        <FaqSection faqs={faqs} />
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-line" aria-labelledby="airline-guides">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <h2
+        id="airline-guides"
+        class="font-display text-2xl font-semibold tracking-[-0.02em] text-ink sm:text-3xl"
+      >
+        Step-by-step airline booking guides
+      </h2>
+      <div class="mt-8 max-w-[52rem]">
+        <GuideList guides={airlineGuides} showCategory={false} />
+      </div>
+
+      <h2 class="mt-14 font-display text-2xl font-semibold tracking-[-0.02em] text-ink sm:text-3xl">
+        If your ticket does not qualify: paid airport hotel guides
+      </h2>
+      <p class="mt-2 max-w-[46rem] text-sm leading-relaxed text-muted">
+        Compare airside sleep pods (no immigration needed) and 5-minute shuttle hotels at China’s
+        five busiest transit hubs.
+      </p>
+      <div class="mt-6 max-w-[52rem]">
+        <GuideList guides={paidHotelGuides} showCategory={false} />
+      </div>
+    </div>
+  </section>
+</BaseLayout>
