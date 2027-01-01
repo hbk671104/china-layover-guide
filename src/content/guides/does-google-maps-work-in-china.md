@@ -2,7 +2,7 @@
 title: "Does Google Maps Work in China? Even With an eSIM? (2026)"
 description: "Even with an eSIM or VPN, Google Maps is unreliable in China. See what breaks, why loading isn't enough, and the map apps that actually work on a trip."
 category: esim
-updated: 2026-09-29
+updated: 2027-01-01
 sources:
   - label: "Amap (Gaode) — official site"
     url: "https://www.amap.com/"
@@ -41,9 +41,24 @@ Apple Maps is a partial exception. It is available on iPhones in China and uses 
 
 ## Why "it loads" does not mean "it works"
 
-China's mapping coordinates are deliberately offset from global GPS standards. That means even when Google Maps renders, **the pin can sit in the wrong place** relative to the real street. This is a well-known cause of travelers being dropped at the wrong entrance or the wrong side of a river.
+Even over an international travel eSIM or VPN, Google Maps has two major gaps inside mainland China:
 
-Use a Chinese map app and the problem disappears.
+1. **Public transit routing is missing.** Searching a basic tourist route such as **Beijing Capital International Airport to The Palace Museum** in Google Maps returns *"Can't seem to find a way there"* under Public transport, while **Amap (高德地图)** shows full English Airport Express and subway transfers with exact ¥28–29 fares.
+2. **Map coordinates are offset.** China's mapping coordinates are deliberately offset from global GPS standards, so pins and road lines can sit hundreds of meters off real entrances or on the wrong side of a river.
+
+Use **Amap** (or **Apple Maps** on an iPhone, which licenses local Amap data inside China) and both problems disappear.
+
+<figure>
+  <img
+    src="/images/guides/china-maps-comparison.jpg"
+    width="1200"
+    height="920"
+    loading="lazy"
+    decoding="async"
+    alt="Side-by-side comparison of Google Maps, Amap, and Apple Maps in China: Google Maps fails with Can't seem to find a way there on public transit from Beijing Capital Airport to The Palace Museum, Amap shows full English Capital Airport Express and subway routes with 28 to 29 RMB fares, and Apple Maps displays accurate English entrance gates powered by local Amap data."
+  />
+  <figcaption>Real-world comparison for Beijing Capital Airport to The Palace Museum: <strong>Google Maps</strong> returns no public transit directions even when loaded via eSIM, <strong>Amap (高德地图)</strong> shows full English metro lines and ¥28–29 fares, and <strong>Apple Maps</strong> shows accurate English gates using local Amap data.</figcaption>
+</figure>
 
 ## The map apps that actually work
 
