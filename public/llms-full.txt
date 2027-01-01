@@ -3011,7 +3011,7 @@ Yes, if you fly Sichuan Airlines (ticket starting 876, international window up t
 ## China Airport to City: Transfers Compared for Every Major Layover Hub
 
 Source: https://chinalayoverguide.com/guides/china-airport-to-city-transfers/
-Last updated: 2026-10-16
+Last updated: 2027-01-01
 
 ## The short answer
 
@@ -3046,7 +3046,19 @@ Treat fares and journey times as indicative. They change, so check the airport's
 
 - **Metro and Maglev:** buy a single ticket with cash, or use Alipay/WeChat Pay QR at the gates. Shanghai gates also accept contactless foreign cards.
 - **Taxi:** metered; pay with cash or a QR app. Most drivers do not take foreign cards.
-- **DiDi:** China's ride-hailing app. Fares are shown upfront and international cards are supported. You need a data connection, see [eSIM setup](/guides/esim-setup-before-you-land/).
+- **DiDi:** China's ride-hailing app. Fares are shown upfront and international cards are supported, either in the standalone app or directly inside Alipay (**Transport → Taxi**). You need a data connection, see [eSIM setup](/guides/esim-setup-before-you-land/).
+
+<figure>
+  <img
+    src="/images/guides/didi-alipay-app.jpg"
+    width="1200"
+    height="920"
+    loading="lazy"
+    decoding="async"
+    alt="Three-step DiDi via Alipay English walkthrough: Alipay home screen highlighting Transport, Alipay Transport highlighting Taxi and the Where are you going destination bar at Beijing Capital International Airport, and DiDi upfront CNY fare comparison to Wangfujing paid via Alipay."
+  />
+  <figcaption>Hailing a ride from the airport without installing a separate DiDi app: open English Alipay, tap <strong>Transport → Taxi</strong>, check your terminal pickup pin, and compare upfront CNY fares before confirming.</figcaption>
+</figure>
 
 ## Rules that save you money and trouble
 
@@ -3288,7 +3300,7 @@ Dial 110 for police, 120 for an ambulance, and 119 for fire. Keep your embassy's
 ## DiDi and Ride-Hailing in China: A Guide for Foreigners
 
 Source: https://chinalayoverguide.com/guides/didi-and-ride-hailing-in-china/
-Last updated: 2026-10-16
+Last updated: 2027-01-01
 
 ## The short answer
 
@@ -3334,7 +3346,19 @@ Fares are shown before you confirm, and surge pricing applies at rush hour, in b
 
 ## If you'd rather not install another app
 
-**DiDi runs inside Alipay and WeChat** as a mini-program. Open Alipay, tap the **Transport** area, and choose Taxi/Ride-hailing. You get the same driver pool with one less app, and Alipay's foreign-card handling is often smoother. See the [China apps checklist](/guides/china-apps-checklist/).
+**DiDi runs inside Alipay and WeChat** as a mini-program. Open Alipay, tap **Transport**, choose **Taxi** (which opens DiDi), confirm your airport or street pickup pin, and enter your destination. You get the same driver pool with one less app, upfront CNY estimates across Economy, Standard, Comfort, Premium, and Taxi tiers, a floating **Translate** button for any remaining Chinese prompts, and automatic payment through your linked Alipay foreign card. See the [China apps checklist](/guides/china-apps-checklist/).
+
+<figure>
+  <img
+    src="/images/guides/didi-alipay-app.jpg"
+    width="1200"
+    height="920"
+    loading="lazy"
+    decoding="async"
+    alt="Three-step DiDi via Alipay English walkthrough: Alipay home screen highlighting Transport, Alipay Transport highlighting Taxi and the Where are you going destination bar at Beijing Capital International Airport, and DiDi upfront CNY fare comparison to Wangfujing showing Economy, Standard, Priority, Comfort, Premium, and Taxi tiers paid via Alipay."
+  />
+  <figcaption>Booking a DiDi ride directly inside the English Alipay app (Beijing Capital Airport to Wangfujing example): tap <strong>Transport → Taxi</strong>, verify your pickup pin, compare upfront CNY fares across Economy, Standard, Comfort, Premium, or metered Taxi, and confirm payment automatically via Alipay.</figcaption>
+</figure>
 
 ## Staying safe
 
