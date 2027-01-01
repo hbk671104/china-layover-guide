@@ -1,8 +1,8 @@
 ---
-title: "Hainan Airlines Free Transit Hotel (2026): HAK, CKG & PEK"
+title: "Hainan Airlines Free Transit Hotel (2027): HAK, CKG & PEK"
 description: "Hainan Airlines free transit hotel rules by hub: Haikou (4–72h), Chongqing (6–48h hotel vs tour), Beijing discounts, the app-booking catch, and hotline."
 category: transit-visa
-updated: 2026-12-22
+updated: 2027-01-01
 sources:
   - label: "Hainan Airlines: Haikou Transit Hotel and Dining Services (official)"
     url: "https://www.hnair.com/adnews/HAKlayover"
@@ -25,7 +25,7 @@ faqs:
     answer: "You need valid entry permission because the hotels are landside. Both Haikou (HAK) and Chongqing (CKG) are designated 240-hour visa-free transit ports for 57 nationalities flying to a third country or region, and Hainan province also operates its own separate 30-day visa-free entry scheme for dozens of nationalities."
 ---
 
-> Last reviewed on 2026-12-22. Hainan Airlines' transit perks are managed hub by hub and tied tightly to booking channel, so verify your exact itinerary inside the Hainan Airlines app right after purchase.
+> Last reviewed on 2027-01-01. Hainan Airlines' transit perks are managed hub by hub and tied tightly to booking channel, so verify your exact itinerary inside the Hainan Airlines app right after purchase.
 
 ## The short answer
 

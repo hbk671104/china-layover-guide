@@ -1,8 +1,8 @@
 ---
-title: "Shenzhen Airlines Free Transit Hotel (2026): SZX & Rules"
+title: "Shenzhen Airlines Free Transit Hotel (2027): SZX & Rules"
 description: "How to claim Shenzhen Airlines' free transfer hotel at Shenzhen Bao'an (SZX): 479 ticket rule, 6–36h intl window, T3 Island E desk, 95361 hotline, and tips."
 category: transit-visa
-updated: 2026-12-22
+updated: 2027-01-01
 sources:
   - label: "Shenzhen Airlines: Transfer Hotel Service and Connection Windows (official, English)"
     url: "https://globalpage.shenzhenair.com/zhair/cms/static/pages/wcm/static-navigation/Itinerary/BookingServices/TransferHotel/TransferHotel_en?language_id=102"
@@ -23,7 +23,7 @@ faqs:
     answer: "Be very careful. Crossing the land or ferry border into Hong Kong counts as leaving mainland China. Unless your passport qualifies for multiple entries (such as 30-day visa-free entry or a multi-entry visa), crossing into Hong Kong can void a single-use 240-hour transit entry and complicate re-entering Shenzhen for your onward flight."
 ---
 
-> Last reviewed on 2026-12-22. Daily hotel room quotas at Shenzhen Bao'an (SZX) are capped during peak periods, so book through Shenzhen Airlines' Transfer Hotel portal as soon as your flights are confirmed.
+> Last reviewed on 2027-01-01. Daily hotel room quotas at Shenzhen Bao'an (SZX) are capped during peak periods, so book through Shenzhen Airlines' Transfer Hotel portal as soon as your flights are confirmed.
 
 ## The short answer
 

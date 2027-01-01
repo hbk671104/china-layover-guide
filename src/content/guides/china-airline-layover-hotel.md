@@ -1,8 +1,8 @@
 ---
-title: "Free Layover Hotels: China Eastern, Southern & Air China"
-description: "China Eastern, China Southern & Air China give free transit hotels on qualifying tickets. See eligibility, how to apply, and the Taiwan China Airlines rule."
+title: "China Airlines Free Transit Hotel? 7 Chinese Carriers 2027"
+description: "Taiwan's China Airlines gives a free tour, not a hotel, while 7 Chinese carriers (CZ, MU, CA, MF, 3U, HU, ZH) offer free transit rooms. Compare 2027 rules."
 category: transit-visa
-updated: 2026-12-28
+updated: 2027-01-01
 sources:
   - label: "China Airlines — Taiwan Free Half-Day Tour (official terms and eligibility)"
     url: "https://flights.china-airlines.com/en-tw/twn_halfday_tour"

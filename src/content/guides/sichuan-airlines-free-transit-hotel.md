@@ -1,8 +1,8 @@
 ---
-title: "Sichuan Airlines Free Transit Hotel (2026): TFU & Booking"
+title: "Sichuan Airlines Free Transit Hotel (2027): TFU & Booking"
 description: "How to claim Sichuan Airlines' free transit hotel in Chengdu (TFU & CTU): 876 ticket rule, up to 240h international window, email/app booking, and shuttles."
 category: transit-visa
-updated: 2026-12-22
+updated: 2027-01-01
 sources:
   - label: "Sichuan Airlines: Transit Hotel Service Terms (official, Chinese)"
     url: "https://www.sichuanair.com/value-added-services/old-rev-001.html"
@@ -23,7 +23,7 @@ faqs:
     answer: "You need valid entry permission because the partner hotels are landside outside border control. Chengdu Tianfu (TFU) and Shuangliu (CTU) are both designated 240-hour visa-free transit ports for 57 nationalities flying to a third country or region, and travelers from 30-day visa-free countries (such as Australia, New Zealand, and much of Europe) can enter visa-free as well."
 ---
 
-> Last reviewed on 2026-12-22. Confirm room allocation and current booking cutoffs with Sichuan Airlines directly after ticketing, as partner hotel quotas at Chengdu Tianfu (TFU) fill quickly during holiday peaks.
+> Last reviewed on 2027-01-01. Confirm room allocation and current booking cutoffs with Sichuan Airlines directly after ticketing, as partner hotel quotas at Chengdu Tianfu (TFU) fill quickly during holiday peaks.
 
 ## The short answer
 

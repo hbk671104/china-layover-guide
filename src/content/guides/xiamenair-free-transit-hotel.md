@@ -1,8 +1,8 @@
 ---
-title: "XiamenAir Free Transit Hotel (2026): XMN Rules & Booking"
+title: "XiamenAir Free Transit Hotel (2027): XMN Rules & Booking"
 description: "How to claim XiamenAir's free transit hotel at Xiamen (XMN), Fuzhou & Hangzhou: 6–24h cross-day rules, T3 Gate 7 desk, RMB 180 single room, and app steps."
 category: transit-visa
-updated: 2026-12-10
+updated: 2027-01-01
 sources:
   - label: "Xiamen Airlines: Transit Accommodation Rules (official, Chinese)"
     url: "https://rescms.xiamenair.cn/brandnew_CN/passenger-service/transfer-cf.html"
@@ -25,7 +25,7 @@ faqs:
     answer: "No. XiamenAir's transit policy treats the complimentary transit hotel and the complimentary transit lounge as an either/or choice on the same layover. If you claim the hotel accommodation voucher, you cannot also claim the free transit lounge product."
 ---
 
-> Last reviewed on 2026-12-10. XiamenAir's English site occasionally lags behind its live Chinese policy page, so confirm your exact flight eligibility in the XiamenAir app or WeChat mini program before you fly.
+> Last reviewed on 2027-01-01. XiamenAir's English site occasionally lags behind its live Chinese policy page, so confirm your exact flight eligibility in the XiamenAir app or WeChat mini program before you fly.
 
 ## The short answer
 

@@ -1,5 +1,5 @@
 ---
-title: "Does Google Maps Work in China? Even With an eSIM? (2026)"
+title: "Does Google Maps Work in China? Even With an eSIM? (2027)"
 description: "Even with an eSIM or VPN, Google Maps is unreliable in China. See what breaks, why loading isn't enough, and the map apps that actually work on a trip."
 category: esim
 updated: 2027-01-01

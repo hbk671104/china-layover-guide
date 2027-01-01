@@ -1,8 +1,8 @@
 ---
-title: "Can You Leave the Airport on a China Layover? (2026 Rules)"
+title: "Can You Leave the Airport on a China Layover? (2027 Rules)"
 description: "Yes: 57 nationalities can leave PVG, PEK, PKX, CAN & 60+ ports visa-free for up to 240 hours. Minimum layover hours needed, step-by-step exit, and traps."
 category: transit-visa
-updated: 2026-10-16
+updated: 2027-01-01
 sources:
   - label: "National Immigration Administration (NIA) — Visa-Free Transit Policies (revised 2026-08-20)"
     url: "https://en.nia.gov.cn/n147418/n147463/c183412/content.html"
@@ -19,7 +19,7 @@ faqs:
     answer: "You are responsible for it, and the airline is not obliged to rebook you for free. That is why the return buffer matters more than maximizing city time. Build in 2.5 hours before an international departure, and longer if you have bags to check."
 ---
 
-> This page was last reviewed on 2026-10-16. Immigration rules change: always confirm with the official National Immigration Administration (NIA) or the 12367 hotline before you book.
+> This page was last reviewed on 2027-01-01. Immigration rules change: always confirm with the official National Immigration Administration (NIA) or the 12367 hotline before you book.
 
 ## The short answer
 
