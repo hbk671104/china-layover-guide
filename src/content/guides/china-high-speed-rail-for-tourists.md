@@ -2,7 +2,7 @@
 title: "China High-Speed Rail for Tourists: Booking with a Passport"
 description: "Book on Trip.com or 12306 with your passport, and start 12306’s ID check days before you fly. Which gate to use at the station, and how early to arrive."
 category: logistics
-updated: 2026-10-16
+updated: 2027-01-01
 sources:
   - label: "China Railway 12306 — official ticketing"
     url: "https://www.12306.cn/en/index.html"
@@ -35,7 +35,19 @@ High-speed rail turns a stopover into a real trip. From Shanghai you can reach *
 | **12306 (official)** | Cheapest, definitive | Clunkier for foreign cards, Chinese-first UX |
 | **Station counter** | Works when nothing else does | Queue, language barrier |
 
-Both online options require **your passport details**. On 12306, passport identity verification can take **3–5 working days** before you can buy, so start it before you fly. Book a few days ahead for popular routes and holidays: the good departures sell out.
+Both online options require **your passport details**. On 12306, passport identity verification can take **3–5 working days** before you can buy, so start it before you fly. On Trip.com, you can pick your G-train and seat class in English, join the automatic waitlist if a class sells out, and scan your passport photo to auto-fill passenger details. Book a few days ahead for popular routes and holidays: the good departures sell out.
+
+<figure>
+  <img
+    src="/images/guides/trip-com-booking-ui.jpg"
+    width="1200"
+    height="920"
+    loading="lazy"
+    decoding="async"
+    alt="Three-step Trip.com English high-speed rail booking walkthrough: Shanghai to Hangzhou G201 train search results, seat class selection showing 2nd Class Book and 1st Class Waitlist buttons, and Enter passenger info screen with Upload passport to auto-fill details and ID Type fields."
+  />
+  <figcaption>Booking China high-speed rail in English on Trip.com (Shanghai Hongqiao to Hangzhoudong example): pick a direct G-train and note its train number, choose Second Class (or Waitlist if sold out), then scan or type your passport details exactly as printed.</figcaption>
+</figure>
 
 ## Seat classes
 
