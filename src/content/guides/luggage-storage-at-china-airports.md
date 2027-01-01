@@ -1,8 +1,8 @@
 ---
-title: "China Airport Luggage Storage: PEK, PKX, PVG & CAN Prices"
-description: "Where to store bags at PEK, PKX, PVG & Guangzhou Baiyun (CAN) during a layover: exact left-luggage prices, locations, lockers, and hotel options."
+title: "China Airport Luggage Storage (2027): PEK, PKX, PVG & CAN"
+description: "Left-luggage prices & locations at PEK (¥30–40), PKX (free landside), PVG & CAN: opening hours, T2/T3 counters, station lockers, and private-car tricks."
 category: logistics
-updated: 2026-10-16
+updated: 2027-01-01
 sources:
   - label: "Beijing Capital International Airport — official site"
     url: "https://www.bcia.com.cn/"

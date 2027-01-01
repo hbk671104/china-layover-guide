@@ -1,8 +1,8 @@
 ---
-title: "China Southern Free Transit Hotel (2026): CAN & Booking Guide"
-description: "How to claim China Southern's free transit hotel in Guangzhou (CAN), Beijing & Shenzhen: 6–30h rules, English app steps, Gate 50 desk, and room grades."
+title: "China Southern Free Transit Hotel (2027): CAN & App Steps"
+description: "Yes, ordinary economy fares usually qualify for 1 free night, breakfast & shuttle in Guangzhou (CAN). See 6–30h rules, English app steps & Gate 50 desk."
 category: transit-visa
-updated: 2026-11-27
+updated: 2027-01-01
 sources:
   - label: "China Southern — Free Accommodations for Transfer Passengers (official)"
     url: "https://www.csair.com/mcms/mcmsNewSite/en/eu/build/index.html?page=free"
@@ -25,7 +25,7 @@ faqs:
     answer: "No. China Southern specifically excludes certain domestic onward connections such as Guangzhou to Beijing after an international flight. Always verify your exact route in the app before relying on a free room."
 ---
 
-> Last reviewed on 2026-11-27. Confirm your exact itinerary in the China Southern app right after booking, as room allocations and excluded routes can change by season.
+> Last reviewed on 2027-01-01. Confirm your exact itinerary in the China Southern app right after booking, as room allocations and excluded routes can change by season.
 
 ## The short answer
 

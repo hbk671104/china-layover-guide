@@ -1,8 +1,8 @@
 ---
-title: "China Eastern Free Transit Hotel (2026): App Booking Guide"
+title: "China Eastern Free Transit Hotel (2027): App Booking Guide"
 description: "How to claim China Eastern's free transit hotel (STPC) at PVG, PKX, XIY & KMG: 781 ticket rules, fare thresholds, and the Chinese-app booking steps."
 category: transit-visa
-updated: 2026-11-27
+updated: 2027-01-01
 sources:
   - label: "China Eastern — Overnight Transit Hotel Service / STPC application"
     url: "https://us.ceair.com/en/transit-hotel-application.html"
@@ -21,7 +21,7 @@ faqs:
     answer: "Standard economy rooms are often assigned on a same-sex twin-share basis unless you pay a single-room supplement at check-in, subject to hotel policy and availability."
 ---
 
-> Last reviewed on 2026-11-27. China Eastern updates fare thresholds and participating hubs without much notice: verify your ticket directly in the app right after booking.
+> Last reviewed on 2027-01-01. China Eastern updates fare thresholds and participating hubs without much notice: verify your ticket directly in the app right after booking.
 
 ## The short answer
 

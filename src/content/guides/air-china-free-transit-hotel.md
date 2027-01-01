@@ -1,8 +1,8 @@
 ---
-title: "Air China Free Transit Hotel (2026): PEK, TFU & App Guide"
-description: "How to claim Air China's free Transit Accommodation at PEK, PKX, TFU & PVG: 999 ticket rules, 24h vs. 50h deadlines, and exact English app steps."
+title: "Air China Free Transit Hotel (2027): PEK, TFU & App Steps"
+description: "Yes, 999 tickets qualify for 1 free night & breakfast at PEK, PKX, TFU & PVG if booked 24h–50h ahead (no walk-ups). See hidden English app steps & rules."
 category: transit-visa
-updated: 2026-11-27
+updated: 2027-01-01
 sources:
   - label: "Air China — Transit Accommodation (official terms, Chinese)"
     url: "https://webresource.airchina.com.cn/zh-CN/content/cpjy/zzzs/"
@@ -23,7 +23,7 @@ faqs:
     answer: "Only if your passport qualifies for China's 240-hour visa-free transit or 30-day visa-free entry. Air China's partner hotels sit landside outside security, so you must clear immigration. If you stay airside at PEK Terminal 3E, check Air China's Transit Lounge option instead."
 ---
 
-> Last reviewed on 2026-11-27. Air China enforces strict advance booking deadlines and caps daily hotel rooms: verify your ticket inside the app as soon as your flights are issued.
+> Last reviewed on 2027-01-01. Air China enforces strict advance booking deadlines and caps daily hotel rooms: verify your ticket inside the app as soon as your flights are issued.
 
 ## The short answer
 

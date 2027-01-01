@@ -1,8 +1,8 @@
 ---
-title: "China Visa-Free Countries: The Full List (2026)"
+title: "China Visa-Free Countries: The Full List (2027)"
 description: "Which countries can enter China without a visa? The full 57-country list for 240-hour visa-free transit, plus how the 30-day, Hainan and bilateral schemes differ."
 category: transit-visa
-updated: 2026-10-16
+updated: 2027-01-01
 sources:
   - label: "National Immigration Administration (NIA) — Visa-Free Transit Policies (revised 2026-08-20)"
     url: "https://en.nia.gov.cn/n147418/n147463/c183412/content.html"
@@ -25,7 +25,7 @@ faqs:
     answer: "No. The unilateral 30-day scheme is temporary and renewed in waves, most countries through 31 December 2026, and country lists change several times a year. Always confirm the current list before booking non-refundable travel."
 ---
 
-> This reference was last reviewed on 2026-10-16. Visa-free lists change in waves, and countries are added or lapse several times a year. Always confirm the current list for your nationality with the National Immigration Administration (NIA) or the 12367 hotline before booking.
+> This reference was last reviewed on 2027-01-01. Visa-free lists change in waves, and countries are added or lapse several times a year. Always confirm the current list for your nationality with the National Immigration Administration (NIA) or the 12367 hotline before booking.
 
 ## The short answer
 

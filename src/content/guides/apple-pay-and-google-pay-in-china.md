@@ -1,8 +1,8 @@
 ---
-title: "Do Apple Pay & Google Pay Work in China? What Works (2026)"
+title: "Do Apple Pay & Google Pay Work in China? What Works (2027)"
 description: "Mostly no: China runs on Alipay and WeChat Pay QR codes. See the few places foreign Apple Pay or Google Pay still works, and the 5-minute backup setup."
 category: payments
-updated: 2026-10-16
+updated: 2027-01-01
 sources:
   - label: "Alipay — official site"
     url: "https://www.alipay.com/"
