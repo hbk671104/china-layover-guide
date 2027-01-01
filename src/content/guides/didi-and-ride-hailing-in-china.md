@@ -2,7 +2,7 @@
 title: "DiDi and Ride-Hailing in China: A Guide for Foreigners"
 description: "How to set up and use DiDi in China with a foreign phone number and card, plus the taxi alternative, price expectations, and the safety checks that matter."
 category: logistics
-updated: 2026-10-16
+updated: 2027-01-01
 sources:
   - label: "DiDi — official international rider information"
     url: "https://www.didiglobal.com/"
@@ -63,7 +63,19 @@ Fares are shown before you confirm, and surge pricing applies at rush hour, in b
 
 ## If you'd rather not install another app
 
-**DiDi runs inside Alipay and WeChat** as a mini-program. Open Alipay, tap the **Transport** area, and choose Taxi/Ride-hailing. You get the same driver pool with one less app, and Alipay's foreign-card handling is often smoother. See the [China apps checklist](/guides/china-apps-checklist/).
+**DiDi runs inside Alipay and WeChat** as a mini-program. Open Alipay, tap **Transport**, choose **Taxi** (which opens DiDi), confirm your airport or street pickup pin, and enter your destination. You get the same driver pool with one less app, upfront CNY estimates across Economy, Standard, Comfort, Premium, and Taxi tiers, a floating **Translate** button for any remaining Chinese prompts, and automatic payment through your linked Alipay foreign card. See the [China apps checklist](/guides/china-apps-checklist/).
+
+<figure>
+  <img
+    src="/images/guides/didi-alipay-app.jpg"
+    width="1200"
+    height="920"
+    loading="lazy"
+    decoding="async"
+    alt="Three-step DiDi via Alipay English walkthrough: Alipay home screen highlighting Transport, Alipay Transport highlighting Taxi and the Where are you going destination bar at Beijing Capital International Airport, and DiDi upfront CNY fare comparison to Wangfujing showing Economy, Standard, Priority, Comfort, Premium, and Taxi tiers paid via Alipay."
+  />
+  <figcaption>Booking a DiDi ride directly inside the English Alipay app (Beijing Capital Airport to Wangfujing example): tap <strong>Transport → Taxi</strong>, verify your pickup pin, compare upfront CNY fares across Economy, Standard, Comfort, Premium, or metered Taxi, and confirm payment automatically via Alipay.</figcaption>
+</figure>
 
 ## Staying safe
 

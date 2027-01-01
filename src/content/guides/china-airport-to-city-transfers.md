@@ -2,7 +2,7 @@
 title: "China Airport to City: Transfers Compared for Every Major Layover Hub"
 description: "How to get from China's main airports to the city center, costs, times, and the best option for PEK, PKX, PVG, SHA, CAN, TFU, XIY, and more."
 category: logistics
-updated: 2026-10-16
+updated: 2027-01-01
 sources:
   - label: "Shanghai Airport — official transport information"
     url: "https://www.shanghaiairport.com/"
@@ -54,7 +54,19 @@ Treat fares and journey times as indicative. They change, so check the airport's
 
 - **Metro and Maglev:** buy a single ticket with cash, or use Alipay/WeChat Pay QR at the gates. Shanghai gates also accept contactless foreign cards.
 - **Taxi:** metered; pay with cash or a QR app. Most drivers do not take foreign cards.
-- **DiDi:** China's ride-hailing app. Fares are shown upfront and international cards are supported. You need a data connection, see [eSIM setup](/guides/esim-setup-before-you-land/).
+- **DiDi:** China's ride-hailing app. Fares are shown upfront and international cards are supported, either in the standalone app or directly inside Alipay (**Transport → Taxi**). You need a data connection, see [eSIM setup](/guides/esim-setup-before-you-land/).
+
+<figure>
+  <img
+    src="/images/guides/didi-alipay-app.jpg"
+    width="1200"
+    height="920"
+    loading="lazy"
+    decoding="async"
+    alt="Three-step DiDi via Alipay English walkthrough: Alipay home screen highlighting Transport, Alipay Transport highlighting Taxi and the Where are you going destination bar at Beijing Capital International Airport, and DiDi upfront CNY fare comparison to Wangfujing paid via Alipay."
+  />
+  <figcaption>Hailing a ride from the airport without installing a separate DiDi app: open English Alipay, tap <strong>Transport → Taxi</strong>, check your terminal pickup pin, and compare upfront CNY fares before confirming.</figcaption>
+</figure>
 
 ## Rules that save you money and trouble
 
