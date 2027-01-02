@@ -37,7 +37,7 @@ Almost all international transits arrive at **[Chengdu Tianfu International Airp
 ## Planning by layover window
 
 - **Under 7 hours:** stay airside. Tianfu's distance plus immigration and the 2.5-hour international return buffer leave no comfortable city window.
-- **8–9 hours (morning arrival only):** go directly to the **Chengdu Panda Base**. Giant pandas are most active during morning feeding before **10:00** and sleep through much of the afternoon.
+- **8–9 hours (morning arrival only):** go directly to the **Chengdu Panda Base**. Giant pandas are most active during morning feeding before **10:00** and sleep through much of the afternoon. See exact 75 km transfer math and West Gate tips in our [Chengdu Tianfu (TFU) layover panda tour guide](/guides/chengdu-tianfu-layover-panda-tour/).
 - **10–12 hours:** combine a morning Panda Base visit with an hour sipping jasmine tea at **People's Park** (watch locals play mahjong) and a snack walk through **Jinli Street** or **Kuanzhai Alley**. See our full [Chengdu 6, 8, 12, and 24-hour layover itinerary](/guides/chengdu-layover-itinerary/) for exact route timing.
 - **24 hours+:** stay overnight in central Chengdu, add a full Sichuan hotpot dinner, and catch a traditional Sichuan opera face-changing show before heading back to TFU.
 

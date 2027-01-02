@@ -37,7 +37,7 @@ Most international transits land at **Pudong (PVG)**, ~30 km east of downtown, w
 
 - **Under 6 hours from PVG:** stay airside. Arrivals immigration can take 30 to 60+ minutes in the evening long-haul wave, leaving no safe margin once you include the 2.5-hour return buffer.
 - **8 hours from PVG:** take Maglev + Line 2 to Nanjing East Road, walk to **the Bund** for the Pudong skyline, grab a basket of *xiaolongbao* (soup dumplings), and head back on rail.
-- **12 hours:** combine the Bund, **Yu Garden** and the old town, a walk along Nanjing Road, and either Lujiazui or the **Former French Concession**. See our hour-by-hour [Shanghai layover itinerary (6, 8, 12 & 24 hours)](/guides/shanghai-layover-itinerary/) for exact timing math and whether a layover tour makes sense.
+- **12 hours:** combine the Bund, **Yu Garden** and the old town, a walk along Nanjing Road, and either Lujiazui or the **Former French Concession**. See our hour-by-hour [Shanghai layover itinerary (6, 8, 12 & 24 hours)](/guides/shanghai-layover-itinerary/) or compare the free Shanghai Express bus, DIY Maglev, Zhujiajiao private cars, and Suzhou/Hangzhou bullet-train trips in our [Shanghai Pudong (PVG) layover tour guide](/guides/shanghai-pudong-airport-layover-tour/).
 - **24 hours+:** stay overnight in Puxi, add an evening river cruise, and consider a morning side trip to Zhujiajiao water town or a one-hour high-speed train to Hangzhou.
 
 ## Where to stay: airport hotel vs. Puxi overnight
