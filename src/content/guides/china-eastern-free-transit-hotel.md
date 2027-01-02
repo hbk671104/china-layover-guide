@@ -73,7 +73,7 @@ Most travelers hit a dead end because the English version of the China Eastern a
 - **Clear immigration first.** China Eastern's partner hotels sit landside outside security. Verify ahead of time that your passport qualifies for [240-hour visa-free transit](/transit-visa/) or 30-day visa-free entry, and read [can you leave the airport during a China layover?](/guides/can-you-leave-the-airport-during-a-china-layover/).
 - **Find the China Eastern transit service counter** in the arrivals hall to confirm your hotel assignment and shuttle bus pickup point.
 - **Expect standard airport-perimeter hotels.** Partner hotels are typically 3-to-4-star properties 15 to 30 minutes from the terminal with complimentary breakfast and scheduled shuttle transfers. Solo economy passengers are frequently paired in a twin room unless paying a single-room supplement.
-- **Check your hub guide for transport and luggage:** [Shanghai Pudong (PVG)](/airports/pvg/), [Beijing Daxing (PKX)](/airports/pkx/), and [Xi'an (XIY)](/airports/xiy/), plus [luggage storage at China's airports](/guides/luggage-storage-at-china-airports/).
+- **Check your hub guide for transport, layover tours, and luggage:** [Shanghai Pudong (PVG)](/airports/pvg/), [Shanghai Pudong (PVG) layover tours](/guides/shanghai-pudong-airport-layover-tour/), [Beijing Daxing (PKX)](/airports/pkx/), and [Xi'an (XIY)](/airports/xiy/), plus [luggage storage at China's airports](/guides/luggage-storage-at-china-airports/).
 
 ## What if your China Eastern ticket does not qualify?
 

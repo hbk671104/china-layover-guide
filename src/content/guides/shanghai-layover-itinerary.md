@@ -107,7 +107,7 @@ Prices are indicative and move with season and group size. Check what is **exclu
 
 **Skip it when** you have under 6 hours, or you are comfortable with public transport. The Maglev plus Metro Line 2 costs about ¥54 and takes 40–55 minutes.
 
-**The middle path:** book a private transfer only (car and driver, no guide) and follow the route above yourself. Cheaper than a guided tour, and it still solves the luggage and timing problems.
+**The middle path:** book a private transfer only (car and driver, no guide) and follow the route above yourself. Cheaper than a guided tour, and it still solves the luggage and timing problems. For a full side-by-side comparison of the free PVG Shanghai Express bus, DIY Maglev, Zhujiajiao Water Town private cars, and Suzhou/Hangzhou bullet-train day trips, read our [Shanghai Pudong (PVG) layover tour guide](/guides/shanghai-pudong-airport-layover-tour/).
 
 ## Before you go
 
